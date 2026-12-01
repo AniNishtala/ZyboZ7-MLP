@@ -1,3 +1,0 @@
-C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/zynq_Solution1/zynq_fsbl/build/CMakeFiles/fsbl.elf.dir
-C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/zynq_Solution1/zynq_fsbl/build/CMakeFiles/edit_cache.dir
-C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/zynq_Solution1/zynq_fsbl/build/CMakeFiles/rebuild_cache.dir
