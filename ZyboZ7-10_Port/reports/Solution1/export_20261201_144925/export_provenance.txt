@@ -1,0 +1,6 @@
+Solution: Solution1
+Project: C:/Users/anini/Zynq_MLP/Zynq_MLP.xpr
+Vivado: 2025.1
+Run status: write_bitstream Complete!
+Original run directory: C:/Users/anini/Zynq_MLP/Zynq_MLP.runs/impl_1
+Fresh reports are from the existing routed checkpoint; no new implementation or board measurement was run.
