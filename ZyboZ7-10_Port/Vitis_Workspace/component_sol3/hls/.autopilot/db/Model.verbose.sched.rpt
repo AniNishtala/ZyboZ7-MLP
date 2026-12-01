@@ -1,0 +1,335 @@
+
+
+================================================================
+== Vitis HLS Report for 'Model'
+================================================================
+* Date:           Tue Dec  1 11:47:59 2026
+
+* Version:        2025.1 (Build 6135595 on May 21 2025)
+* Project:        component_sol3
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z010-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.310 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+------+------+---------+
+    |  Latency (cycles) |   Latency (absolute)  |   Interval  | Pipeline|
+    |   min   |   max   |    min    |    max    |  min |  max |   Type  |
+    +---------+---------+-----------+-----------+------+------+---------+
+    |     1057|     1057|  10.570 us|  10.570 us|  1057|  1057|       no|
+    +---------+---------+-----------+-----------+------+------+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 11
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 6 
+6 --> 7 
+7 --> 8 
+8 --> 9 
+9 --> 10 
+10 --> 11 
+11 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%max_i_loc = alloca i64 1"   --->   Operation 12 'alloca' 'max_i_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%b2_9_0_loc = alloca i64 1"   --->   Operation 13 'alloca' 'b2_9_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%b2_8_0_loc = alloca i64 1"   --->   Operation 14 'alloca' 'b2_8_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%b2_0_loc = alloca i64 1"   --->   Operation 15 'alloca' 'b2_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%b2_1_0_loc = alloca i64 1"   --->   Operation 16 'alloca' 'b2_1_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%b2_2_0_loc = alloca i64 1"   --->   Operation 17 'alloca' 'b2_2_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%b2_3_0_loc = alloca i64 1"   --->   Operation 18 'alloca' 'b2_3_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%b2_4_0_loc = alloca i64 1"   --->   Operation 19 'alloca' 'b2_4_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%b2_5_0_loc = alloca i64 1"   --->   Operation 20 'alloca' 'b2_5_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%b2_6_0_loc = alloca i64 1"   --->   Operation 21 'alloca' 'b2_6_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%b2_7_0_loc = alloca i64 1"   --->   Operation 22 'alloca' 'b2_7_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%b2_9_loc = alloca i64 1"   --->   Operation 23 'alloca' 'b2_9_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%b2_8_loc = alloca i64 1"   --->   Operation 24 'alloca' 'b2_8_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 25 [1/1] (0.00ns)   --->   "%b2_7_loc = alloca i64 1"   --->   Operation 25 'alloca' 'b2_7_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%b2_6_loc = alloca i64 1"   --->   Operation 26 'alloca' 'b2_6_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%b2_5_loc = alloca i64 1"   --->   Operation 27 'alloca' 'b2_5_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%b2_4_loc = alloca i64 1"   --->   Operation 28 'alloca' 'b2_4_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%b2_3_loc = alloca i64 1"   --->   Operation 29 'alloca' 'b2_3_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 30 [1/1] (0.00ns)   --->   "%b2_2_loc = alloca i64 1"   --->   Operation 30 'alloca' 'b2_2_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%b2_1_loc = alloca i64 1"   --->   Operation 31 'alloca' 'b2_1_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%b2_loc = alloca i64 1"   --->   Operation 32 'alloca' 'b2_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%b1_0_loc = alloca i64 1"   --->   Operation 33 'alloca' 'b1_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 34 [1/1] (0.00ns)   --->   "%b1_1_0_loc = alloca i64 1"   --->   Operation 34 'alloca' 'b1_1_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 35 [1/1] (0.00ns)   --->   "%b1_2_0_loc = alloca i64 1"   --->   Operation 35 'alloca' 'b1_2_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 36 [1/1] (0.00ns)   --->   "%b1_3_0_loc = alloca i64 1"   --->   Operation 36 'alloca' 'b1_3_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 37 [1/1] (0.00ns)   --->   "%b1_4_0_loc = alloca i64 1"   --->   Operation 37 'alloca' 'b1_4_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 38 [1/1] (0.00ns)   --->   "%b1_5_0_loc = alloca i64 1"   --->   Operation 38 'alloca' 'b1_5_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 39 [1/1] (0.00ns)   --->   "%b1_6_0_loc = alloca i64 1"   --->   Operation 39 'alloca' 'b1_6_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 40 [1/1] (0.00ns)   --->   "%b1_7_0_loc = alloca i64 1"   --->   Operation 40 'alloca' 'b1_7_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 41 [1/1] (0.00ns)   --->   "%b1_8_0_loc = alloca i64 1"   --->   Operation 41 'alloca' 'b1_8_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 42 [1/1] (0.00ns)   --->   "%b1_9_0_loc = alloca i64 1"   --->   Operation 42 'alloca' 'b1_9_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 43 [1/1] (0.00ns)   --->   "%b1_10_0_loc = alloca i64 1"   --->   Operation 43 'alloca' 'b1_10_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 44 [1/1] (0.00ns)   --->   "%b1_11_0_loc = alloca i64 1"   --->   Operation 44 'alloca' 'b1_11_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 45 [1/1] (0.00ns)   --->   "%b1_12_0_loc = alloca i64 1"   --->   Operation 45 'alloca' 'b1_12_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 46 [1/1] (0.00ns)   --->   "%b1_13_0_loc = alloca i64 1"   --->   Operation 46 'alloca' 'b1_13_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 47 [1/1] (0.00ns)   --->   "%b1_14_0_loc = alloca i64 1"   --->   Operation 47 'alloca' 'b1_14_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 48 [1/1] (0.00ns)   --->   "%b1_15_0_loc = alloca i64 1"   --->   Operation 48 'alloca' 'b1_15_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 49 [1/1] (0.00ns)   --->   "%b1_16_0_loc = alloca i64 1"   --->   Operation 49 'alloca' 'b1_16_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 50 [1/1] (0.00ns)   --->   "%b1_17_0_loc = alloca i64 1"   --->   Operation 50 'alloca' 'b1_17_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 51 [1/1] (0.00ns)   --->   "%b1_18_0_loc = alloca i64 1"   --->   Operation 51 'alloca' 'b1_18_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 52 [1/1] (0.00ns)   --->   "%b1_19_0_loc = alloca i64 1"   --->   Operation 52 'alloca' 'b1_19_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 53 [1/1] (0.00ns)   --->   "%b1_20_0_loc = alloca i64 1"   --->   Operation 53 'alloca' 'b1_20_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 54 [1/1] (0.00ns)   --->   "%b1_21_0_loc = alloca i64 1"   --->   Operation 54 'alloca' 'b1_21_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 55 [1/1] (0.00ns)   --->   "%b1_22_0_loc = alloca i64 1"   --->   Operation 55 'alloca' 'b1_22_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 56 [1/1] (0.00ns)   --->   "%b1_23_0_loc = alloca i64 1"   --->   Operation 56 'alloca' 'b1_23_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 57 [1/1] (0.00ns)   --->   "%b1_24_0_loc = alloca i64 1"   --->   Operation 57 'alloca' 'b1_24_0_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 58 [1/1] (0.00ns)   --->   "%b1_24_loc = alloca i64 1"   --->   Operation 58 'alloca' 'b1_24_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 59 [1/1] (0.00ns)   --->   "%b1_23_loc = alloca i64 1"   --->   Operation 59 'alloca' 'b1_23_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 60 [1/1] (0.00ns)   --->   "%b1_22_loc = alloca i64 1"   --->   Operation 60 'alloca' 'b1_22_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 61 [1/1] (0.00ns)   --->   "%b1_21_loc = alloca i64 1"   --->   Operation 61 'alloca' 'b1_21_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 62 [1/1] (0.00ns)   --->   "%b1_20_loc = alloca i64 1"   --->   Operation 62 'alloca' 'b1_20_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 63 [1/1] (0.00ns)   --->   "%b1_19_loc = alloca i64 1"   --->   Operation 63 'alloca' 'b1_19_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 64 [1/1] (0.00ns)   --->   "%b1_18_loc = alloca i64 1"   --->   Operation 64 'alloca' 'b1_18_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 65 [1/1] (0.00ns)   --->   "%b1_17_loc = alloca i64 1"   --->   Operation 65 'alloca' 'b1_17_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 66 [1/1] (0.00ns)   --->   "%b1_16_loc = alloca i64 1"   --->   Operation 66 'alloca' 'b1_16_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 67 [1/1] (0.00ns)   --->   "%b1_15_loc = alloca i64 1"   --->   Operation 67 'alloca' 'b1_15_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 68 [1/1] (0.00ns)   --->   "%b1_14_loc = alloca i64 1"   --->   Operation 68 'alloca' 'b1_14_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 69 [1/1] (0.00ns)   --->   "%b1_13_loc = alloca i64 1"   --->   Operation 69 'alloca' 'b1_13_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 70 [1/1] (0.00ns)   --->   "%b1_12_loc = alloca i64 1"   --->   Operation 70 'alloca' 'b1_12_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 71 [1/1] (0.00ns)   --->   "%b1_11_loc = alloca i64 1"   --->   Operation 71 'alloca' 'b1_11_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 72 [1/1] (0.00ns)   --->   "%b1_10_loc = alloca i64 1"   --->   Operation 72 'alloca' 'b1_10_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 73 [1/1] (0.00ns)   --->   "%b1_9_loc = alloca i64 1"   --->   Operation 73 'alloca' 'b1_9_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 74 [1/1] (0.00ns)   --->   "%b1_8_loc = alloca i64 1"   --->   Operation 74 'alloca' 'b1_8_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 75 [1/1] (0.00ns)   --->   "%b1_7_loc = alloca i64 1"   --->   Operation 75 'alloca' 'b1_7_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 76 [1/1] (0.00ns)   --->   "%b1_6_loc = alloca i64 1"   --->   Operation 76 'alloca' 'b1_6_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 77 [1/1] (0.00ns)   --->   "%b1_5_loc = alloca i64 1"   --->   Operation 77 'alloca' 'b1_5_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 78 [1/1] (0.00ns)   --->   "%b1_4_loc = alloca i64 1"   --->   Operation 78 'alloca' 'b1_4_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 79 [1/1] (0.00ns)   --->   "%b1_3_loc = alloca i64 1"   --->   Operation 79 'alloca' 'b1_3_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 80 [1/1] (0.00ns)   --->   "%b1_2_loc = alloca i64 1"   --->   Operation 80 'alloca' 'b1_2_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 81 [1/1] (0.00ns)   --->   "%b1_1_loc = alloca i64 1"   --->   Operation 81 'alloca' 'b1_1_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 82 [1/1] (0.00ns)   --->   "%b1_loc = alloca i64 1"   --->   Operation 82 'alloca' 'b1_loc' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 83 [2/2] (0.00ns)   --->   "%call_ln0 = call void @Model_Pipeline_LAYER1_LOOP, i11 %input_r, i16 %b1_loc, i16 %b1_1_loc, i16 %b1_2_loc, i16 %b1_3_loc, i16 %b1_4_loc, i16 %b1_5_loc, i16 %b1_6_loc, i16 %b1_7_loc, i16 %b1_8_loc, i16 %b1_9_loc, i16 %b1_10_loc, i16 %b1_11_loc, i16 %b1_12_loc, i16 %b1_13_loc, i16 %b1_14_loc, i16 %b1_15_loc, i16 %b1_16_loc, i16 %b1_17_loc, i16 %b1_18_loc, i16 %b1_19_loc, i16 %b1_20_loc, i16 %b1_21_loc, i16 %b1_22_loc, i16 %b1_23_loc, i16 %b1_24_loc, i11 %p_ZL2w1_0, i11 %p_ZL2w1_1, i11 %p_ZL2w1_2, i11 %p_ZL2w1_3, i12 %p_ZL2w1_4, i11 %p_ZL2w1_5, i11 %p_ZL2w1_6, i11 %p_ZL2w1_7, i11 %p_ZL2w1_8, i11 %p_ZL2w1_9, i11 %p_ZL2w1_10, i11 %p_ZL2w1_11, i11 %p_ZL2w1_12, i11 %p_ZL2w1_13, i11 %p_ZL2w1_14, i12 %p_ZL2w1_15, i11 %p_ZL2w1_16, i11 %p_ZL2w1_17, i11 %p_ZL2w1_18, i11 %p_ZL2w1_19, i11 %p_ZL2w1_20, i11 %p_ZL2w1_21, i11 %p_ZL2w1_22, i11 %p_ZL2w1_23, i11 %p_ZL2w1_24"   --->   Operation 83 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+
+State 2 <SV = 1> <Delay = 0.00>
+ST_2 : Operation 84 [1/2] (0.00ns)   --->   "%call_ln0 = call void @Model_Pipeline_LAYER1_LOOP, i11 %input_r, i16 %b1_loc, i16 %b1_1_loc, i16 %b1_2_loc, i16 %b1_3_loc, i16 %b1_4_loc, i16 %b1_5_loc, i16 %b1_6_loc, i16 %b1_7_loc, i16 %b1_8_loc, i16 %b1_9_loc, i16 %b1_10_loc, i16 %b1_11_loc, i16 %b1_12_loc, i16 %b1_13_loc, i16 %b1_14_loc, i16 %b1_15_loc, i16 %b1_16_loc, i16 %b1_17_loc, i16 %b1_18_loc, i16 %b1_19_loc, i16 %b1_20_loc, i16 %b1_21_loc, i16 %b1_22_loc, i16 %b1_23_loc, i16 %b1_24_loc, i11 %p_ZL2w1_0, i11 %p_ZL2w1_1, i11 %p_ZL2w1_2, i11 %p_ZL2w1_3, i12 %p_ZL2w1_4, i11 %p_ZL2w1_5, i11 %p_ZL2w1_6, i11 %p_ZL2w1_7, i11 %p_ZL2w1_8, i11 %p_ZL2w1_9, i11 %p_ZL2w1_10, i11 %p_ZL2w1_11, i11 %p_ZL2w1_12, i11 %p_ZL2w1_13, i11 %p_ZL2w1_14, i12 %p_ZL2w1_15, i11 %p_ZL2w1_16, i11 %p_ZL2w1_17, i11 %p_ZL2w1_18, i11 %p_ZL2w1_19, i11 %p_ZL2w1_20, i11 %p_ZL2w1_21, i11 %p_ZL2w1_22, i11 %p_ZL2w1_23, i11 %p_ZL2w1_24"   --->   Operation 84 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+
+State 3 <SV = 2> <Delay = 1.58>
+ST_3 : Operation 85 [1/1] (0.00ns)   --->   "%b1_loc_load = load i16 %b1_loc"   --->   Operation 85 'load' 'b1_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 86 [1/1] (0.00ns)   --->   "%b1_1_loc_load = load i16 %b1_1_loc"   --->   Operation 86 'load' 'b1_1_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 87 [1/1] (0.00ns)   --->   "%b1_2_loc_load = load i16 %b1_2_loc"   --->   Operation 87 'load' 'b1_2_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 88 [1/1] (0.00ns)   --->   "%b1_3_loc_load = load i16 %b1_3_loc"   --->   Operation 88 'load' 'b1_3_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 89 [1/1] (0.00ns)   --->   "%b1_4_loc_load = load i16 %b1_4_loc"   --->   Operation 89 'load' 'b1_4_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 90 [1/1] (0.00ns)   --->   "%b1_5_loc_load = load i16 %b1_5_loc"   --->   Operation 90 'load' 'b1_5_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 91 [1/1] (0.00ns)   --->   "%b1_6_loc_load = load i16 %b1_6_loc"   --->   Operation 91 'load' 'b1_6_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 92 [1/1] (0.00ns)   --->   "%b1_7_loc_load = load i16 %b1_7_loc"   --->   Operation 92 'load' 'b1_7_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 93 [1/1] (0.00ns)   --->   "%b1_8_loc_load = load i16 %b1_8_loc"   --->   Operation 93 'load' 'b1_8_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 94 [1/1] (0.00ns)   --->   "%b1_9_loc_load = load i16 %b1_9_loc"   --->   Operation 94 'load' 'b1_9_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 95 [1/1] (0.00ns)   --->   "%b1_10_loc_load = load i16 %b1_10_loc"   --->   Operation 95 'load' 'b1_10_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 96 [1/1] (0.00ns)   --->   "%b1_11_loc_load = load i16 %b1_11_loc"   --->   Operation 96 'load' 'b1_11_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 97 [1/1] (0.00ns)   --->   "%b1_12_loc_load = load i16 %b1_12_loc"   --->   Operation 97 'load' 'b1_12_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 98 [1/1] (0.00ns)   --->   "%b1_13_loc_load = load i16 %b1_13_loc"   --->   Operation 98 'load' 'b1_13_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 99 [1/1] (0.00ns)   --->   "%b1_14_loc_load = load i16 %b1_14_loc"   --->   Operation 99 'load' 'b1_14_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 100 [1/1] (0.00ns)   --->   "%b1_15_loc_load = load i16 %b1_15_loc"   --->   Operation 100 'load' 'b1_15_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 101 [1/1] (0.00ns)   --->   "%b1_16_loc_load = load i16 %b1_16_loc"   --->   Operation 101 'load' 'b1_16_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 102 [1/1] (0.00ns)   --->   "%b1_17_loc_load = load i16 %b1_17_loc"   --->   Operation 102 'load' 'b1_17_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 103 [1/1] (0.00ns)   --->   "%b1_18_loc_load = load i16 %b1_18_loc"   --->   Operation 103 'load' 'b1_18_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 104 [1/1] (0.00ns)   --->   "%b1_19_loc_load = load i16 %b1_19_loc"   --->   Operation 104 'load' 'b1_19_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 105 [1/1] (0.00ns)   --->   "%b1_20_loc_load = load i16 %b1_20_loc"   --->   Operation 105 'load' 'b1_20_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 106 [1/1] (0.00ns)   --->   "%b1_21_loc_load = load i16 %b1_21_loc"   --->   Operation 106 'load' 'b1_21_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 107 [1/1] (0.00ns)   --->   "%b1_22_loc_load = load i16 %b1_22_loc"   --->   Operation 107 'load' 'b1_22_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 108 [1/1] (0.00ns)   --->   "%b1_23_loc_load = load i16 %b1_23_loc"   --->   Operation 108 'load' 'b1_23_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 109 [1/1] (0.00ns)   --->   "%b1_24_loc_load = load i16 %b1_24_loc"   --->   Operation 109 'load' 'b1_24_loc_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 110 [2/2] (1.58ns)   --->   "%call_ln0 = call void @Model_Pipeline_LAYER1_ACT, i16 %b1_loc_load, i16 %b1_1_loc_load, i16 %b1_2_loc_load, i16 %b1_3_loc_load, i16 %b1_4_loc_load, i16 %b1_5_loc_load, i16 %b1_6_loc_load, i16 %b1_7_loc_load, i16 %b1_8_loc_load, i16 %b1_9_loc_load, i16 %b1_10_loc_load, i16 %b1_11_loc_load, i16 %b1_12_loc_load, i16 %b1_13_loc_load, i16 %b1_14_loc_load, i16 %b1_15_loc_load, i16 %b1_16_loc_load, i16 %b1_17_loc_load, i16 %b1_18_loc_load, i16 %b1_19_loc_load, i16 %b1_20_loc_load, i16 %b1_21_loc_load, i16 %b1_22_loc_load, i16 %b1_23_loc_load, i16 %b1_24_loc_load, i16 %b1_24_0_loc, i16 %b1_23_0_loc, i16 %b1_22_0_loc, i16 %b1_21_0_loc, i16 %b1_20_0_loc, i16 %b1_19_0_loc, i16 %b1_18_0_loc, i16 %b1_17_0_loc, i16 %b1_16_0_loc, i16 %b1_15_0_loc, i16 %b1_14_0_loc, i16 %b1_13_0_loc, i16 %b1_12_0_loc, i16 %b1_11_0_loc, i16 %b1_10_0_loc, i16 %b1_9_0_loc, i16 %b1_8_0_loc, i16 %b1_7_0_loc, i16 %b1_6_0_loc, i16 %b1_5_0_loc, i16 %b1_4_0_loc, i16 %b1_3_0_loc, i16 %b1_2_0_loc, i16 %b1_1_0_loc, i16 %b1_0_loc, i11 %w1_b"   --->   Operation 110 'call' 'call_ln0' <Predicate = true> <Delay = 1.58> <CoreType = "Generic">   --->   Generic Core
+
+State 4 <SV = 3> <Delay = 0.00>
+ST_4 : Operation 111 [1/2] (0.00ns)   --->   "%call_ln0 = call void @Model_Pipeline_LAYER1_ACT, i16 %b1_loc_load, i16 %b1_1_loc_load, i16 %b1_2_loc_load, i16 %b1_3_loc_load, i16 %b1_4_loc_load, i16 %b1_5_loc_load, i16 %b1_6_loc_load, i16 %b1_7_loc_load, i16 %b1_8_loc_load, i16 %b1_9_loc_load, i16 %b1_10_loc_load, i16 %b1_11_loc_load, i16 %b1_12_loc_load, i16 %b1_13_loc_load, i16 %b1_14_loc_load, i16 %b1_15_loc_load, i16 %b1_16_loc_load, i16 %b1_17_loc_load, i16 %b1_18_loc_load, i16 %b1_19_loc_load, i16 %b1_20_loc_load, i16 %b1_21_loc_load, i16 %b1_22_loc_load, i16 %b1_23_loc_load, i16 %b1_24_loc_load, i16 %b1_24_0_loc, i16 %b1_23_0_loc, i16 %b1_22_0_loc, i16 %b1_21_0_loc, i16 %b1_20_0_loc, i16 %b1_19_0_loc, i16 %b1_18_0_loc, i16 %b1_17_0_loc, i16 %b1_16_0_loc, i16 %b1_15_0_loc, i16 %b1_14_0_loc, i16 %b1_13_0_loc, i16 %b1_12_0_loc, i16 %b1_11_0_loc, i16 %b1_10_0_loc, i16 %b1_9_0_loc, i16 %b1_8_0_loc, i16 %b1_7_0_loc, i16 %b1_6_0_loc, i16 %b1_5_0_loc, i16 %b1_4_0_loc, i16 %b1_3_0_loc, i16 %b1_2_0_loc, i16 %b1_1_0_loc, i16 %b1_0_loc, i11 %w1_b"   --->   Operation 111 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+
+State 5 <SV = 4> <Delay = 3.20>
+ST_5 : Operation 112 [1/1] (0.00ns)   --->   "%b1_24_0_loc_load = load i16 %b1_24_0_loc"   --->   Operation 112 'load' 'b1_24_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 113 [1/1] (0.00ns)   --->   "%b1_23_0_loc_load = load i16 %b1_23_0_loc"   --->   Operation 113 'load' 'b1_23_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 114 [1/1] (0.00ns)   --->   "%b1_22_0_loc_load = load i16 %b1_22_0_loc"   --->   Operation 114 'load' 'b1_22_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 115 [1/1] (0.00ns)   --->   "%b1_21_0_loc_load = load i16 %b1_21_0_loc"   --->   Operation 115 'load' 'b1_21_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 116 [1/1] (0.00ns)   --->   "%b1_20_0_loc_load = load i16 %b1_20_0_loc"   --->   Operation 116 'load' 'b1_20_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 117 [1/1] (0.00ns)   --->   "%b1_19_0_loc_load = load i16 %b1_19_0_loc"   --->   Operation 117 'load' 'b1_19_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 118 [1/1] (0.00ns)   --->   "%b1_18_0_loc_load = load i16 %b1_18_0_loc"   --->   Operation 118 'load' 'b1_18_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 119 [1/1] (0.00ns)   --->   "%b1_17_0_loc_load = load i16 %b1_17_0_loc"   --->   Operation 119 'load' 'b1_17_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 120 [1/1] (0.00ns)   --->   "%b1_16_0_loc_load = load i16 %b1_16_0_loc"   --->   Operation 120 'load' 'b1_16_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 121 [1/1] (0.00ns)   --->   "%b1_15_0_loc_load = load i16 %b1_15_0_loc"   --->   Operation 121 'load' 'b1_15_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 122 [1/1] (0.00ns)   --->   "%b1_14_0_loc_load = load i16 %b1_14_0_loc"   --->   Operation 122 'load' 'b1_14_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 123 [1/1] (0.00ns)   --->   "%b1_13_0_loc_load = load i16 %b1_13_0_loc"   --->   Operation 123 'load' 'b1_13_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 124 [1/1] (0.00ns)   --->   "%b1_12_0_loc_load = load i16 %b1_12_0_loc"   --->   Operation 124 'load' 'b1_12_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 125 [1/1] (0.00ns)   --->   "%b1_11_0_loc_load = load i16 %b1_11_0_loc"   --->   Operation 125 'load' 'b1_11_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 126 [1/1] (0.00ns)   --->   "%b1_10_0_loc_load = load i16 %b1_10_0_loc"   --->   Operation 126 'load' 'b1_10_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 127 [1/1] (0.00ns)   --->   "%b1_9_0_loc_load = load i16 %b1_9_0_loc"   --->   Operation 127 'load' 'b1_9_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 128 [1/1] (0.00ns)   --->   "%b1_8_0_loc_load = load i16 %b1_8_0_loc"   --->   Operation 128 'load' 'b1_8_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 129 [1/1] (0.00ns)   --->   "%b1_7_0_loc_load = load i16 %b1_7_0_loc"   --->   Operation 129 'load' 'b1_7_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 130 [1/1] (0.00ns)   --->   "%b1_6_0_loc_load = load i16 %b1_6_0_loc"   --->   Operation 130 'load' 'b1_6_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 131 [1/1] (0.00ns)   --->   "%b1_5_0_loc_load = load i16 %b1_5_0_loc"   --->   Operation 131 'load' 'b1_5_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 132 [1/1] (0.00ns)   --->   "%b1_4_0_loc_load = load i16 %b1_4_0_loc"   --->   Operation 132 'load' 'b1_4_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 133 [1/1] (0.00ns)   --->   "%b1_3_0_loc_load = load i16 %b1_3_0_loc"   --->   Operation 133 'load' 'b1_3_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 134 [1/1] (0.00ns)   --->   "%b1_2_0_loc_load = load i16 %b1_2_0_loc"   --->   Operation 134 'load' 'b1_2_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 135 [1/1] (0.00ns)   --->   "%b1_1_0_loc_load = load i16 %b1_1_0_loc"   --->   Operation 135 'load' 'b1_1_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 136 [1/1] (0.00ns)   --->   "%b1_0_loc_load = load i16 %b1_0_loc"   --->   Operation 136 'load' 'b1_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 137 [2/2] (3.20ns)   --->   "%call_ln0 = call void @Model_Pipeline_LAYER2_LOOP, i16 %b1_0_loc_load, i16 %b1_1_0_loc_load, i16 %b1_2_0_loc_load, i16 %b1_3_0_loc_load, i16 %b1_4_0_loc_load, i16 %b1_5_0_loc_load, i16 %b1_6_0_loc_load, i16 %b1_7_0_loc_load, i16 %b1_8_0_loc_load, i16 %b1_9_0_loc_load, i16 %b1_10_0_loc_load, i16 %b1_11_0_loc_load, i16 %b1_12_0_loc_load, i16 %b1_13_0_loc_load, i16 %b1_14_0_loc_load, i16 %b1_15_0_loc_load, i16 %b1_16_0_loc_load, i16 %b1_17_0_loc_load, i16 %b1_18_0_loc_load, i16 %b1_19_0_loc_load, i16 %b1_20_0_loc_load, i16 %b1_21_0_loc_load, i16 %b1_22_0_loc_load, i16 %b1_23_0_loc_load, i16 %b1_24_0_loc_load, i16 %b2_loc, i16 %b2_1_loc, i16 %b2_2_loc, i16 %b2_3_loc, i16 %b2_4_loc, i16 %b2_5_loc, i16 %b2_6_loc, i16 %b2_7_loc, i16 %b2_8_loc, i16 %b2_9_loc, i13 %p_ZL2w2_0, i12 %p_ZL2w2_1, i12 %p_ZL2w2_2, i12 %p_ZL2w2_3, i13 %p_ZL2w2_4, i12 %p_ZL2w2_5, i12 %p_ZL2w2_6, i12 %p_ZL2w2_7, i12 %p_ZL2w2_8, i13 %p_ZL2w2_9"   --->   Operation 137 'call' 'call_ln0' <Predicate = true> <Delay = 3.20> <CoreType = "Generic">   --->   Generic Core
+
+State 6 <SV = 5> <Delay = 0.00>
+ST_6 : Operation 138 [1/2] (0.00ns)   --->   "%call_ln0 = call void @Model_Pipeline_LAYER2_LOOP, i16 %b1_0_loc_load, i16 %b1_1_0_loc_load, i16 %b1_2_0_loc_load, i16 %b1_3_0_loc_load, i16 %b1_4_0_loc_load, i16 %b1_5_0_loc_load, i16 %b1_6_0_loc_load, i16 %b1_7_0_loc_load, i16 %b1_8_0_loc_load, i16 %b1_9_0_loc_load, i16 %b1_10_0_loc_load, i16 %b1_11_0_loc_load, i16 %b1_12_0_loc_load, i16 %b1_13_0_loc_load, i16 %b1_14_0_loc_load, i16 %b1_15_0_loc_load, i16 %b1_16_0_loc_load, i16 %b1_17_0_loc_load, i16 %b1_18_0_loc_load, i16 %b1_19_0_loc_load, i16 %b1_20_0_loc_load, i16 %b1_21_0_loc_load, i16 %b1_22_0_loc_load, i16 %b1_23_0_loc_load, i16 %b1_24_0_loc_load, i16 %b2_loc, i16 %b2_1_loc, i16 %b2_2_loc, i16 %b2_3_loc, i16 %b2_4_loc, i16 %b2_5_loc, i16 %b2_6_loc, i16 %b2_7_loc, i16 %b2_8_loc, i16 %b2_9_loc, i13 %p_ZL2w2_0, i12 %p_ZL2w2_1, i12 %p_ZL2w2_2, i12 %p_ZL2w2_3, i13 %p_ZL2w2_4, i12 %p_ZL2w2_5, i12 %p_ZL2w2_6, i12 %p_ZL2w2_7, i12 %p_ZL2w2_8, i13 %p_ZL2w2_9"   --->   Operation 138 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+
+State 7 <SV = 6> <Delay = 1.58>
+ST_7 : Operation 139 [1/1] (0.00ns)   --->   "%b2_loc_load = load i16 %b2_loc"   --->   Operation 139 'load' 'b2_loc_load' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 140 [1/1] (0.00ns)   --->   "%b2_1_loc_load = load i16 %b2_1_loc"   --->   Operation 140 'load' 'b2_1_loc_load' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 141 [1/1] (0.00ns)   --->   "%b2_2_loc_load = load i16 %b2_2_loc"   --->   Operation 141 'load' 'b2_2_loc_load' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 142 [1/1] (0.00ns)   --->   "%b2_3_loc_load = load i16 %b2_3_loc"   --->   Operation 142 'load' 'b2_3_loc_load' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 143 [1/1] (0.00ns)   --->   "%b2_4_loc_load = load i16 %b2_4_loc"   --->   Operation 143 'load' 'b2_4_loc_load' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 144 [1/1] (0.00ns)   --->   "%b2_5_loc_load = load i16 %b2_5_loc"   --->   Operation 144 'load' 'b2_5_loc_load' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 145 [1/1] (0.00ns)   --->   "%b2_6_loc_load = load i16 %b2_6_loc"   --->   Operation 145 'load' 'b2_6_loc_load' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 146 [1/1] (0.00ns)   --->   "%b2_7_loc_load = load i16 %b2_7_loc"   --->   Operation 146 'load' 'b2_7_loc_load' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 147 [1/1] (0.00ns)   --->   "%b2_8_loc_load = load i16 %b2_8_loc"   --->   Operation 147 'load' 'b2_8_loc_load' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 148 [1/1] (0.00ns)   --->   "%b2_9_loc_load = load i16 %b2_9_loc"   --->   Operation 148 'load' 'b2_9_loc_load' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 149 [2/2] (1.58ns)   --->   "%call_ln0 = call void @Model_Pipeline_LAYER2_ACT, i16 %b2_2_loc_load, i16 %b2_3_loc_load, i16 %b2_4_loc_load, i16 %b2_5_loc_load, i16 %b2_6_loc_load, i16 %b2_7_loc_load, i16 %b2_8_loc_load, i16 %b2_9_loc_load, i16 %b2_1_loc_load, i16 %b2_loc_load, i16 %b2_7_0_loc, i16 %b2_6_0_loc, i16 %b2_5_0_loc, i16 %b2_4_0_loc, i16 %b2_3_0_loc, i16 %b2_2_0_loc, i16 %b2_1_0_loc, i16 %b2_0_loc, i16 %b2_8_0_loc, i16 %b2_9_0_loc, i10 %w2_b"   --->   Operation 149 'call' 'call_ln0' <Predicate = true> <Delay = 1.58> <CoreType = "Generic">   --->   Generic Core
+
+State 8 <SV = 7> <Delay = 0.00>
+ST_8 : Operation 150 [1/2] (0.00ns)   --->   "%call_ln0 = call void @Model_Pipeline_LAYER2_ACT, i16 %b2_2_loc_load, i16 %b2_3_loc_load, i16 %b2_4_loc_load, i16 %b2_5_loc_load, i16 %b2_6_loc_load, i16 %b2_7_loc_load, i16 %b2_8_loc_load, i16 %b2_9_loc_load, i16 %b2_1_loc_load, i16 %b2_loc_load, i16 %b2_7_0_loc, i16 %b2_6_0_loc, i16 %b2_5_0_loc, i16 %b2_4_0_loc, i16 %b2_3_0_loc, i16 %b2_2_0_loc, i16 %b2_1_0_loc, i16 %b2_0_loc, i16 %b2_8_0_loc, i16 %b2_9_0_loc, i10 %w2_b"   --->   Operation 150 'call' 'call_ln0' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+
+State 9 <SV = 8> <Delay = 2.54>
+ST_9 : Operation 151 [1/1] (0.00ns)   --->   "%b2_7_0_loc_load = load i16 %b2_7_0_loc"   --->   Operation 151 'load' 'b2_7_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 152 [1/1] (0.00ns)   --->   "%b2_6_0_loc_load = load i16 %b2_6_0_loc"   --->   Operation 152 'load' 'b2_6_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 153 [1/1] (0.00ns)   --->   "%b2_5_0_loc_load = load i16 %b2_5_0_loc"   --->   Operation 153 'load' 'b2_5_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 154 [1/1] (0.00ns)   --->   "%b2_4_0_loc_load = load i16 %b2_4_0_loc"   --->   Operation 154 'load' 'b2_4_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 155 [1/1] (0.00ns)   --->   "%b2_3_0_loc_load = load i16 %b2_3_0_loc"   --->   Operation 155 'load' 'b2_3_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 156 [1/1] (0.00ns)   --->   "%b2_2_0_loc_load = load i16 %b2_2_0_loc"   --->   Operation 156 'load' 'b2_2_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 157 [1/1] (0.00ns)   --->   "%b2_1_0_loc_load = load i16 %b2_1_0_loc"   --->   Operation 157 'load' 'b2_1_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 158 [1/1] (0.00ns)   --->   "%b2_0_loc_load = load i16 %b2_0_loc"   --->   Operation 158 'load' 'b2_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 159 [1/1] (0.00ns)   --->   "%b2_8_0_loc_load = load i16 %b2_8_0_loc"   --->   Operation 159 'load' 'b2_8_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 160 [1/1] (0.00ns)   --->   "%b2_9_0_loc_load = load i16 %b2_9_0_loc"   --->   Operation 160 'load' 'b2_9_0_loc_load' <Predicate = true> <Delay = 0.00>
+ST_9 : Operation 161 [2/2] (2.54ns)   --->   "%call_ln0 = call void @Model_Pipeline_COPMARE, i16 %b2_0_loc_load, i16 %b2_1_0_loc_load, i16 %b2_2_0_loc_load, i16 %b2_3_0_loc_load, i16 %b2_4_0_loc_load, i16 %b2_5_0_loc_load, i16 %b2_6_0_loc_load, i16 %b2_7_0_loc_load, i16 %b2_8_0_loc_load, i16 %b2_9_0_loc_load, i32 %max_i_loc"   --->   Operation 161 'call' 'call_ln0' <Predicate = true> <Delay = 2.54> <CoreType = "Generic">   --->   Generic Core
+
+State 10 <SV = 9> <Delay = 4.91>
+ST_10 : Operation 162 [1/2] (4.91ns)   --->   "%call_ln0 = call void @Model_Pipeline_COPMARE, i16 %b2_0_loc_load, i16 %b2_1_0_loc_load, i16 %b2_2_0_loc_load, i16 %b2_3_0_loc_load, i16 %b2_4_0_loc_load, i16 %b2_5_0_loc_load, i16 %b2_6_0_loc_load, i16 %b2_7_0_loc_load, i16 %b2_8_0_loc_load, i16 %b2_9_0_loc_load, i32 %max_i_loc"   --->   Operation 162 'call' 'call_ln0' <Predicate = true> <Delay = 4.91> <CoreType = "Generic">   --->   Generic Core
+
+State 11 <SV = 10> <Delay = 0.00>
+ST_11 : Operation 163 [1/1] (0.00ns)   --->   "%max_i_loc_load = load i32 %max_i_loc"   --->   Operation 163 'load' 'max_i_loc_load' <Predicate = true> <Delay = 0.00>
+ST_11 : Operation 164 [1/1] (0.00ns)   --->   "%ret_ln107 = ret i32 %max_i_loc_load" [model.cpp:107]   --->   Operation 164 'ret' 'ret_ln107' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 10.000ns, clock uncertainty: 2.700ns.
+
+ <State 1>: 0.000ns
+The critical path consists of the following:
+
+ <State 2>: 0.000ns
+The critical path consists of the following:
+
+ <State 3>: 1.588ns
+The critical path consists of the following:
+	'load' operation 16 bit ('b1_loc_load') on local variable 'b1_loc' [111]  (0.000 ns)
+	'call' operation 0 bit ('call_ln0') to 'Model_Pipeline_LAYER1_ACT' [136]  (1.588 ns)
+
+ <State 4>: 0.000ns
+The critical path consists of the following:
+
+ <State 5>: 3.205ns
+The critical path consists of the following:
+	'load' operation 16 bit ('b1_24_0_loc_load') on local variable 'b1_24_0_loc' [137]  (0.000 ns)
+	'call' operation 0 bit ('call_ln0') to 'Model_Pipeline_LAYER2_LOOP' [162]  (3.205 ns)
+
+ <State 6>: 0.000ns
+The critical path consists of the following:
+
+ <State 7>: 1.588ns
+The critical path consists of the following:
+	'load' operation 16 bit ('b2_loc_load') on local variable 'b2_loc' [163]  (0.000 ns)
+	'call' operation 0 bit ('call_ln0') to 'Model_Pipeline_LAYER2_ACT' [173]  (1.588 ns)
+
+ <State 8>: 0.000ns
+The critical path consists of the following:
+
+ <State 9>: 2.542ns
+The critical path consists of the following:
+	'load' operation 16 bit ('b2_7_0_loc_load') on local variable 'b2_7_0_loc' [174]  (0.000 ns)
+	'call' operation 0 bit ('call_ln0') to 'Model_Pipeline_COPMARE' [184]  (2.542 ns)
+
+ <State 10>: 4.911ns
+The critical path consists of the following:
+	'call' operation 0 bit ('call_ln0') to 'Model_Pipeline_COPMARE' [184]  (4.911 ns)
+
+ <State 11>: 0.000ns
+The critical path consists of the following:
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+	State 5
+	State 6
+	State 7
+	State 8
+	State 9
+	State 10
+	State 11
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

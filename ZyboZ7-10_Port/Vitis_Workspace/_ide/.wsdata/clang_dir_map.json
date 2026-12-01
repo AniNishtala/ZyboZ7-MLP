@@ -1,0 +1,17 @@
+{
+  "workspaceRoot": "C:\\Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP",
+  "mapping": {
+    "component_sol4\\..\\tb_model.cpp": "component_sol4",
+    "component_sol3\\..\\model.cpp": "component_sol3",
+    "component_sol2\\..\\model.cpp": "component_sol2",
+    "component_sol4\\..\\model_sol4.cpp": "component_sol4",
+    "component_sol4\\..\\test_data.dat": "component_sol4",
+    "component_sol2\\..\\test_data.dat": "component_sol2",
+    "component_sol3\\..\\test_data.dat": "component_sol3",
+    "component_interface_stream\\..\\test_data.dat": "component_interface_stream",
+    "component_interface_stream\\..\\model.cpp": "component_interface_stream",
+    "component_sol3\\..\\tb_model.cpp": "component_sol3",
+    "component_sol2\\..\\tb_model.cpp": "component_sol2",
+    "component_interface_stream\\..\\tb_model.cpp": "component_interface_stream"
+  }
+}

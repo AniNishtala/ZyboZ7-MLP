@@ -1,0 +1,54 @@
+{
+  "0": {
+    "basicblocks": 3,
+    "calls": "1",
+    "control_depth": 0,
+    "def_use_depth": 7,
+    "file": "model.cpp",
+    "fileloc": 110,
+    "instructions": 27,
+    "loads": {
+      "T": 1
+    },
+    "memory_accesses": 2,
+    "name": "mlp_top",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 3660
+  },
+  "1": {
+    "basicblocks": 87,
+    "calls": "2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2",
+    "control_depth": 2,
+    "def_use_depth": 5,
+    "file": "model.cpp",
+    "fileloc": 52,
+    "instructions": 903,
+    "loads": {
+      "G": 37,
+      "L": 71
+    },
+    "memory_accesses": 215,
+    "name": "Model",
+    "stores": {
+      "L": 106
+    },
+    "total_instructions": 3633
+  },
+  "2": {
+    "basicblocks": 10,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 6,
+    "file": "model.cpp",
+    "fileloc": 10,
+    "instructions": 78,
+    "memory_accesses": 0,
+    "name": "Activation",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 78
+  }
+}

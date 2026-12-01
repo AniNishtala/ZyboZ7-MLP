@@ -1,0 +1,328 @@
+
+
+================================================================
+== Synthesis Summary Report of 'mlp_top'
+================================================================
++ General Information: 
+    * Date:           Tue Dec  1 12:15:43 2026
+    * Version:        2025.1 (Build 6135595 on May 21 2025)
+    * Project:        component_sol4
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: zynq
+    * Target device:  xc7z010-clg400-1
+    
+
++ Performance & Resource Estimates: 
+    
+    PS: '+' for module; 'o' for loop; '*' for dataflow
+    +--------------------------------------+------+------+---------+-----------+----------+---------+------+----------+----------+----------+-----------+------------+-----+
+    |                Modules               | Issue|      |       Latency       | Iteration|         | Trip |          |          |          |           |            |     |
+    |                & Loops               | Type | Slack| (cycles)|    (ns)   |  Latency | Interval| Count| Pipelined|   BRAM   |    DSP   |     FF    |     LUT    | URAM|
+    +--------------------------------------+------+------+---------+-----------+----------+---------+------+----------+----------+----------+-----------+------------+-----+
+    |+ mlp_top                             |     -|  0.03|      891|  8.910e+03|         -|      892|     -|        no|  25 (20%)|  16 (20%)|  2296 (6%)|  3798 (21%)|    -|
+    | + Model_Fused                        |     -|  0.03|      890|  8.900e+03|         -|      890|     -|        no|  25 (20%)|  16 (20%)|  2075 (5%)|  3597 (20%)|    -|
+    |  + Model_Fused_Pipeline_LAYER1_LOOP  |     -|  0.03|      787|  7.870e+03|         -|      785|     -|    rewind|  25 (20%)|         -|   735 (2%)|   1435 (8%)|    -|
+    |   o LAYER1_LOOP                      |     -|  7.30|      785|  7.850e+03|         3|        1|   784|       yes|         -|         -|          -|           -|    -|
+    |  + Model_Fused_Pipeline_LAYER1_ACT   |     -|  0.67|       33|    330.000|         -|       26|     -|    rewind|         -|    3 (3%)|   437 (1%)|    769 (4%)|    -|
+    |   o LAYER1_ACT                       |     -|  7.30|       31|    310.000|         8|        1|    25|       yes|         -|         -|          -|           -|    -|
+    |  + Model_Fused_Pipeline_LAYER2_LOOP  |     -|  2.34|       30|    300.000|         -|       26|     -|    rewind|         -|  10 (12%)|   362 (1%)|    329 (1%)|    -|
+    |   o LAYER2_LOOP                      |     -|  7.30|       28|    280.000|         5|        1|    25|       yes|         -|         -|          -|           -|    -|
+    |  + Model_Fused_Pipeline_LAYER2_ACT   |     -|  0.67|       18|    180.000|         -|       11|     -|    rewind|         -|    3 (3%)|   434 (1%)|    706 (4%)|    -|
+    |   o LAYER2_ACT                       |     -|  7.30|       16|    160.000|         8|        1|    10|       yes|         -|         -|          -|           -|    -|
+    |  + Model_Fused_Pipeline_COPMARE      |     -|  0.51|       12|    120.000|         -|       11|     -|    rewind|         -|         -|   59 (~0%)|   153 (~0%)|    -|
+    |   o COPMARE                          |     -|  7.30|       10|    100.000|         2|        1|    10|       yes|         -|         -|          -|           -|    -|
+    +--------------------------------------+------+------+---------+-----------+----------+---------+------+----------+----------+----------+-----------+------------+-----+
+
+
+================================================================
+== HW Interfaces
+================================================================
+* S_AXILITE Interfaces
++---------------+------------+---------------+--------+----------+
+| Interface     | Data Width | Address Width | Offset | Register |
++---------------+------------+---------------+--------+----------+
+| s_axi_control | 32         | 8             | 128    | 0        |
++---------------+------------+---------------+--------+----------+
+
+* S_AXILITE Registers
++---------------+---------------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+| Interface     | Register      | Offset | Width | Access | Description                      | Bit Fields                                                           |
++---------------+---------------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+| s_axi_control | CTRL          | 0x00   | 32    | RW     | Control signals                  | 0=AP_START 1=AP_DONE 2=AP_IDLE 3=AP_READY 7=AUTO_RESTART 9=INTERRUPT |
+| s_axi_control | GIER          | 0x04   | 32    | RW     | Global Interrupt Enable Register | 0=Enable                                                             |
+| s_axi_control | IP_IER        | 0x08   | 32    | RW     | IP Interrupt Enable Register     | 0=CHAN0_INT_EN 1=CHAN1_INT_EN                                        |
+| s_axi_control | IP_ISR        | 0x0c   | 32    | RW     | IP Interrupt Status Register     | 0=CHAN0_INT_ST 1=CHAN1_INT_ST                                        |
+| s_axi_control | output_r      | 0x10   | 32    | R      | Data signal of output_r          |                                                                      |
+| s_axi_control | output_r_ctrl | 0x14   | 32    | R      | Control signal of output_r       | 0=output_r_ap_vld                                                    |
++---------------+---------------+--------+-------+--------+----------------------------------+----------------------------------------------------------------------+
+
+* TOP LEVEL CONTROL
++-----------+------------+-----------+
+| Interface | Type       | Ports     |
++-----------+------------+-----------+
+| ap_clk    | clock      | ap_clk    |
+| ap_rst_n  | reset      | ap_rst_n  |
+| interrupt | interrupt  | interrupt |
+| ap_ctrl   | ap_ctrl_hs |           |
++-----------+------------+-----------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------+-----------+----------------------+
+| Argument | Direction | Datatype             |
++----------+-----------+----------------------+
+| img_bits | in        | unsigned int const * |
+| output   | out       | int*                 |
++----------+-----------+----------------------+
+
+* SW-to-HW Mapping
++----------+---------------+----------+-----------------------------------------+
+| Argument | HW Interface  | HW Type  | HW Info                                 |
++----------+---------------+----------+-----------------------------------------+
+| img_bits | s_axi_control | memory   | name=img_bits offset=128 range=128      |
+| output   | s_axi_control | register | name=output_r offset=0x10 range=32      |
+| output   | s_axi_control | register | name=output_r_ctrl offset=0x14 range=32 |
++----------+---------------+----------+-----------------------------------------+
+
+
+================================================================
+== M_AXI Burst Information
+================================================================
+ Note: All burst requests might be further partitioned into multiple requests during RTL generation based on max_read_burst_length or max_write_burst_length settings.
+
+
+================================================================
+== Bind Op Report
+================================================================
++-----------------------------------------+-----+--------+-----------------+-----------+--------------------------+---------+
+| Name                                    | DSP | Pragma | Variable        | Op        | Impl                     | Latency |
++-----------------------------------------+-----+--------+-----------------+-----------+--------------------------+---------+
+| + mlp_top                               | 16  |        |                 |           |                          |         |
+|  + Model_Fused                          | 16  |        |                 |           |                          |         |
+|   + Model_Fused_Pipeline_LAYER1_LOOP    | 0   |        |                 |           |                          |         |
+|     icmp_ln53_fu_900_p2                 |     |        | icmp_ln53       | seteq     | auto                     | 0       |
+|     add_ln53_fu_906_p2                  |     |        | add_ln53        | add       | fabric                   | 0       |
+|     shl_ln56_fu_967_p2                  |     |        | shl_ln56        | shl       | auto_pipe                | 0       |
+|     and_ln56_fu_1048_p2                 |     |        | and_ln56        | and       | auto                     | 0       |
+|     bit_fu_1053_p2                      |     |        | bit             | seteq     | auto                     | 0       |
+|     b1_25_fu_1062_p2                    |     |        | b1_25           | add       | fabric                   | 0       |
+|     b1_26_fu_1071_p2                    |     |        | b1_26           | add       | fabric                   | 0       |
+|     b1_27_fu_1080_p2                    |     |        | b1_27           | add       | fabric                   | 0       |
+|     b1_28_fu_1089_p2                    |     |        | b1_28           | add       | fabric                   | 0       |
+|     b1_29_fu_1098_p2                    |     |        | b1_29           | add       | fabric                   | 0       |
+|     b1_30_fu_1107_p2                    |     |        | b1_30           | add       | fabric                   | 0       |
+|     b1_31_fu_1116_p2                    |     |        | b1_31           | add       | fabric                   | 0       |
+|     b1_32_fu_1125_p2                    |     |        | b1_32           | add       | fabric                   | 0       |
+|     b1_33_fu_1134_p2                    |     |        | b1_33           | add       | fabric                   | 0       |
+|     b1_34_fu_1143_p2                    |     |        | b1_34           | add       | fabric                   | 0       |
+|     b1_35_fu_1152_p2                    |     |        | b1_35           | add       | fabric                   | 0       |
+|     b1_36_fu_1161_p2                    |     |        | b1_36           | add       | fabric                   | 0       |
+|     b1_37_fu_1170_p2                    |     |        | b1_37           | add       | fabric                   | 0       |
+|     b1_38_fu_1179_p2                    |     |        | b1_38           | add       | fabric                   | 0       |
+|     b1_39_fu_1188_p2                    |     |        | b1_39           | add       | fabric                   | 0       |
+|     b1_40_fu_1197_p2                    |     |        | b1_40           | add       | fabric                   | 0       |
+|     b1_41_fu_1206_p2                    |     |        | b1_41           | add       | fabric                   | 0       |
+|     b1_42_fu_1215_p2                    |     |        | b1_42           | add       | fabric                   | 0       |
+|     b1_43_fu_1224_p2                    |     |        | b1_43           | add       | fabric                   | 0       |
+|     b1_44_fu_1233_p2                    |     |        | b1_44           | add       | fabric                   | 0       |
+|     b1_45_fu_1242_p2                    |     |        | b1_45           | add       | fabric                   | 0       |
+|     b1_46_fu_1251_p2                    |     |        | b1_46           | add       | fabric                   | 0       |
+|     b1_47_fu_1260_p2                    |     |        | b1_47           | add       | fabric                   | 0       |
+|     b1_48_fu_1269_p2                    |     |        | b1_48           | add       | fabric                   | 0       |
+|     b1_49_fu_1278_p2                    |     |        | b1_49           | add       | fabric                   | 0       |
+|     b1_74_fu_1284_p3                    |     |        | b1_74           | select    | auto_sel                 | 0       |
+|     b1_73_fu_1292_p3                    |     |        | b1_73           | select    | auto_sel                 | 0       |
+|     b1_72_fu_1300_p3                    |     |        | b1_72           | select    | auto_sel                 | 0       |
+|     b1_71_fu_1308_p3                    |     |        | b1_71           | select    | auto_sel                 | 0       |
+|     b1_70_fu_1316_p3                    |     |        | b1_70           | select    | auto_sel                 | 0       |
+|     b1_69_fu_1324_p3                    |     |        | b1_69           | select    | auto_sel                 | 0       |
+|     b1_68_fu_1332_p3                    |     |        | b1_68           | select    | auto_sel                 | 0       |
+|     b1_67_fu_1340_p3                    |     |        | b1_67           | select    | auto_sel                 | 0       |
+|     b1_66_fu_1348_p3                    |     |        | b1_66           | select    | auto_sel                 | 0       |
+|     b1_65_fu_1356_p3                    |     |        | b1_65           | select    | auto_sel                 | 0       |
+|     b1_64_fu_1364_p3                    |     |        | b1_64           | select    | auto_sel                 | 0       |
+|     b1_63_fu_1372_p3                    |     |        | b1_63           | select    | auto_sel                 | 0       |
+|     b1_62_fu_1380_p3                    |     |        | b1_62           | select    | auto_sel                 | 0       |
+|     b1_61_fu_1388_p3                    |     |        | b1_61           | select    | auto_sel                 | 0       |
+|     b1_60_fu_1396_p3                    |     |        | b1_60           | select    | auto_sel                 | 0       |
+|     b1_59_fu_1404_p3                    |     |        | b1_59           | select    | auto_sel                 | 0       |
+|     b1_58_fu_1412_p3                    |     |        | b1_58           | select    | auto_sel                 | 0       |
+|     b1_57_fu_1420_p3                    |     |        | b1_57           | select    | auto_sel                 | 0       |
+|     b1_56_fu_1428_p3                    |     |        | b1_56           | select    | auto_sel                 | 0       |
+|     b1_55_fu_1436_p3                    |     |        | b1_55           | select    | auto_sel                 | 0       |
+|     b1_54_fu_1444_p3                    |     |        | b1_54           | select    | auto_sel                 | 0       |
+|     b1_53_fu_1452_p3                    |     |        | b1_53           | select    | auto_sel                 | 0       |
+|     b1_52_fu_1460_p3                    |     |        | b1_52           | select    | auto_sel                 | 0       |
+|     b1_51_fu_1468_p3                    |     |        | b1_51           | select    | auto_sel                 | 0       |
+|     b1_50_fu_1476_p3                    |     |        | b1_50           | select    | auto_sel                 | 0       |
+|   + Model_Fused_Pipeline_LAYER1_ACT     | 3   |        |                 |           |                          |         |
+|     icmp_ln68_fu_377_p2                 |     |        | icmp_ln68       | seteq     | auto                     | 0       |
+|     add_ln68_fu_383_p2                  |     |        | add_ln68        | add       | fabric                   | 0       |
+|     sparsemux_51_5_16_1_1_U53           |     |        | tmp             | sparsemux | compactencoding_dontcare | 0       |
+|     val_fu_511_p2                       |     |        | val             | add       | fabric                   | 0       |
+|     sub_ln17_fu_524_p2                  |     |        | sub_ln17        | sub       | fabric                   | 0       |
+|     abs_z_fu_529_p3                     |     |        | abs_z           | select    | auto_sel                 | 0       |
+|     mac_muladd_16s_9ns_20ns_25_4_1_U56  | 1   |        | mul_ln19        | mul       | dsp_slice                | 3       |
+|     mac_muladd_16s_9ns_20ns_25_4_1_U56  | 1   |        | add_ln19        | add       | dsp_slice                | 3       |
+|     mul_16s_7s_23_1_1_U55               | 1   |        | mul_ln19_1      | mul       | auto                     | 0       |
+|     mac_muladd_23s_16s_35s_36_4_1_U57   | 1   |        | mul_ln19_2      | mul       | dsp_slice                | 3       |
+|     mac_muladd_23s_16s_35s_36_4_1_U57   | 1   |        | add_ln19_1      | add       | dsp_slice                | 3       |
+|     ctlz_16_16_1_1_U54                  |     |        | tmp_2           | ctlz      | auto                     | 0       |
+|     add_ln21_fu_555_p2                  |     |        | add_ln21        | add       | fabric                   | 0       |
+|     shl_ln21_fu_598_p2                  |     |        | shl_ln21        | shl       | auto_pipe                | 0       |
+|     select_ln21_fu_626_p3               |     |        | select_ln21     | select    | auto_sel                 | 0       |
+|     sub_ln21_fu_634_p2                  |     |        | sub_ln21        | sub       | fabric                   | 0       |
+|     add_ln21_1_fu_643_p2                |     |        | add_ln21_1      | add       | fabric                   | 0       |
+|     not_icmp_ln21_fu_561_p2             |     |        | not_icmp_ln21   | setne     | auto                     | 0       |
+|     phi_ln21_fu_692_p2                  |     |        | phi_ln21        | and       | auto                     | 0       |
+|     y_tmp_4_fu_696_p2                   |     |        | y_tmp_4         | sub       | fabric                   | 0       |
+|     y_tmp_5_fu_702_p3                   |     |        | y_tmp_5         | select    | auto_sel                 | 0       |
+|     icmp_ln26_fu_566_p2                 |     |        | icmp_ln26       | setgt     | auto                     | 0       |
+|     icmp_ln28_fu_571_p2                 |     |        | icmp_ln28       | setlt     | auto                     | 0       |
+|     select_ln26_fu_710_p3               |     |        | select_ln26     | select    | auto_sel                 | 0       |
+|     or_ln26_fu_717_p2                   |     |        | or_ln26         | or        | auto                     | 0       |
+|     y_tmp_6_fu_721_p3                   |     |        | y_tmp_6         | select    | auto_sel                 | 0       |
+|   + Model_Fused_Pipeline_LAYER2_LOOP    | 10  |        |                 |           |                          |         |
+|     icmp_ln76_fu_395_p2                 |     |        | icmp_ln76       | seteq     | auto                     | 0       |
+|     add_ln76_fu_401_p2                  |     |        | add_ln76        | add       | fabric                   | 0       |
+|     mac_muladd_16s_13s_26ns_26_4_1_U90  | 1   |        | mul_ln81        | mul       | dsp_slice                | 3       |
+|     mac_muladd_16s_13s_26ns_26_4_1_U90  | 1   |        | add_ln81        | add       | dsp_slice                | 3       |
+|     mac_muladd_16s_12s_26ns_26_4_1_U91  | 1   |        | mul_ln81_1      | mul       | dsp_slice                | 3       |
+|     mac_muladd_16s_12s_26ns_26_4_1_U91  | 1   |        | add_ln81_1      | add       | dsp_slice                | 3       |
+|     mac_muladd_16s_12s_26ns_26_4_1_U92  | 1   |        | mul_ln81_2      | mul       | dsp_slice                | 3       |
+|     mac_muladd_16s_12s_26ns_26_4_1_U92  | 1   |        | add_ln81_2      | add       | dsp_slice                | 3       |
+|     mac_muladd_16s_12s_26ns_26_4_1_U93  | 1   |        | mul_ln81_3      | mul       | dsp_slice                | 3       |
+|     mac_muladd_16s_12s_26ns_26_4_1_U93  | 1   |        | add_ln81_3      | add       | dsp_slice                | 3       |
+|     mac_muladd_16s_13s_26ns_26_4_1_U94  | 1   |        | mul_ln81_4      | mul       | dsp_slice                | 3       |
+|     mac_muladd_16s_13s_26ns_26_4_1_U94  | 1   |        | add_ln81_4      | add       | dsp_slice                | 3       |
+|     mac_muladd_16s_12s_26ns_26_4_1_U95  | 1   |        | mul_ln81_5      | mul       | dsp_slice                | 3       |
+|     mac_muladd_16s_12s_26ns_26_4_1_U95  | 1   |        | add_ln81_5      | add       | dsp_slice                | 3       |
+|     mac_muladd_16s_12s_26ns_26_4_1_U96  | 1   |        | mul_ln81_6      | mul       | dsp_slice                | 3       |
+|     mac_muladd_16s_12s_26ns_26_4_1_U96  | 1   |        | add_ln81_6      | add       | dsp_slice                | 3       |
+|     mac_muladd_16s_12s_26ns_26_4_1_U97  | 1   |        | mul_ln81_7      | mul       | dsp_slice                | 3       |
+|     mac_muladd_16s_12s_26ns_26_4_1_U97  | 1   |        | add_ln81_7      | add       | dsp_slice                | 3       |
+|     mac_muladd_16s_12s_26ns_26_4_1_U98  | 1   |        | mul_ln81_8      | mul       | dsp_slice                | 3       |
+|     mac_muladd_16s_12s_26ns_26_4_1_U98  | 1   |        | add_ln81_8      | add       | dsp_slice                | 3       |
+|     mac_muladd_16s_13s_26ns_26_4_1_U99  | 1   |        | mul_ln81_9      | mul       | dsp_slice                | 3       |
+|     mac_muladd_16s_13s_26ns_26_4_1_U99  | 1   |        | add_ln81_9      | add       | dsp_slice                | 3       |
+|   + Model_Fused_Pipeline_LAYER2_ACT     | 3   |        |                 |           |                          |         |
+|     icmp_ln86_fu_229_p2                 |     |        | icmp_ln86       | seteq     | auto                     | 0       |
+|     add_ln86_fu_235_p2                  |     |        | add_ln86        | add       | fabric                   | 0       |
+|     sparsemux_21_4_16_1_1_U124          |     |        | tmp_5           | sparsemux | compactencoding_dontcare | 0       |
+|     val_fu_303_p2                       |     |        | val             | add       | fabric                   | 0       |
+|     sub_ln17_fu_316_p2                  |     |        | sub_ln17        | sub       | fabric                   | 0       |
+|     abs_z_fu_321_p3                     |     |        | abs_z           | select    | auto_sel                 | 0       |
+|     mac_muladd_16s_9ns_20ns_25_4_1_U127 | 1   |        | mul_ln19        | mul       | dsp_slice                | 3       |
+|     mac_muladd_16s_9ns_20ns_25_4_1_U127 | 1   |        | add_ln19        | add       | dsp_slice                | 3       |
+|     mul_16s_7s_23_1_1_U126              | 1   |        | mul_ln19_1      | mul       | auto                     | 0       |
+|     mac_muladd_23s_16s_35s_36_4_1_U128  | 1   |        | mul_ln19_2      | mul       | dsp_slice                | 3       |
+|     mac_muladd_23s_16s_35s_36_4_1_U128  | 1   |        | add_ln19_1      | add       | dsp_slice                | 3       |
+|     ctlz_16_16_1_1_U125                 |     |        | tmp_7           | ctlz      | auto                     | 0       |
+|     add_ln21_fu_347_p2                  |     |        | add_ln21        | add       | fabric                   | 0       |
+|     shl_ln21_fu_390_p2                  |     |        | shl_ln21        | shl       | auto_pipe                | 0       |
+|     select_ln21_fu_418_p3               |     |        | select_ln21     | select    | auto_sel                 | 0       |
+|     sub_ln21_fu_426_p2                  |     |        | sub_ln21        | sub       | fabric                   | 0       |
+|     add_ln21_1_fu_435_p2                |     |        | add_ln21_1      | add       | fabric                   | 0       |
+|     not_icmp_ln21_1_fu_353_p2           |     |        | not_icmp_ln21_1 | setne     | auto                     | 0       |
+|     phi_ln21_1_fu_484_p2                |     |        | phi_ln21_1      | and       | auto                     | 0       |
+|     y_tmp_1_fu_488_p2                   |     |        | y_tmp_1         | sub       | fabric                   | 0       |
+|     y_tmp_2_fu_494_p3                   |     |        | y_tmp_2         | select    | auto_sel                 | 0       |
+|     icmp_ln26_fu_358_p2                 |     |        | icmp_ln26       | setgt     | auto                     | 0       |
+|     icmp_ln28_fu_363_p2                 |     |        | icmp_ln28       | setlt     | auto                     | 0       |
+|     select_ln26_fu_502_p3               |     |        | select_ln26     | select    | auto_sel                 | 0       |
+|     or_ln26_fu_509_p2                   |     |        | or_ln26         | or        | auto                     | 0       |
+|     y_tmp_3_fu_513_p3                   |     |        | y_tmp_3         | select    | auto_sel                 | 0       |
+|   + Model_Fused_Pipeline_COPMARE        | 0   |        |                 |           |                          |         |
+|     icmp_ln96_fu_84_p2                  |     |        | icmp_ln96       | seteq     | auto                     | 0       |
+|     add_ln96_fu_90_p2                   |     |        | add_ln96        | add       | fabric                   | 0       |
+|     icmp_ln99_fu_112_p2                 |     |        | icmp_ln99       | setgt     | auto                     | 0       |
+|     select_ln99_fu_118_p3               |     |        | select_ln99     | select    | auto_sel                 | 0       |
+|     max_i_1_fu_129_p3                   |     |        | max_i_1         | select    | auto_sel                 | 0       |
++-----------------------------------------+-----+--------+-----------------+-----------+--------------------------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
++--------------------------------------+--------------+-----------+------+------+--------+------------+------+---------+------------------+
+| Name                                 | Usage        | Type      | BRAM | URAM | Pragma | Variable   | Impl | Latency | Bitwidth, Depth, |
+|                                      |              |           |      |      |        |            |      |         | Banks            |
++--------------------------------------+--------------+-----------+------+------+--------+------------+------+---------+------------------+
+| + mlp_top                            |              |           | 25   | 0    |        |            |      |         |                  |
+|   control_s_axi_U                    | interface    | s_axilite |      |      |        |            |      |         |                  |
+|  + Model_Fused                       |              |           | 25   | 0    |        |            |      |         |                  |
+|    h1_U                              | ram_1p array |           |      |      |        | h1         | auto | 1       | 16, 25, 1        |
+|    h2_U                              | ram_1p array |           |      |      |        | h2         | auto | 1       | 16, 10, 1        |
+|   + Model_Fused_Pipeline_LAYER1_LOOP |              |           | 25   | 0    |        |            |      |         |                  |
+|     p_ZL2w1_0_U                      | rom_1p       |           | 1    |      |        | p_ZL2w1_0  | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_1_U                      | rom_1p       |           | 1    |      |        | p_ZL2w1_1  | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_2_U                      | rom_1p       |           | 1    |      |        | p_ZL2w1_2  | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_3_U                      | rom_1p       |           | 1    |      |        | p_ZL2w1_3  | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_4_U                      | rom_1p       |           | 1    |      |        | p_ZL2w1_4  | auto | 1       | 12, 784, 1       |
+|     p_ZL2w1_5_U                      | rom_1p       |           | 1    |      |        | p_ZL2w1_5  | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_6_U                      | rom_1p       |           | 1    |      |        | p_ZL2w1_6  | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_7_U                      | rom_1p       |           | 1    |      |        | p_ZL2w1_7  | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_8_U                      | rom_1p       |           | 1    |      |        | p_ZL2w1_8  | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_9_U                      | rom_1p       |           | 1    |      |        | p_ZL2w1_9  | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_10_U                     | rom_1p       |           | 1    |      |        | p_ZL2w1_10 | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_11_U                     | rom_1p       |           | 1    |      |        | p_ZL2w1_11 | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_12_U                     | rom_1p       |           | 1    |      |        | p_ZL2w1_12 | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_13_U                     | rom_1p       |           | 1    |      |        | p_ZL2w1_13 | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_14_U                     | rom_1p       |           | 1    |      |        | p_ZL2w1_14 | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_15_U                     | rom_1p       |           | 1    |      |        | p_ZL2w1_15 | auto | 1       | 12, 784, 1       |
+|     p_ZL2w1_16_U                     | rom_1p       |           | 1    |      |        | p_ZL2w1_16 | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_17_U                     | rom_1p       |           | 1    |      |        | p_ZL2w1_17 | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_18_U                     | rom_1p       |           | 1    |      |        | p_ZL2w1_18 | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_19_U                     | rom_1p       |           | 1    |      |        | p_ZL2w1_19 | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_20_U                     | rom_1p       |           | 1    |      |        | p_ZL2w1_20 | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_21_U                     | rom_1p       |           | 1    |      |        | p_ZL2w1_21 | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_22_U                     | rom_1p       |           | 1    |      |        | p_ZL2w1_22 | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_23_U                     | rom_1p       |           | 1    |      |        | p_ZL2w1_23 | auto | 1       | 11, 784, 1       |
+|     p_ZL2w1_24_U                     | rom_1p       |           | 1    |      |        | p_ZL2w1_24 | auto | 1       | 11, 784, 1       |
+|   + Model_Fused_Pipeline_LAYER1_ACT  |              |           | 0    | 0    |        |            |      |         |                  |
+|     w1_b_U                           | rom_1p       |           |      |      |        | w1_b       | auto | 1       | 11, 25, 1        |
+|   + Model_Fused_Pipeline_LAYER2_LOOP |              |           | 0    | 0    |        |            |      |         |                  |
+|     p_ZL2w2_0_U                      | rom_1p       |           |      |      |        | p_ZL2w2_0  | auto | 1       | 13, 25, 1        |
+|     p_ZL2w2_1_U                      | rom_1p       |           |      |      |        | p_ZL2w2_1  | auto | 1       | 12, 25, 1        |
+|     p_ZL2w2_2_U                      | rom_1p       |           |      |      |        | p_ZL2w2_2  | auto | 1       | 12, 25, 1        |
+|     p_ZL2w2_3_U                      | rom_1p       |           |      |      |        | p_ZL2w2_3  | auto | 1       | 12, 25, 1        |
+|     p_ZL2w2_4_U                      | rom_1p       |           |      |      |        | p_ZL2w2_4  | auto | 1       | 13, 25, 1        |
+|     p_ZL2w2_5_U                      | rom_1p       |           |      |      |        | p_ZL2w2_5  | auto | 1       | 12, 25, 1        |
+|     p_ZL2w2_6_U                      | rom_1p       |           |      |      |        | p_ZL2w2_6  | auto | 1       | 12, 25, 1        |
+|     p_ZL2w2_7_U                      | rom_1p       |           |      |      |        | p_ZL2w2_7  | auto | 1       | 12, 25, 1        |
+|     p_ZL2w2_8_U                      | rom_1p       |           |      |      |        | p_ZL2w2_8  | auto | 1       | 12, 25, 1        |
+|     p_ZL2w2_9_U                      | rom_1p       |           |      |      |        | p_ZL2w2_9  | auto | 1       | 13, 25, 1        |
+|   + Model_Fused_Pipeline_LAYER2_ACT  |              |           | 0    | 0    |        |            |      |         |                  |
+|     w2_b_U                           | rom_1p       |           |      |      |        | w2_b       | auto | 1       | 10, 10, 1        |
++--------------------------------------+--------------+-----------+------+------+--------+------------+------+---------+------------------+
+
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++-----------------+---------------------------------------------------+----------------------------------------------+
+| Type            | Options                                           | Location                                     |
++-----------------+---------------------------------------------------+----------------------------------------------+
+| INLINE          | off                                               | model_sol4.cpp:46 in model_fused             |
+| PIPELINE        | II = 1                                            | model_sol4.cpp:70 in model_fused             |
+| PIPELINE        | II = 1                                            | model_sol4.cpp:88 in model_fused             |
+| PIPELINE        | II = 1                                            | model_sol4.cpp:98 in model_fused             |
+| INTERFACE       | mode = s_axilite port = return bundle = control   | model_sol4.cpp:111 in mlp_top                |
+| INTERFACE       | mode = s_axilite port = img_bits bundle = control | model_sol4.cpp:112 in mlp_top                |
+| INTERFACE       | mode = s_axilite port = output bundle = control   | model_sol4.cpp:113 in mlp_top                |
+| ARRAY_PARTITION | complete dim=0 variable=coeff                     | configs/solution4.tcl:6 in activation, coeff |
+| ARRAY_PARTITION | complete dim=1 variable=b1                        | configs/solution4.tcl:7 in model_fused, b1   |
+| ARRAY_PARTITION | complete dim=1 variable=b2                        | configs/solution4.tcl:8 in model_fused, b2   |
+| ARRAY_PARTITION | complete dim=2 variable=w1                        | configs/solution4.tcl:10 in model_fused, w1  |
+| ARRAY_PARTITION | complete dim=2 variable=w2                        | configs/solution4.tcl:11 in model_fused, w2  |
+| PIPELINE        | ii=1                                              | configs/solution4.tcl:13 in model_fused      |
+| PIPELINE        | ii=1                                              | configs/solution4.tcl:16 in model_fused      |
+| UNROLL          |                                                   | configs/solution4.tcl:14 in model_fused      |
+| UNROLL          |                                                   | configs/solution4.tcl:17 in model_fused      |
++-----------------+---------------------------------------------------+----------------------------------------------+
+
+

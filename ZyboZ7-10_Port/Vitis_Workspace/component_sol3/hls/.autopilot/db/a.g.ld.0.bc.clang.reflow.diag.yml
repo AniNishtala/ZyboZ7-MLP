@@ -1,0 +1,420 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_sol3/hls/.autopilot/db\model.pp.0.cpp', 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_model.pp.0.cpp
+Args:            
+  - Callee:          __cxx_global_var_init.1
+    DebugLoc:        { File: ./weights.dat, Line: 2, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_model.pp.0.cpp
+    DebugLoc:        { File: 'C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_sol3/hls/.autopilot/db\model.pp.0.cpp', 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_sol3/hls/.autopilot/db\model.pp.0.cpp', 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_model.pp.0.cpp
+Args:            
+  - Callee:          __cxx_global_var_init.2
+    DebugLoc:        { File: ./weights.dat, Line: 788, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_model.pp.0.cpp
+    DebugLoc:        { File: 'C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_sol3/hls/.autopilot/db\model.pp.0.cpp', 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_sol3/hls/.autopilot/db\model.pp.0.cpp', 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_model.pp.0.cpp
+Args:            
+  - Callee:          __cxx_global_var_init.3
+    DebugLoc:        { File: ./weights.dat, Line: 791, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_model.pp.0.cpp
+    DebugLoc:        { File: 'C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_sol3/hls/.autopilot/db\model.pp.0.cpp', 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_sol3/hls/.autopilot/db\model.pp.0.cpp', 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_model.pp.0.cpp
+Args:            
+  - Callee:          __cxx_global_var_init.4
+    DebugLoc:        { File: ./weights.dat, Line: 818, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_model.pp.0.cpp
+    DebugLoc:        { File: 'C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_sol3/hls/.autopilot/db\model.pp.0.cpp', 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_sol3/hls/.autopilot/db\model.pp.0.cpp', 
+                   Line: 0, Column: 0 }
+Function:        _GLOBAL__sub_I_model.pp.0.cpp
+Args:            
+  - Callee:          __cxx_global_var_init.5
+    DebugLoc:        { File: model.cpp, Line: 6, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          _GLOBAL__sub_I_model.pp.0.cpp
+    DebugLoc:        { File: 'C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_sol3/hls/.autopilot/db\model.pp.0.cpp', 
+                       Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: model.cpp, Line: 90, Column: 3 }
+Function:        _Z5ModelPA28_K8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPi
+Args:            
+  - Callee:          'Activation(unsigned int, ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: model.cpp, Line: 14, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'Model(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [28], int*)'
+    DebugLoc:        { File: model.cpp, Line: 53, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: model.cpp, Line: 127, Column: 2 }
+Function:        _Z7mlp_topPKjPi
+Args:            
+  - Callee:          'Model(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [28], int*)'
+    DebugLoc:        { File: model.cpp, Line: 53, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'mlp_top(unsigned int const*, int*)'
+    DebugLoc:        { File: model.cpp, Line: 111, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: model.cpp, Line: 80, Column: 3 }
+Function:        _Z5ModelPA28_K8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPi
+Args:            
+  - String:          'Loop '''
+  - LoopName:        NODES2
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: model.cpp, Line: 63, Column: 3 }
+Function:        _Z5ModelPA28_K8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPi
+Args:            
+  - String:          'Loop '''
+  - LoopName:        NODES1
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: model.cpp, Line: 53, Column: 0 }
+Function:        _Z5ModelPA28_K8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPi
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        NODES2
+  - String:          ''' ('
+  - LoopLoc:         'model.cpp:80:3'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Model
+  - String:          ''' completely with a factor of '
+  - Factor:          '10'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: model.cpp, Line: 53, Column: 0 }
+Function:        _Z5ModelPA28_K8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPi
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        NODES1
+  - String:          ''' ('
+  - LoopLoc:         'model.cpp:63:3'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          Model
+  - String:          ''' completely with a factor of '
+  - Factor:          '25'
+...
+--- !Failure
+Pass:            reflow-function-uniquification
+Name:            FunctionUniquification
+DebugLoc:        { File: model.cpp, Line: 55, Column: 20 }
+Function:        _Z5ModelPA28_K8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPi
+Args:            
+  - String:          'Duplicating function '''
+  - Name:            'ap_fixed_base<16, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base(double)'
+  - String:          ''' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.'
+...
+--- !Failure
+Pass:            reflow-function-uniquification
+Name:            FunctionUniquification
+DebugLoc:        { File: model.cpp, Line: 56, Column: 20 }
+Function:        _Z5ModelPA28_K8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPi
+Args:            
+  - String:          'Duplicating function '''
+  - Name:            'ap_fixed_base<16, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0>::ap_fixed_base(double)'
+  - String:          ''' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: model.cpp, Line: 73, Column: 3 }
+Function:        _Z5ModelPA28_K8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPi
+Args:            
+  - Callee:          'Activation(unsigned int, ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: model.cpp, Line: 14, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'Model(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [28], int*)'
+    DebugLoc:        { File: model.cpp, Line: 53, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: model.cpp, Line: 127, Column: 2 }
+Function:        _Z7mlp_topPKjPi
+Args:            
+  - Callee:          'Model(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [28], int*)'
+    DebugLoc:        { File: model.cpp, Line: 53, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'mlp_top(unsigned int const*, int*)'
+    DebugLoc:        { File: model.cpp, Line: 111, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_mlp_top_ir
+Args:            
+  - Callee:          'mlp_top(unsigned int const*, int*)'
+    DebugLoc:        { File: model.cpp, Line: 111, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_mlp_top_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Failure
+Pass:            reflow-array-undecay
+Name:            WarnOnUnsupportedVLAUnDecay
+DebugLoc:        { File: model.cpp, Line: 111, Column: 0 }
+Function:        _Z7mlp_topPKjPi
+Args:            
+  - String:          'Skipping array undecay on variable length array '''
+  - ArrayName:       output
+  - String:          '''.'
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: ./weights.dat, Line: 790, Column: 0 }
+Function:        _Z5ModelPA28_K8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPi
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          _ZL2w2
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '2'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: ./weights.dat, Line: 1, Column: 0 }
+Function:        _Z5ModelPA28_K8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPi
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          _ZL2w1
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '2'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: model.cpp, Line: 55, Column: 10 }
+Function:        _Z5ModelPA28_K8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPi
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          b1
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: model.cpp, Line: 56, Column: 10 }
+Function:        _Z5ModelPA28_K8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPi
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          b2
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+...
+--- !Failure
+Pass:            reflow-occurrence-analysis
+Name:            CouldNotAnalyzeBBInfo
+DebugLoc:        { File: model.cpp, Line: 89, Column: 9 }
+Function:        _Z5ModelPA28_K8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPi
+Args:            
+  - String:          'Could not analyze occurrence information for '''
+  - BBName:          V32.i.i27.i63209.case.979
+  - String:          ''' living in '''
+  - LoopName:        LAYER2_ACT
+  - String:          '''('
+  - LoopLoc:         'model.cpp:87:2'
+  - String:          ') .'
+...
+--- !Passed
+Pass:            reflow-occurrence-inference
+Name:            OccurrenceInference
+DebugLoc:        { File: model.cpp, Line: 87, Column: 2 }
+Function:        _Z5ModelPA28_K8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPi
+Args:            
+  - String:          'Occurrence cycles within '''
+  - LoopName:        LAYER2_ACT
+  - String:          '''('
+  - LoopLoc:         'model.cpp:87:2'
+  - String:          ') has been inferred.'
+...
+--- !Failure
+Pass:            reflow-occurrence-analysis
+Name:            CouldNotAnalyzeBBInfo
+DebugLoc:        { File: model.cpp, Line: 72, Column: 9 }
+Function:        _Z5ModelPA28_K8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPi
+Args:            
+  - String:          'Could not analyze occurrence information for '''
+  - BBName:          V32.i.i27.i241.case.2433
+  - String:          ''' living in '''
+  - LoopName:        LAYER1_ACT
+  - String:          '''('
+  - LoopLoc:         'model.cpp:70:2'
+  - String:          ') .'
+...
+--- !Passed
+Pass:            reflow-occurrence-inference
+Name:            OccurrenceInference
+DebugLoc:        { File: model.cpp, Line: 70, Column: 2 }
+Function:        _Z5ModelPA28_K8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPi
+Args:            
+  - String:          'Occurrence cycles within '''
+  - LoopName:        LAYER1_ACT
+  - String:          '''('
+  - LoopLoc:         'model.cpp:70:2'
+  - String:          ') has been inferred.'
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        unknown
+  - String:          '> at '
+  - LoopLoc:         'model.cpp:55:19'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        unknown
+  - String:          '> at '
+  - LoopLoc:         'model.cpp:56:19'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        LAYER1_ACT
+  - String:          '> at '
+  - LoopLoc:         'model.cpp:70:2'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        LAYER2_ACT
+  - String:          '> at '
+  - LoopLoc:         'model.cpp:87:2'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        COPMARE
+  - String:          '> at '
+  - LoopLoc:         'model.cpp:96:2'
+  - String:          ' '
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: model.cpp, Line: 73, Column: 3 }
+Function:        _Z5ModelPA28_K8ap_fixedILi16ELi6EL9ap_q_mode5EL9ap_o_mode3ELi0EEPi
+Args:            
+  - Callee:          'Activation(unsigned int, ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: model.cpp, Line: 14, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'Model(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [28], int*)'
+    DebugLoc:        { File: model.cpp, Line: 53, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: model.cpp, Line: 127, Column: 2 }
+Function:        _Z7mlp_topPKjPi
+Args:            
+  - Callee:          'Model(ap_fixed<16, 6, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [28], int*)'
+    DebugLoc:        { File: model.cpp, Line: 53, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'mlp_top(unsigned int const*, int*)'
+    DebugLoc:        { File: model.cpp, Line: 111, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...

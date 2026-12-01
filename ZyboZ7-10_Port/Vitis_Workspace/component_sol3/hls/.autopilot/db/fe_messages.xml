@@ -1,0 +1,81 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/configs/solution3.tcl:6:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="Activation" ARG_PragmaIsValid="1" ARG_PragmaOptions="complete dim=0 variable=coeff" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/configs/solution3.tcl:11:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="Model" ARG_PragmaIsValid="1" ARG_PragmaOptions="complete dim=2 variable=w1" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/configs/solution3.tcl:12:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="Model" ARG_PragmaIsValid="1" ARG_PragmaOptions="complete dim=2 variable=w2" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="model.cpp:54:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="Model" ARG_PragmaIsValid="1" ARG_PragmaOptions="off" ARG_PragmaType="inline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/configs/solution3.tcl:8:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="Model" ARG_PragmaIsValid="1" ARG_PragmaOptions="complete dim=1 variable=b1" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/configs/solution3.tcl:9:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="Model" ARG_PragmaIsValid="1" ARG_PragmaOptions="complete dim=1 variable=b2" ARG_PragmaType="array_partition" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/configs/solution3.tcl:14:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="Model" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/configs/solution3.tcl:15:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="Model" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/configs/solution3.tcl:17:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="Model" ARG_PragmaIsValid="1" ARG_PragmaOptions="II=1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/configs/solution3.tcl:18:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="Model" ARG_PragmaIsValid="1" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/run_hls_sol3.tcl:49:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="mlp_top" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=mlp_top" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="model.cpp:112:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="mlp_top" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode = s_axilite port = return bundle = control" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="model.cpp:113:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="mlp_top" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode = s_axilite port = img_bits bundle = control" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="model.cpp:114:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="mlp_top" ARG_PragmaIsValid="1" ARG_PragmaOptions="mode = s_axilite port = output bundle = control" ARG_PragmaType="interface" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="model.cpp:121:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="mlp_top" ARG_PragmaIsValid="1" ARG_PragmaOptions="II = 1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="model.cpp:80:3" msg_body="Loop 'NODES2' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="NODES2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="model.cpp:63:3" msg_body="Loop 'NODES1' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="NODES1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="model.cpp:53:0" msg_body="Unrolling loop 'NODES2' (model.cpp:80:3) in function 'Model' completely with a factor of 10">
+        <args Factor="10" LoopLoc="model.cpp:80:3" LoopName="NODES2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="model.cpp:53:0" msg_body="Unrolling loop 'NODES1' (model.cpp:63:3) in function 'Model' completely with a factor of 25">
+        <args Factor="25" LoopLoc="model.cpp:63:3" LoopName="NODES1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INTERFACE" msg_id="214-366" msg_severity="WARNING" msg_loc="model.cpp:55:20" msg_body="Duplicating function 'ap_fixed_base&lt;16, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0&gt;::ap_fixed_base(double)' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.">
+        <args Name="ap_fixed_base&lt;16, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0&gt;::ap_fixed_base(double)"/>
+    </msg>
+    <msg msg_groups="PRAGMA_INTERFACE" msg_id="214-366" msg_severity="WARNING" msg_loc="model.cpp:56:20" msg_body="Duplicating function 'ap_fixed_base&lt;16, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0&gt;::ap_fixed_base(double)' as different function signatures were detected between this call site and other call site(s). This may impact the resources used in the design.">
+        <args Name="ap_fixed_base&lt;16, 6, true, (ap_q_mode)5, (ap_o_mode)3, 0&gt;::ap_fixed_base(double)"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-464" msg_severity="WARNING" msg_loc="model.cpp:111:0" msg_body="Skipping array undecay on variable length array 'output'.">
+        <args ArrayName="output"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="./weights.dat:790:0" msg_body="Applying array_partition to '_ZL2w2': Complete partitioning on dimension 2.">
+        <args Dim="2" Mode="Complete" UOName="_ZL2w2"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="./weights.dat:1:0" msg_body="Applying array_partition to '_ZL2w1': Complete partitioning on dimension 2.">
+        <args Dim="2" Mode="Complete" UOName="_ZL2w1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="model.cpp:55:10" msg_body="Applying array_partition to 'b1': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="b1"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="model.cpp:56:10" msg_body="Applying array_partition to 'b2': Complete partitioning on dimension 1.">
+        <args Dim="1" Mode="Complete" UOName="b2"/>
+    </msg>
+</xilinx:hls_fe_msgs>
+

@@ -1,0 +1,244 @@
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP\model.cpp:1:
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP/model.h:3:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cmath:8:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\yvals.h:12:
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\yvals_core.h:908:1: error: static_assert failed "error STL1000: Unexpected compiler version, expected Clang 19.0.0 or newer."
+_EMIT_STL_ERROR(STL1000, "Unexpected compiler version, expected Clang 19.0.0 or newer.");
+^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\yvals_core.h:534:44: note: expanded from macro '_EMIT_STL_ERROR'
+#define _EMIT_STL_ERROR(NUMBER, MESSAGE)   static_assert(false, "error " #NUMBER ": " MESSAGE)
+                                           ^             ~~~~~
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP\model.cpp:1:
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP/model.h:3:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cmath:12:
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xtr1common:178:12: error: use of undeclared identifier '__builtin_is_constant_evaluated'; did you mean '_Is_constant_evaluated'?
+    return __builtin_is_constant_evaluated();
+           ^
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xtr1common:177:27: note: '_Is_constant_evaluated' declared here
+_NODISCARD constexpr bool _Is_constant_evaluated() noexcept { // Internal function for any standard mode
+                          ^
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP\model.cpp:1:
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP/model.h:4:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\fstream:10:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_filebuf.hpp:12:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\streambuf:10:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xiosbase:11:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\system_error:13:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\stdexcept:10:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\exception:12:
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\type_traits:2457:31: error: '_To' does not refer to a value
+    return __builtin_bit_cast(_To, _Val);
+                              ^
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\type_traits:2452:17: note: declared here
+template <class _To, class _From,
+                ^
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP\model.cpp:1:
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP/model.h:4:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\fstream:10:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_filebuf.hpp:12:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\streambuf:10:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xiosbase:11:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\system_error:13:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\stdexcept:11:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xstring:11:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_string_view.hpp:13:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xutility:11:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_iter_core.hpp:10:
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\utility:254:9: error: expected member name or ';' after declaration specifiers
+        !conjunction_v<_Is_implicitly_default_constructible<_Uty1>, _Is_implicitly_default_constructible<_Uty2>>) pair()
+        ^
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\utility:254:9: error: expected ')'
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\utility:253:23: note: to match this '('
+    constexpr explicit(
+                      ^
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\utility:292:24: error: expected member name or ';' after declaration specifiers
+    constexpr explicit(!conjunction_v<is_convertible<const _Other1&, _Ty1>, is_convertible<const _Other2&, _Ty2>>)
+    ~~~~~~~~~~~~~~~~~~ ^
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\utility:292:24: error: expected ')'
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\utility:292:23: note: to match this '('
+    constexpr explicit(!conjunction_v<is_convertible<const _Other1&, _Ty1>, is_convertible<const _Other2&, _Ty2>>)
+                      ^
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP\model.cpp:1:
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP/model.h:4:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\fstream:10:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_filebuf.hpp:12:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\streambuf:10:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xiosbase:11:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\system_error:17:
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\atomic:33:25: error: unexpected argument '_STD_ATOMIC_HEADER' to '#pragma clang attribute'; expected 'push' or 'pop'
+#pragma clang attribute _STD_ATOMIC_HEADER.push([[gnu::target("cx16")]], apply_to = function)
+                        ^
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\atomic:472:16: error: use of undeclared identifier '__iso_volatile_load32'
+        while (__iso_volatile_load32(&reinterpret_cast<int&>(_Spinlock)) != 0) {
+               ^
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\atomic:491:5: error: use of undeclared identifier '__iso_volatile_store32'
+    __STORE_RELEASE(32, reinterpret_cast<int*>(&_Spinlock), 0);
+    ^
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\atomic:57:5: note: expanded from macro '__STORE_RELEASE'
+    __iso_volatile_store##_Width((_Ptr), (_Desired))
+    ^
+<scratch space>:18:1: note: expanded from here
+__iso_volatile_store32
+^
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP\model.cpp:1:
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP/model.h:4:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\fstream:10:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_filebuf.hpp:12:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\streambuf:10:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xiosbase:11:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\system_error:17:
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\atomic:3037:25: error: unexpected argument '_STD_ATOMIC_HEADER' to '#pragma clang attribute'; expected 'push' or 'pop'
+#pragma clang attribute _STD_ATOMIC_HEADER.pop
+                        ^
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP\model.cpp:1:
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP/model.h:4:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\fstream:10:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_filebuf.hpp:12:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\streambuf:10:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xiosbase:12:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xlocale:12:
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\memory:1136:23: error: use of undeclared identifier '__iso_volatile_load32'
+        long _Count = __iso_volatile_load32(reinterpret_cast<volatile int*>(&_Volatile_uses));
+                      ^
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP\model.cpp:1:
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP/model.h:4:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\fstream:10:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_filebuf.hpp:12:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\streambuf:10:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xiosbase:11:
+In file included from C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\system_error:17:
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\atomic:917:13: error: use of undeclared identifier '__iso_volatile_store32'
+            __iso_volatile_store32(_Mem, _As_bytes);
+            ^
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\atomic:2819:18: note: in instantiation of member function 'std::_Atomic_storage<long, 4>::store' requested here
+        _Storage.store(false, _Order);
+                 ^
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\atomic:2191:57: error: too many arguments to function call, expected single argument '_Value', have 2 arguments
+        const_cast<atomic*>(this)->_Base::store(_Value, _Order);
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~         ^~~~~~
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\atomic:2823:18: note: in instantiation of member function 'std::atomic<long>::store' requested here
+        _Storage.store(false, _Order);
+                 ^
+C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\atomic:904:5: note: 'store' declared here
+    void store(const _TVal _Value) noexcept { // store with sequential consistency
+    ^
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP\model.cpp:1:
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP/model.h:10:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:550:18: error: expected ';' after expression
+    bool isneg = _AP_ROOT_op_get_bit(ireg.V, 63);
+                 ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:646:39: note: expanded from macro '_AP_ROOT_op_get_bit'
+#define _AP_ROOT_op_get_bit(Val, Bit) _ssdm_op_get_bit(Val, Bit)
+                                      ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:562:17: note: expanded from macro '_ssdm_op_get_bit'
+    typeof(Val) __Val2__ = Val;                                      \
+                ^
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP\model.cpp:1:
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP/model.h:10:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:550:18: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:646:39: note: expanded from macro '_AP_ROOT_op_get_bit'
+#define _AP_ROOT_op_get_bit(Val, Bit) _ssdm_op_get_bit(Val, Bit)
+                                      ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:562:17: note: expanded from macro '_ssdm_op_get_bit'
+    typeof(Val) __Val2__ = Val;                                      \
+                ^
+C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP/weights.dat:2:3: note: in instantiation of member function 'ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>::ap_fixed' requested here
+{{-8.13320354e-02,  6.77683651e-02, -5.49557023e-02,  7.48775005e-02, -3.71605158e-03,  4.04524207e-02, -3.16850282e-02,  5.21128923e-02, -2.77828909e-02, -5.38506433e-02,  3.27779949e-02, -4.04393002e-02, -2.51011439e-02, -7.82521218e-02,  2.46410146e-02, -1.44289359e-02, -7.04330057e-02,  2.96325982e-02, -9.61676240e-04,  6.25586808e-02, -2.50500180e-02,  4.78942096e-02,  5.17578125e-02, -5.59973344e-02,  8.16956908e-02},
+  ^
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP\model.cpp:1:
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP/model.h:10:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:550:18: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+    bool isneg = _AP_ROOT_op_get_bit(ireg.V, 63);
+                 ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:646:39: note: expanded from macro '_AP_ROOT_op_get_bit'
+#define _AP_ROOT_op_get_bit(Val, Bit) _ssdm_op_get_bit(Val, Bit)
+                                      ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:563:53: note: expanded from macro '_ssdm_op_get_bit'
+    bool __Result__ = __builtin_bit_select((void*)(&__Val2__), Bit); \
+                                                    ^
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP\model.cpp:1:
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP/model.h:10:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:554:17: error: template argument for template type parameter must be a type
+    exp_tmp.V = _AP_ROOT_op_get_range(ireg.V, DOUBLE_MAN, DOUBLE_MAN + DOUBLE_EXP - 1);
+                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:578:37: note: expanded from macro '_ssdm_op_get_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0;      \
+                                    ^~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:223:20: note: template parameter is declared here
+template <typename _Tp>
+                   ^
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP\model.cpp:1:
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP/model.h:10:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:554:17: error: expected a qualified name after 'typename'
+    exp_tmp.V = _AP_ROOT_op_get_range(ireg.V, DOUBLE_MAN, DOUBLE_MAN + DOUBLE_EXP - 1);
+                ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:578:51: note: expanded from macro '_ssdm_op_get_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0;      \
+                                                  ^
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP\model.cpp:1:
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP/model.h:10:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:554:17: warning: use of undeclared identifier 'type'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:578:51: note: expanded from macro '_ssdm_op_get_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0;      \
+                                                  ^
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP\model.cpp:1:
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP/model.h:10:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:554:17: error: expected ';' after expression
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:579:17: note: expanded from macro '_ssdm_op_get_range'
+    typeof(Val) __Val2__ = Val;                                             \
+                ^
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP\model.cpp:1:
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP/model.h:10:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:554:17: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:579:17: note: expanded from macro '_ssdm_op_get_range'
+    typeof(Val) __Val2__ = Val;                                             \
+                ^
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP\model.cpp:1:
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP/model.h:10:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:554:17: warning: use of undeclared identifier '__Val2__'; unqualified lookup into dependent bases of class template 'ap_fixed_base' is a Microsoft extension [-Wmicrosoft-template]
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:580:62: note: expanded from macro '_ssdm_op_get_range'
+    __builtin_bit_part_select((void*)(&__Result__), (void*)(&__Val2__), Lo, \
+                                                             ^
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP\model.cpp:1:
+In file included from C:\Xilinx\CMPE240\MLP\ZyboZ7-MLP/model.h:10:
+In file included from C:/Xilinx/2025.1/Vitis/common/technology/autopilot\ap_fixed.h:10:
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_fixed_base.h:557:13: error: template argument for template type parameter must be a type
+    man.V = _AP_ROOT_op_get_range(ireg.V, 0, DOUBLE_MAN - 1);
+            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:648:44: note: expanded from macro '_AP_ROOT_op_get_range'
+#define _AP_ROOT_op_get_range(Val, Lo, Hi) _ssdm_op_get_range(Val, Lo, Hi)
+                                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:578:37: note: expanded from macro '_ssdm_op_get_range'
+    typename _ap_type::remove_const<typeof(Val)>::type __Result__ = 0;      \
+                                    ^~~~~~~
+C:/Xilinx/2025.1/Vitis/common/technology/autopilot\etc/ap_common.h:223:20: note: template parameter is declared here
+template <typename _Tp>
+                   ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]

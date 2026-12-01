@@ -1,0 +1,61 @@
+<AutoPilot:ProjectResources xmlns:AutoPilot="com.autoesl.autopilot.ui.directiveView">
+    <sourceFile name="">
+        <directive functionName="Activation" label="" functionLabel="">
+            <pragma name="ARRAY_PARTITION">
+                <option name="complete" value="" positionalBoolean="type"/>
+                <option name="dim" value="0"/>
+                <option name="variable" positionalBoolean="4" value="coeff"/>
+            </pragma>
+        </directive>
+        <directive functionName="Model" label="" functionLabel="">
+            <pragma name="ARRAY_PARTITION">
+                <option name="complete" value="" positionalBoolean="type"/>
+                <option name="dim" value="1"/>
+                <option name="variable" positionalBoolean="4" value="b1"/>
+            </pragma>
+        </directive>
+        <directive functionName="Model" label="" functionLabel="">
+            <pragma name="ARRAY_PARTITION">
+                <option name="complete" value="" positionalBoolean="type"/>
+                <option name="dim" value="1"/>
+                <option name="variable" positionalBoolean="4" value="b2"/>
+            </pragma>
+        </directive>
+        <directive functionName="Model" label="" functionLabel="">
+            <pragma name="ARRAY_PARTITION">
+                <option name="complete" value="" positionalBoolean="type"/>
+                <option name="dim" value="2"/>
+                <option name="variable" positionalBoolean="4" value="w1"/>
+            </pragma>
+        </directive>
+        <directive functionName="Model" label="" functionLabel="">
+            <pragma name="ARRAY_PARTITION">
+                <option name="complete" value="" positionalBoolean="type"/>
+                <option name="dim" value="2"/>
+                <option name="variable" positionalBoolean="4" value="w2"/>
+            </pragma>
+        </directive>
+        <directive functionName="Model" label="LAYER1_LOOP" functionLabel="">
+            <pragma name="PIPELINE">
+                <option name="II" value="1"/>
+            </pragma>
+        </directive>
+        <directive functionName="Model" label="NODES1" functionLabel="">
+            <pragma name="UNROLL"/>
+        </directive>
+        <directive functionName="Model" label="LAYER2_LOOP" functionLabel="">
+            <pragma name="PIPELINE">
+                <option name="II" value="1"/>
+            </pragma>
+        </directive>
+        <directive functionName="Model" label="NODES2" functionLabel="">
+            <pragma name="UNROLL"/>
+        </directive>
+        <directive functionName="mlp_top" label="" functionLabel="">
+            <pragma name="TOP">
+                <option name="name" value="mlp_top"/>
+            </pragma>
+        </directive>
+    </sourceFile>
+</AutoPilot:ProjectResources>
+

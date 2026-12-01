@@ -1,0 +1,120 @@
+<ENTRY>
+{
+ "thisFile": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\component_sol4\\component_sol4.hlsrun_csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "12/01/26 12:14:42",
+ "timestampMillis": "1796156082476",
+ "buildStep": {
+  "cmdId": "ab31d8dc-b5dd-4582-83e3-e49494a85397",
+  "name": "vitis-run",
+  "logFile": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\logs\\hls_run_csim.log",
+  "commandLine": "vitis-run --mode hls --tcl C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/run_hls_sol4.tcl",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/01/26 12:14:42",
+ "timestampMillis": "1796156082478",
+ "status": {
+  "cmdId": "ab31d8dc-b5dd-4582-83e3-e49494a85397",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "12/01/26 12:14:42",
+ "timestampMillis": "1796156082478",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "mlp_top",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\model_sol4.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "12/01/26 12:14:42",
+ "timestampMillis": "1796156082479",
+ "buildStep": {
+  "cmdId": "ef241190-93e6-4548-8e92-77f62f7589a2",
+  "name": "csim_design",
+  "logFile": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\component_sol4\\hls\\hls.log",
+  "commandLine": "csim_design",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/01/26 12:14:42",
+ "timestampMillis": "1796156082480",
+ "status": {
+  "cmdId": "ef241190-93e6-4548-8e92-77f62f7589a2",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/01/26 12:14:54",
+ "timestampMillis": "1796156094979",
+ "status": {
+  "cmdId": "ef241190-93e6-4548-8e92-77f62f7589a2",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/01/26 12:14:55",
+ "timestampMillis": "1796156095015",
+ "status": {
+  "cmdId": "ab31d8dc-b5dd-4582-83e3-e49494a85397",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
