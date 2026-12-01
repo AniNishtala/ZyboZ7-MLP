@@ -101,8 +101,33 @@ int main(int argc, char **argv)
             }
         }
 
-        // Calling AXI-Lite wrapper top function
+#ifdef MLP_USE_DMA
+        hls::stream<AxisWord> img_in("img_in");
+        hls::stream<AxisWord> class_out("class_out");
+
+        for (int i = 0; i < IMG_WORDS; ++i)
+        {
+            AxisWord word;
+            word.data = img_bits[i];
+            word.keep = 0xF;
+            word.strb = 0xF;
+            word.last = (i == IMG_WORDS - 1);
+            img_in.write(word);
+        }
+
+        mlp_top(img_in, class_out);
+
+        const AxisWord result = class_out.read();
+        if (result.last != 1 || result.keep != 0xF)
+        {
+            std::cerr << "Expected a final AXI stream word with all four bytes valid\n";
+            return 1;
+        }
+
+        predicted = static_cast<int>(result.data.to_uint());
+#else
         mlp_top(img_bits, &predicted);
+#endif
 
         if (predicted == label)
             correct++;

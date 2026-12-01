@@ -1,19 +1,23 @@
 # Create a component
 open_component -reset component_interface_stream -flow_target vivado
 
-# Select the config (1, 2, 3, or 4).
+# Select the config (1 through 5).
 set hls_config 1
 if {[info exists ::env(HLS_SOLUTION)]} {
   set hls_config $::env(HLS_SOLUTION)
 }
 
-if {$hls_config == 4} {
+if {$hls_config == 5} {
+  add_files model_sol5.cpp -cflags "-DMLP_USE_DMA"
+  add_files -tb tb_model.cpp -cflags "-DMLP_USE_DMA"
+} elseif {$hls_config == 4} {
   add_files model_sol4.cpp
+  add_files -tb tb_model.cpp
 } else {
   add_files model.cpp
+  add_files -tb tb_model.cpp
 }
 
-add_files -tb tb_model.cpp
 add_files -tb test_data.dat
 
 if {$hls_config == 1} {
@@ -22,10 +26,10 @@ if {$hls_config == 1} {
   source configs/solution2.tcl
 } elseif {$hls_config == 3} {
   source configs/solution3.tcl
-} elseif {$hls_config == 4} {
+} elseif {$hls_config == 4 || $hls_config == 5} {
   source configs/solution4.tcl
 } else {
-  error "HLS_SOLUTION must be 1, 2, 3, or 4"
+  error "HLS_SOLUTION must be 1, 2, 3, 4, or 5"
 }
 
 # 1: synthesis, 2: synthesis + cosim, 3: full implementation, 4: csim only.

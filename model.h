@@ -48,4 +48,15 @@ void sigmoid_reference(double z, double *y);
 void Model(const layer_t input[28][28], int *output);
 
 #define IMG_WORDS 25
+
+#ifdef MLP_USE_DMA
+#include <ap_axi_sdata.h>
+#include <hls_stream.h>
+
+using AxisWord = ap_axiu<32, 0, 0, 0>;
+
+void mlp_top(hls::stream<AxisWord>& img_in,
+             hls::stream<AxisWord>& class_out);
+#else
 void mlp_top(const uint32_t img_bits[IMG_WORDS], int *output);
+#endif
