@@ -1,0 +1,51 @@
+<design_size title="Design Size Report">
+    <item name="Total Instructions per Compilation Phase">
+        <table>
+            <keys size="4">Phase, Step, Instructions, Description</keys>
+            <column name="Compile/Link">, 7948, After all functions are compiled and linked into a single design</column>
+            <column name="">, , </column>
+            <column name="Unroll/Inline">, , After user unroll and inline pragmas are applied</column>
+            <column name="">(1) unroll, 2380, user unroll pragmas are applied</column>
+            <column name="">(2) simplification, 1001, simplification of applied user unroll pragmas</column>
+            <column name="">(3) inline,   803, user inline pragmas are applied</column>
+            <column name="">(4) simplification,   796, simplification of applied user inline pragmas</column>
+            <column name="">, , </column>
+            <column name="Array/Struct">, , After user array partition and struct aggregate/disaggregate pragmas are applied</column>
+            <column name="">(1) array partition, 1644, user array partition pragmas are applied</column>
+            <column name="">(2) simplification,   739, simplification of applied user array partition &amp; struct aggregate/disaggregate pragmas</column>
+            <column name="">(3) aggregate/disaggregate ,   739, user struct aggregate/disaggregate pragmas are applied</column>
+            <column name="">(4) array reshape,   614, apply array reshape pragmas</column>
+            <column name="">(5) access patterns,   579, array access pattern optmizations</column>
+            <column name="">, , </column>
+            <column name="Performance">, , After transformations are applied to meet performance pragma targets</column>
+            <column name="">(1) loop simplification,   577, loop and instruction simplification</column>
+            <column name="">(2) parallelization,   515, loops are unrolled or pipelined to meet performance targets</column>
+            <column name="">(3) array partition,   515, arrays are partitioned to meet performance targets</column>
+            <column name="">(4) simplification,   515, simplification of design after performance transformations</column>
+            <column name="">, , </column>
+            <column name="HW Transforms">, , After hardware transfomations</column>
+            <column name="">(1) lowering,   513, initial conversion to HW specific instructions</column>
+            <column name="">(2) optimizations,   553, high level synthesis optimizations</column>
+        </table>
+    </item>
+    <item name="Instructions per Function for each Compilation Phase">
+        <hiertable>
+            <header size="7" col0="Function" col1="Location" col2="Compile/Link" col3="Unroll/Inline" col4="Array/Struct" col5="Performance" col6="HW Transforms"/>
+            <rows>
+                <row id="0" col0="mlp_top" col1="model_sol4.cpp:109" col2="7948" col3="796" col4="579" col5="515" col6="553">
+                    <row id="1" col0="Model_Fused" col1="model_sol4.cpp:44" col2="7943" col3="791" col4="573" col5="509" col6="542">
+                        <row id="2" col0="Activation" col1="model_sol4.cpp:8" col2="5562" col2_disp="5,562 (2 calls)" col3="156" col3_disp="156 (2 calls)" col4="156" col4_disp="156 (2 calls)" col5="" col6=""/>
+                    </row>
+                </row>
+            </rows>
+            <notes/>
+        </hiertable>
+    </item>
+    <item name="Design Size Message Settings">
+        <table>
+            <keys size="3">Message Setting, Value, Description</keys>
+            <column name="config_compile -design_size_maximum_warning">100000, Show a warning when total design instructions exceeds this value</column>
+        </table>
+    </item>
+</design_size>
+

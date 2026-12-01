@@ -1,0 +1,229 @@
+<profile>
+<RunData>
+  <RUN_TYPE>synth</RUN_TYPE>
+  <VIVADO_VERSION>v.2025.1</VIVADO_VERSION>
+  <ROOT_MODULE_CELL>bd_0_i/hls_inst</ROOT_MODULE_CELL>
+</RunData>
+<TimingReport>
+  <TargetClockPeriod>10.000</TargetClockPeriod>
+  <AchievedClockPeriod>6.499</AchievedClockPeriod>
+  <CLOCK_NAME>ap_clk</CLOCK_NAME>
+  <CP_FINAL>6.499</CP_FINAL>
+  <CP_ROUTE>NA</CP_ROUTE>
+  <CP_SYNTH>6.499</CP_SYNTH>
+  <CP_TARGET>10.000</CP_TARGET>
+  <SLACK_FINAL>3.501</SLACK_FINAL>
+  <SLACK_ROUTE></SLACK_ROUTE>
+  <SLACK_SYNTH>3.501</SLACK_SYNTH>
+  <TIMING_MET>TRUE</TIMING_MET>
+  <TNS_FINAL>0.000</TNS_FINAL>
+  <TNS_ROUTE>NA</TNS_ROUTE>
+  <TNS_SYNTH>0.000</TNS_SYNTH>
+  <WNS_FINAL>3.501</WNS_FINAL>
+  <WNS_ROUTE>NA</WNS_ROUTE>
+  <WNS_SYNTH>3.501</WNS_SYNTH>
+</TimingReport>
+<AreaReport>
+  <Resources>
+    <BRAM>27</BRAM>
+    <CLB>0</CLB>
+    <DSP>16</DSP>
+    <FF>1058</FF>
+    <LATCH>0</LATCH>
+    <LUT>1553</LUT>
+    <SRL>21</SRL>
+    <URAM>0</URAM>
+  </Resources>
+  <AvailableResources>
+    <BRAM>120</BRAM>
+    <CLB>0</CLB>
+    <DSP>80</DSP>
+    <FF>35200</FF>
+    <LUT>17600</LUT>
+    <URAM>0</URAM>
+  </AvailableResources>
+</AreaReport>
+<RtlModules>
+  <RtlModule CELL="inst" DEPTH="0" FILE_NAME="bd_0_hls_inst_0.v" ORIG_REF_NAME="mlp_top" TOP_CELL="bd_0_i/hls_inst/inst">
+    <SubModules count="2">control_s_axi_U grp_Model_Fused_fu_127</SubModules>
+    <Resources BRAM="27" DSP="16" FF="1058" LUT="1553" LUTRAM="48" LogicLUT="1484" RAMB18="25" RAMB36="1" SRL="21"/>
+  </RtlModule>
+  <RtlModule CELL="inst/control_s_axi_U" DEPTH="1" FILE_NAME="mlp_top.v" ORIG_REF_NAME="mlp_top_control_s_axi">
+    <Resources BRAM="2" FF="63" LUT="71" LogicLUT="71" RAMB36="1"/>
+    <LocalResources FF="63" LUT="34" LogicLUT="34"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127" DEPTH="1" FILE_NAME="mlp_top.v" ORIG_REF_NAME="mlp_top_Model_Fused">
+    <SubModules count="8">dcmp_64ns_64ns_1_2_no_dsp_1_U144 grp_Model_Fused_Pipeline_COPMARE_fu_423 grp_Model_Fused_Pipeline_LAYER1_ACT_fu_339 grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258 grp_Model_Fused_Pipeline_LAYER2_ACT_fu_406 grp_Model_Fused_Pipeline_LAYER2_LOOP_fu_371 h1_U h2_U</SubModules>
+    <Resources BRAM="25" DSP="16" FF="992" LUT="1482" LUTRAM="48" LogicLUT="1413" RAMB18="25" SRL="21"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/dcmp_64ns_64ns_1_2_no_dsp_1_U144" DEPTH="2" FILE_NAME="mlp_top_Model_Fused.v" ORIG_REF_NAME="mlp_top_dcmp_64ns_64ns_1_2_no_dsp_1">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_COPMARE_fu_423" DEPTH="2" FILE_NAME="mlp_top_Model_Fused.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_COPMARE">
+    <SubModules count="1">flow_control_loop_pipe_sequential_init_U</SubModules>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_COPMARE_fu_423/flow_control_loop_pipe_sequential_init_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_COPMARE.v" ORIG_REF_NAME="mlp_top_flow_control_loop_pipe_sequential_init">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_ACT_fu_339" DEPTH="2" FILE_NAME="mlp_top_Model_Fused.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_ACT">
+    <SubModules count="4">flow_control_loop_pipe_sequential_init_U mac_muladd_16s_9ns_20ns_25_4_1_U56 mac_muladd_23s_16s_35s_36_4_1_U57 w1_b_U</SubModules>
+    <Resources DSP="3" FF="140" LUT="207" LogicLUT="197" SRL="10"/>
+    <LocalResources FF="127" LUT="149" LogicLUT="139" SRL="10"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_ACT_fu_339/flow_control_loop_pipe_sequential_init_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_ACT.v" ORIG_REF_NAME="mlp_top_flow_control_loop_pipe_sequential_init">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_ACT_fu_339/mac_muladd_16s_9ns_20ns_25_4_1_U56" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_ACT.v" ORIG_REF_NAME="mlp_top_mac_muladd_16s_9ns_20ns_25_4_1">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_ACT_fu_339/mac_muladd_23s_16s_35s_36_4_1_U57" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_ACT.v" ORIG_REF_NAME="mlp_top_mac_muladd_23s_16s_35s_36_4_1">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_ACT_fu_339/w1_b_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_ACT.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_ACT_w1_b_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258" DEPTH="2" FILE_NAME="mlp_top_Model_Fused.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP">
+    <SubModules count="26">flow_control_loop_pipe_sequential_init_U p_ZL2w1_0_U p_ZL2w1_10_U p_ZL2w1_11_U p_ZL2w1_12_U p_ZL2w1_13_U p_ZL2w1_14_U p_ZL2w1_15_U p_ZL2w1_16_U p_ZL2w1_17_U p_ZL2w1_18_U p_ZL2w1_19_U p_ZL2w1_1_U p_ZL2w1_20_U p_ZL2w1_21_U p_ZL2w1_22_U p_ZL2w1_23_U p_ZL2w1_24_U p_ZL2w1_2_U p_ZL2w1_3_U p_ZL2w1_4_U p_ZL2w1_5_U p_ZL2w1_6_U p_ZL2w1_7_U p_ZL2w1_8_U p_ZL2w1_9_U</SubModules>
+    <Resources BRAM="25" FF="457" LUT="566" LogicLUT="566" RAMB18="25"/>
+    <LocalResources FF="455" LUT="141" LogicLUT="141"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/flow_control_loop_pipe_sequential_init_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_flow_control_loop_pipe_sequential_init">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_0_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_0_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_10_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_10_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_11_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_11_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_12_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_12_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_13_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_13_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_14_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_14_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_15_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_15_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_16_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_16_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_17_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_17_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_18_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_18_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_19_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_19_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_1_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_1_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_20_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_20_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_21_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_21_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_22_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_22_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_23_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_23_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_24_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_24_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_2_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_2_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_3_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_3_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_4_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_4_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_5_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_5_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_6_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_6_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_7_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_7_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_8_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_8_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/p_ZL2w1_9_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP_p_ZL2w1_9_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER2_ACT_fu_406" DEPTH="2" FILE_NAME="mlp_top_Model_Fused.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER2_ACT">
+    <SubModules count="4">flow_control_loop_pipe_sequential_init_U mac_muladd_16s_9ns_20ns_25_4_1_U127 mac_muladd_23s_16s_35s_36_4_1_U128 w2_b_U</SubModules>
+    <Resources DSP="3" FF="132" LUT="212" LogicLUT="203" SRL="9"/>
+    <LocalResources FF="120" LUT="162" LogicLUT="153" SRL="9"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER2_ACT_fu_406/flow_control_loop_pipe_sequential_init_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER2_ACT.v" ORIG_REF_NAME="mlp_top_flow_control_loop_pipe_sequential_init">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER2_ACT_fu_406/mac_muladd_16s_9ns_20ns_25_4_1_U127" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER2_ACT.v" ORIG_REF_NAME="mlp_top_mac_muladd_16s_9ns_20ns_25_4_1">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER2_ACT_fu_406/mac_muladd_23s_16s_35s_36_4_1_U128" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER2_ACT.v" ORIG_REF_NAME="mlp_top_mac_muladd_23s_16s_35s_36_4_1">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER2_ACT_fu_406/w2_b_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER2_ACT.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER2_ACT_w2_b_ROM_AUTO_1R">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER2_LOOP_fu_371" DEPTH="2" FILE_NAME="mlp_top_Model_Fused.v" ORIG_REF_NAME="mlp_top_Model_Fused_Pipeline_LAYER2_LOOP">
+    <SubModules count="11">flow_control_loop_pipe_sequential_init_U mac_muladd_16s_12s_26ns_26_4_1_U91 mac_muladd_16s_12s_26ns_26_4_1_U92 mac_muladd_16s_12s_26ns_26_4_1_U93 mac_muladd_16s_12s_26ns_26_4_1_U95 mac_muladd_16s_12s_26ns_26_4_1_U96 mac_muladd_16s_12s_26ns_26_4_1_U97 mac_muladd_16s_12s_26ns_26_4_1_U98 mac_muladd_16s_13s_26ns_26_4_1_U90 mac_muladd_16s_13s_26ns_26_4_1_U94 mac_muladd_16s_13s_26ns_26_4_1_U99</SubModules>
+    <Resources DSP="10" FF="170" LUT="354" LogicLUT="352" SRL="2"/>
+    <LocalResources FF="168" LUT="51" LogicLUT="49" SRL="2"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER2_LOOP_fu_371/flow_control_loop_pipe_sequential_init_U" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER2_LOOP.v" ORIG_REF_NAME="mlp_top_flow_control_loop_pipe_sequential_init">
+    <Resources FF="2" LUT="143" LogicLUT="143"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER2_LOOP_fu_371/mac_muladd_16s_12s_26ns_26_4_1_U91" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER2_LOOP.v" ORIG_REF_NAME="mlp_top_mac_muladd_16s_12s_26ns_26_4_1">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER2_LOOP_fu_371/mac_muladd_16s_12s_26ns_26_4_1_U92" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER2_LOOP.v" ORIG_REF_NAME="mlp_top_mac_muladd_16s_12s_26ns_26_4_1">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER2_LOOP_fu_371/mac_muladd_16s_12s_26ns_26_4_1_U93" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER2_LOOP.v" ORIG_REF_NAME="mlp_top_mac_muladd_16s_12s_26ns_26_4_1">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER2_LOOP_fu_371/mac_muladd_16s_12s_26ns_26_4_1_U95" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER2_LOOP.v" ORIG_REF_NAME="mlp_top_mac_muladd_16s_12s_26ns_26_4_1">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER2_LOOP_fu_371/mac_muladd_16s_12s_26ns_26_4_1_U96" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER2_LOOP.v" ORIG_REF_NAME="mlp_top_mac_muladd_16s_12s_26ns_26_4_1">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER2_LOOP_fu_371/mac_muladd_16s_12s_26ns_26_4_1_U97" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER2_LOOP.v" ORIG_REF_NAME="mlp_top_mac_muladd_16s_12s_26ns_26_4_1">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER2_LOOP_fu_371/mac_muladd_16s_12s_26ns_26_4_1_U98" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER2_LOOP.v" ORIG_REF_NAME="mlp_top_mac_muladd_16s_12s_26ns_26_4_1">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER2_LOOP_fu_371/mac_muladd_16s_13s_26ns_26_4_1_U90" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER2_LOOP.v" ORIG_REF_NAME="mlp_top_mac_muladd_16s_13s_26ns_26_4_1">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER2_LOOP_fu_371/mac_muladd_16s_13s_26ns_26_4_1_U94" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER2_LOOP.v" ORIG_REF_NAME="mlp_top_mac_muladd_16s_13s_26ns_26_4_1">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER2_LOOP_fu_371/mac_muladd_16s_13s_26ns_26_4_1_U99" DEPTH="3" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER2_LOOP.v" ORIG_REF_NAME="mlp_top_mac_muladd_16s_13s_26ns_26_4_1">
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/h1_U" DEPTH="2" FILE_NAME="mlp_top_Model_Fused.v" ORIG_REF_NAME="mlp_top_Model_Fused_h1_RAM_AUTO_1R1W">
+    <Resources LUT="60" LUTRAM="32" LogicLUT="28"/>
+  </RtlModule>
+  <RtlModule CELL="inst/grp_Model_Fused_fu_127/h2_U" DEPTH="2" FILE_NAME="mlp_top_Model_Fused.v" ORIG_REF_NAME="mlp_top_Model_Fused_h2_RAM_AUTO_1R1W">
+  </RtlModule>
+</RtlModules>
+<TimingPaths>
+  <TPATH DATAPATH_DELAY="6.24571371078491211" DATAPATH_LOGIC_DELAY="2.82599973678588867" DATAPATH_NET_DELAY="3.41971397399902344" ENDPOINT_PIN="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_10_fu_194_reg[0]/CE" LOGIC_LEVELS="3" MAX_FANOUT="400" SLACK="3.50128102302551270" STARTPOINT_PIN="bd_0_i/hls_inst/inst/control_s_axi_U/int_img_bits/mem_reg/CLKBWRCLK">
+    <CELL NAME="bd_0_i/hls_inst/inst/control_s_axi_U/int_img_bits/mem_reg" PRIMITIVE_TYPE="BMEM.bram.RAMB36E1" FILE_NAME="mlp_top_control_s_axi.v" LINE_NUMBER="559"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_24_fu_250[0]_i_14" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="mlp_top_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_24_fu_250[0]_i_4" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="mlp_top_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_24_fu_250[0]_i_2" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="mlp_top_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_10_fu_194_reg[0]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" LINE_NUMBER="795"/>
+  </TPATH>
+  <TPATH DATAPATH_DELAY="6.24571371078491211" DATAPATH_LOGIC_DELAY="2.82599973678588867" DATAPATH_NET_DELAY="3.41971397399902344" ENDPOINT_PIN="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_10_fu_194_reg[10]/CE" LOGIC_LEVELS="3" MAX_FANOUT="400" SLACK="3.50128102302551270" STARTPOINT_PIN="bd_0_i/hls_inst/inst/control_s_axi_U/int_img_bits/mem_reg/CLKBWRCLK">
+    <CELL NAME="bd_0_i/hls_inst/inst/control_s_axi_U/int_img_bits/mem_reg" PRIMITIVE_TYPE="BMEM.bram.RAMB36E1" FILE_NAME="mlp_top_control_s_axi.v" LINE_NUMBER="559"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_24_fu_250[0]_i_14" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="mlp_top_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_24_fu_250[0]_i_4" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="mlp_top_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_24_fu_250[0]_i_2" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="mlp_top_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_10_fu_194_reg[10]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" LINE_NUMBER="795"/>
+  </TPATH>
+  <TPATH DATAPATH_DELAY="6.24571371078491211" DATAPATH_LOGIC_DELAY="2.82599973678588867" DATAPATH_NET_DELAY="3.41971397399902344" ENDPOINT_PIN="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_10_fu_194_reg[11]/CE" LOGIC_LEVELS="3" MAX_FANOUT="400" SLACK="3.50128102302551270" STARTPOINT_PIN="bd_0_i/hls_inst/inst/control_s_axi_U/int_img_bits/mem_reg/CLKBWRCLK">
+    <CELL NAME="bd_0_i/hls_inst/inst/control_s_axi_U/int_img_bits/mem_reg" PRIMITIVE_TYPE="BMEM.bram.RAMB36E1" FILE_NAME="mlp_top_control_s_axi.v" LINE_NUMBER="559"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_24_fu_250[0]_i_14" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="mlp_top_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_24_fu_250[0]_i_4" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="mlp_top_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_24_fu_250[0]_i_2" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="mlp_top_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_10_fu_194_reg[11]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" LINE_NUMBER="795"/>
+  </TPATH>
+  <TPATH DATAPATH_DELAY="6.24571371078491211" DATAPATH_LOGIC_DELAY="2.82599973678588867" DATAPATH_NET_DELAY="3.41971397399902344" ENDPOINT_PIN="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_10_fu_194_reg[12]/CE" LOGIC_LEVELS="3" MAX_FANOUT="400" SLACK="3.50128102302551270" STARTPOINT_PIN="bd_0_i/hls_inst/inst/control_s_axi_U/int_img_bits/mem_reg/CLKBWRCLK">
+    <CELL NAME="bd_0_i/hls_inst/inst/control_s_axi_U/int_img_bits/mem_reg" PRIMITIVE_TYPE="BMEM.bram.RAMB36E1" FILE_NAME="mlp_top_control_s_axi.v" LINE_NUMBER="559"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_24_fu_250[0]_i_14" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="mlp_top_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_24_fu_250[0]_i_4" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="mlp_top_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_24_fu_250[0]_i_2" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="mlp_top_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_10_fu_194_reg[12]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" LINE_NUMBER="795"/>
+  </TPATH>
+  <TPATH DATAPATH_DELAY="6.24571371078491211" DATAPATH_LOGIC_DELAY="2.82599973678588867" DATAPATH_NET_DELAY="3.41971397399902344" ENDPOINT_PIN="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_10_fu_194_reg[13]/CE" LOGIC_LEVELS="3" MAX_FANOUT="400" SLACK="3.50128102302551270" STARTPOINT_PIN="bd_0_i/hls_inst/inst/control_s_axi_U/int_img_bits/mem_reg/CLKBWRCLK">
+    <CELL NAME="bd_0_i/hls_inst/inst/control_s_axi_U/int_img_bits/mem_reg" PRIMITIVE_TYPE="BMEM.bram.RAMB36E1" FILE_NAME="mlp_top_control_s_axi.v" LINE_NUMBER="559"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_24_fu_250[0]_i_14" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="mlp_top_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_24_fu_250[0]_i_4" PRIMITIVE_TYPE="LUT.others.LUT4" FILE_NAME="mlp_top_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_24_fu_250[0]_i_2" PRIMITIVE_TYPE="LUT.others.LUT6" FILE_NAME="mlp_top_flow_control_loop_pipe_sequential_init.v" LINE_NUMBER="69"/>
+    <CELL NAME="bd_0_i/hls_inst/inst/grp_Model_Fused_fu_127/grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258/b1_10_fu_194_reg[13]" PRIMITIVE_TYPE="FLOP_LATCH.flop.FDRE" FILE_NAME="mlp_top_Model_Fused_Pipeline_LAYER1_LOOP.v" LINE_NUMBER="795"/>
+  </TPATH>
+</TimingPaths>
+<VivadoReportFiles>
+  <ReportFile TYPE="design_analysis" PATH="verilog/report/mlp_top_design_analysis_synth.rpt"/>
+  <ReportFile TYPE="failfast" PATH="verilog/report/mlp_top_failfast_synth.rpt"/>
+  <ReportFile TYPE="power" PATH="verilog/report/mlp_top_power_synth.rpt"/>
+  <ReportFile TYPE="timing" PATH="verilog/report/mlp_top_timing_synth.rpt"/>
+  <ReportFile TYPE="timing_paths" PATH="verilog/report/mlp_top_timing_paths_synth.rpt"/>
+  <ReportFile TYPE="utilization" PATH="verilog/report/mlp_top_utilization_synth.rpt"/>
+  <ReportFile TYPE="utilization_hierarchical" PATH="verilog/report/mlp_top_utilization_hierarchical_synth.rpt"/>
+</VivadoReportFiles>
+</profile>

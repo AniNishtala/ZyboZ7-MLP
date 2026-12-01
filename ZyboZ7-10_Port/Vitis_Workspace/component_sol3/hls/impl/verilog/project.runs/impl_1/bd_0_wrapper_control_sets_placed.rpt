@@ -1,0 +1,108 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
+| Date         : Tue Dec  1 11:54:44 2026
+| Host         : Anirudh-Laptop running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file bd_0_wrapper_control_sets_placed.rpt
+| Design       : bd_0_wrapper
+| Device       : xc7z010
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    30 |
+|    Minimum number of control sets                        |    30 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |   103 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    30 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |    10 |
+| >= 6 to < 8        |     2 |
+| >= 8 to < 10       |     1 |
+| >= 10 to < 12      |     4 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     2 |
+| >= 16              |    11 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |             679 |          274 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              83 |           26 |
+| Yes          | No                    | No                     |             143 |           44 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |             696 |          197 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++--------------+--------------------------------------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------+------------------+----------------+--------------+
+| Clock Signal |                                                          Enable Signal                                                         |                                                            Set/Reset Signal                                                            | Slice Load Count | Bel Load Count | Bels / Slice |
++--------------+--------------------------------------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------+------------------+----------------+--------------+
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_ACT_fu_568/w2_b_U/w2_b_ce0_local                               | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_ACT_fu_568/w2_b_U/q0[6]_i_1_n_3                                        |                1 |              4 |         4.00 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_ACT_fu_568/ap_CS_fsm_pp0_stage0                                |                                                                                                                                        |                1 |              4 |         4.00 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_ACT_fu_568/ap_CS_fsm_pp0_stage0                                | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_ACT_fu_568/flow_control_loop_pipe_sequential_init_U/ap_CS_fsm_reg[0]   |                1 |              4 |         4.00 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_ACT_fu_568/i_fu_1180                                           | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_ACT_fu_568/flow_control_loop_pipe_sequential_init_U/b2_0_fu_130119_out |                2 |              4 |         2.00 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_COPMARE_fu_594/flow_control_loop_pipe_sequential_init_U/i_2_fu_800    |                                                                                                                                        |                1 |              4 |         4.00 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/ap_CS_fsm_pp0_stage0                                | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/flow_control_loop_pipe_sequential_init_U/ap_CS_fsm_reg[0]   |                1 |              4 |         4.00 |
+|  ap_clk      |                                                                                                                                | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Activation_fu_1528/LD_reg_363[38]_i_1_n_3                                                    |                2 |              5 |         2.50 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/j_fu_2200 |                                                                                                                                        |                3 |              5 |         1.67 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/ap_done                                                                                  | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/flow_control_loop_pipe_sequential_init_U/SR[0]              |                1 |              5 |         5.00 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/i_fu_2380                                           | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/flow_control_loop_pipe_sequential_init_U/b1_0_fu_242123_out |                2 |              5 |         2.50 |
+|  ap_clk      | bd_0_i/hls_inst/inst/control_s_axi_U/aw_hs                                                                                     |                                                                                                                                        |                1 |              6 |         6.00 |
+|  ap_clk      | bd_0_i/hls_inst/inst/control_s_axi_U/rdata[31]_i_2_n_3                                                                         |                                                                                                                                        |                3 |              6 |         2.00 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_ACT_fu_568/ap_CS_fsm_pp0_stage5                                |                                                                                                                                        |                2 |              9 |         4.50 |
+|  ap_clk      | bd_0_i/hls_inst/inst/control_s_axi_U/int_img_bits/E[0]                                                                         | bd_0_i/hls_inst/inst/control_s_axi_U/SR[0]                                                                                             |                3 |             10 |         3.33 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_LOOP_fu_372/flow_control_loop_pipe_sequential_init_U/j_fu_2380 |                                                                                                                                        |                4 |             10 |         2.50 |
+|  ap_clk      |                                                                                                                                | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Activation_fu_1528/add_ln29_reg_332[4]                                                       |                3 |             11 |         3.67 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/w1_b_U/w1_b_ce0_local                               |                                                                                                                                        |                3 |             11 |         3.67 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_ACT_fu_568/reg_3100                                            | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Activation_fu_1528/icmp_ln34_reg_342_pp0_iter3_reg_reg[0]__0_0                               |                4 |             15 |         3.75 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/reg_6850                                            | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/reg_685[15]_i_1_n_3                                         |                2 |             15 |         7.50 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_ACT_fu_568/ap_CS_fsm_pp0_stage1                                |                                                                                                                                        |                5 |             20 |         4.00 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_COPMARE_fu_594/max_i_fu_72[31]                                        | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_COPMARE_fu_594/flow_control_loop_pipe_sequential_init_U/ap_loop_init          |                4 |             20 |         5.00 |
+|  ap_clk      | bd_0_i/hls_inst/inst/ap_CS_fsm_pp0_stage0                                                                                      |                                                                                                                                        |                5 |             21 |         4.20 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/ap_CS_fsm_pp0_stage1                                |                                                                                                                                        |                6 |             21 |         3.50 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/ap_CS_fsm_pp0_stage5                                | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/ap_predicate_pred415_state7_i_1_n_3                         |                6 |             24 |         4.00 |
+|  ap_clk      | bd_0_i/hls_inst/inst/control_s_axi_U/rdata[31]_i_2_n_3                                                                         | bd_0_i/hls_inst/inst/control_s_axi_U/rdata[31]_i_1_n_3                                                                                 |                5 |             26 |         5.20 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/ap_CS_fsm_pp0_stage0                                |                                                                                                                                        |               10 |             26 |         2.60 |
+|  ap_clk      |                                                                                                                                | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/flow_control_loop_pipe_sequential_init_U/SR[0]              |               21 |             67 |         3.19 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_enable_reg_pp0_iter4                            | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_loop_init      |               54 |            160 |         2.96 |
+|  ap_clk      | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_LOOP_fu_372/ap_enable_reg_pp0_iter4                            | bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_LOOP_fu_372/flow_control_loop_pipe_sequential_init_U/ap_loop_init      |              111 |            400 |         3.60 |
+|  ap_clk      |                                                                                                                                |                                                                                                                                        |              274 |            685 |         2.50 |
++--------------+--------------------------------------------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------------------------------------------------------+------------------+----------------+--------------+
+
+

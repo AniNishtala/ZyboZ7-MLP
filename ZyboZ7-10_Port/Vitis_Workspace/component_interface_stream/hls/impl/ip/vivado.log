@@ -1,0 +1,59 @@
+#-----------------------------------------------------------
+# Vivado v2025.1 (64-bit)
+# SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+# IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+# SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+# Start of session at: Tue Dec  1 07:53:46 2026
+# Process ID         : 28856
+# Current directory  : C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_interface_stream/hls/impl/ip
+# Command line       : vivado.exe -notrace -mode batch -source run_ippack.tcl
+# Log file           : C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_interface_stream/hls/impl/ip/vivado.log
+# Journal file       : C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_interface_stream/hls/impl/ip\vivado.jou
+# Running On         : Anirudh-Laptop
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 7 5800H with Radeon Graphics         
+# CPU Frequency      : 3194 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 17024 MB
+# Swap memory        : 28660 MB
+# Total Virtual      : 45684 MB
+# Available Virtual  : 25604 MB
+#-----------------------------------------------------------
+source run_ippack.tcl -notrace
+INFO: calling package_hls_ip ip_types=vitis sysgen json_file=C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_interface_stream/hls/hls_data.json outdir=C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_interface_stream/hls/impl/ip srcdir=C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_interface_stream/hls ippack_options_dict= ippack_options_dict=
+INFO: Copied 1 ipmisc file(s) to C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_interface_stream/hls/impl/ip/misc
+INFO: Copied 30 verilog file(s) to C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_interface_stream/hls/impl/ip/hdl/verilog
+INFO: Copied 26 vhdl file(s) to C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_interface_stream/hls/impl/ip/hdl/vhdl
+INFO: Copied 10 swdriver file(s) to C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_interface_stream/hls/impl/ip/drivers
+Generating 1 subcores in C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_interface_stream/hls/impl/ip/subcore_prj:
+impl/misc/mlp_top_dcmp_64ns_64ns_1_2_no_dsp_1_ip.tcl
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
+Current project path is 'C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_interface_stream/hls/impl/ip/subcore_prj'
+create_project: Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 520.527 ; gain = 216.176
+INFO: Using COE_DIR=C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_interface_stream/hls/impl/ip/hdl/verilog
+INFO: Generating mlp_top_dcmp_64ns_64ns_1_2_no_dsp_1_ip via file impl/misc/mlp_top_dcmp_64ns_64ns_1_2_no_dsp_1_ip.tcl
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/2025.1/Vivado/data/ip'.
+WARNING: [IP_Flow 19-4832] The IP name 'mlp_top_dcmp_64ns_64ns_1_2_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'mlp_top_dcmp_64ns_64ns_1_2_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'mlp_top_dcmp_64ns_64ns_1_2_no_dsp_1_ip'...
+INFO: Done generating mlp_top_dcmp_64ns_64ns_1_2_no_dsp_1_ip via file impl/misc/mlp_top_dcmp_64ns_64ns_1_2_no_dsp_1_ip.tcl
+INFO: Found 1 unique subcore IP: xilinx.com:ip:floating_point:7.1
+INFO: Copied 1 subcore files: C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_interface_stream/hls/impl/ip/hdl/ip/mlp_top_dcmp_64ns_64ns_1_2_no_dsp_1_ip/mlp_top_dcmp_64ns_64ns_1_2_no_dsp_1_ip.xci
+INFO: Import ports from HDL: C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_interface_stream/hls/impl/ip/hdl/vhdl/mlp_top.vhd (mlp_top)
+INFO: Add axi4lite interface s_axi_control
+INFO: Add clock interface ap_clk
+INFO: Add reset interface ap_rst_n
+INFO: Add interrupt interface interrupt
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/2025.1/Vivado/data/ip'.
+INFO: Calling post_process_vitis to specialize IP
+INFO: Calling post_process_sysgen to specialize IP
+Generating sysgen info xml from json file
+INFO: Created IP C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_interface_stream/hls/impl/ip/component.xml
+INFO: Created IP archive C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/component_interface_stream/hls/impl/ip/xilinx_com_hls_mlp_top_1_0.zip
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  1 07:54:09 2026...

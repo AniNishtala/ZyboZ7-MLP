@@ -1,0 +1,292 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'Model_Pipeline_LAYER1_LOOP'" level="0">
+<item name = "Date">Tue Dec  1 11:03:57 2026
+</item>
+<item name = "Version">2025.1 (Build 6135595 on May 21 2025)</item>
+<item name = "Project">component_sol2</item>
+<item name = "Solution">hls (Vivado IP Flow Target)</item>
+<item name = "Product family">zynq</item>
+<item name = "Target device">xc7z010-clg400-1</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">10.00 ns, 4.907 ns, 2.70 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">1573, 1573, 15.730 us, 15.730 us, 1570, 1570, loop auto-rewind stp (delay=0 clock cycles(s))</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- LAYER1_LOOP">1571, 1571, 6, 2, 2, 784, yes</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Utilization Estimates" level="0">
+<item name = "Summary"><table name="" hasTotal="1">
+<keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="DSP">-, 25, -, -, -</column>
+<column name="Expression">-, -, 0, 28, -</column>
+<column name="FIFO">-, -, -, -, -</column>
+<column name="Instance">-, -, -, -, -</column>
+<column name="Memory">25, -, 0, 0, -</column>
+<column name="Multiplexer">-, -, 0, 284, -</column>
+<column name="Register">-, -, 574, -, -</column>
+<specialColumn name="Available">120, 80, 35200, 17600, 0</specialColumn>
+<specialColumn name="Utilization (%)">20, 31, 1, 1, 0</specialColumn>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="1">
+<keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
+</table>
+</item>
+<item name = "DSP"><table name="" hasTotal="0">
+<keys size="3">Instance, Module, Expression</keys>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U1">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U2">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U3">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U4">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U6">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U7">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U8">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U9">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U10">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U11">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U12">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U13">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U14">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U15">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U17">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U18">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U19">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U20">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U21">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U22">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U23">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U24">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_11s_11ns_26s_26_4_1_U25">mac_muladd_11s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_12s_11ns_26s_26_4_1_U5">mac_muladd_12s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+<column name="mac_muladd_12s_11ns_26s_26_4_1_U16">mac_muladd_12s_11ns_26s_26_4_1, i0 + i1 * i2</column>
+</table>
+</item>
+<item name = "Memory"><table name="" hasTotal="1">
+<keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+<column name="p_ZL2w1_0_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_0_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_10_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_10_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_11_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_11_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_12_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_12_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_13_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_13_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_14_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_14_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_15_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_15_ROM_AUTO_1R, 1, 0, 0, 0, 784, 12, 1, 9408</column>
+<column name="p_ZL2w1_16_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_16_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_17_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_17_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_18_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_18_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_19_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_19_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_1_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_1_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_20_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_20_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_21_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_21_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_22_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_22_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_23_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_23_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_24_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_24_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_2_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_2_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_3_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_3_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_4_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_4_ROM_AUTO_1R, 1, 0, 0, 0, 784, 12, 1, 9408</column>
+<column name="p_ZL2w1_5_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_5_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_6_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_6_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_7_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_7_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_8_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_8_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+<column name="p_ZL2w1_9_U">Model_Pipeline_LAYER1_LOOP_p_ZL2w1_9_ROM_AUTO_1R, 1, 0, 0, 0, 784, 11, 1, 8624</column>
+</table>
+</item>
+<item name = "FIFO"><table name="" hasTotal="1">
+<keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
+</table>
+</item>
+<item name = "Expression"><table name="" hasTotal="1">
+<keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
+<column name="add_ln59_fu_896_p2">+, 0, 0, 13, 10, 1</column>
+<column name="icmp_ln59_fu_890_p2">icmp, 0, 0, 13, 10, 9</column>
+<column name="ap_enable_pp0">xor, 0, 0, 2, 1, 2</column>
+</table>
+</item>
+<item name = "Multiplexer"><table name="" hasTotal="1">
+<keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+<column name="ap_NS_fsm">14, 3, 1, 3</column>
+<column name="ap_done_int">9, 2, 1, 2</column>
+<column name="ap_enable_reg_pp0_iter0">9, 2, 1, 2</column>
+<column name="ap_enable_reg_pp0_iter1">9, 2, 1, 2</column>
+<column name="ap_sig_allocacmp_j_2">9, 2, 10, 20</column>
+<column name="b1_10_fu_196">9, 2, 16, 32</column>
+<column name="b1_11_fu_192">9, 2, 16, 32</column>
+<column name="b1_12_fu_188">9, 2, 16, 32</column>
+<column name="b1_13_fu_184">9, 2, 16, 32</column>
+<column name="b1_14_fu_180">9, 2, 16, 32</column>
+<column name="b1_15_fu_176">9, 2, 16, 32</column>
+<column name="b1_16_fu_172">9, 2, 16, 32</column>
+<column name="b1_17_fu_168">9, 2, 16, 32</column>
+<column name="b1_18_fu_164">9, 2, 16, 32</column>
+<column name="b1_19_fu_160">9, 2, 16, 32</column>
+<column name="b1_1_fu_232">9, 2, 16, 32</column>
+<column name="b1_20_fu_156">9, 2, 16, 32</column>
+<column name="b1_21_fu_152">9, 2, 16, 32</column>
+<column name="b1_22_fu_148">9, 2, 16, 32</column>
+<column name="b1_23_fu_144">9, 2, 16, 32</column>
+<column name="b1_24_fu_140">9, 2, 16, 32</column>
+<column name="b1_2_fu_228">9, 2, 16, 32</column>
+<column name="b1_3_fu_224">9, 2, 16, 32</column>
+<column name="b1_4_fu_220">9, 2, 16, 32</column>
+<column name="b1_5_fu_216">9, 2, 16, 32</column>
+<column name="b1_6_fu_212">9, 2, 16, 32</column>
+<column name="b1_7_fu_208">9, 2, 16, 32</column>
+<column name="b1_8_fu_204">9, 2, 16, 32</column>
+<column name="b1_9_fu_200">9, 2, 16, 32</column>
+<column name="b1_fu_236">9, 2, 16, 32</column>
+<column name="j_fu_240">9, 2, 10, 20</column>
+</table>
+</item>
+<item name = "Register"><table name="" hasTotal="1">
+<keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+<column name="ap_CS_fsm">2, 0, 2, 0</column>
+<column name="ap_done_reg">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter0_reg">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter1">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter2">1, 0, 1, 0</column>
+<column name="ap_loop_exit_ready_pp0_iter1_reg">1, 0, 1, 0</column>
+<column name="b1_10_fu_196">16, 0, 16, 0</column>
+<column name="b1_11_fu_192">16, 0, 16, 0</column>
+<column name="b1_12_fu_188">16, 0, 16, 0</column>
+<column name="b1_13_fu_184">16, 0, 16, 0</column>
+<column name="b1_14_fu_180">16, 0, 16, 0</column>
+<column name="b1_15_fu_176">16, 0, 16, 0</column>
+<column name="b1_16_fu_172">16, 0, 16, 0</column>
+<column name="b1_17_fu_168">16, 0, 16, 0</column>
+<column name="b1_18_fu_164">16, 0, 16, 0</column>
+<column name="b1_19_fu_160">16, 0, 16, 0</column>
+<column name="b1_1_fu_232">16, 0, 16, 0</column>
+<column name="b1_20_fu_156">16, 0, 16, 0</column>
+<column name="b1_21_fu_152">16, 0, 16, 0</column>
+<column name="b1_22_fu_148">16, 0, 16, 0</column>
+<column name="b1_23_fu_144">16, 0, 16, 0</column>
+<column name="b1_24_fu_140">16, 0, 16, 0</column>
+<column name="b1_2_fu_228">16, 0, 16, 0</column>
+<column name="b1_3_fu_224">16, 0, 16, 0</column>
+<column name="b1_4_fu_220">16, 0, 16, 0</column>
+<column name="b1_5_fu_216">16, 0, 16, 0</column>
+<column name="b1_6_fu_212">16, 0, 16, 0</column>
+<column name="b1_7_fu_208">16, 0, 16, 0</column>
+<column name="b1_8_fu_204">16, 0, 16, 0</column>
+<column name="b1_9_fu_200">16, 0, 16, 0</column>
+<column name="b1_fu_236">16, 0, 16, 0</column>
+<column name="icmp_ln59_reg_2178">1, 0, 1, 0</column>
+<column name="icmp_ln59_reg_2178_pp0_iter1_reg">1, 0, 1, 0</column>
+<column name="j_fu_240">10, 0, 10, 0</column>
+<column name="p_ZL2w1_13_load_reg_2410">11, 0, 11, 0</column>
+<column name="p_ZL2w1_14_load_reg_2415">11, 0, 11, 0</column>
+<column name="p_ZL2w1_15_load_reg_2420">12, 0, 12, 0</column>
+<column name="p_ZL2w1_16_load_reg_2425">11, 0, 11, 0</column>
+<column name="p_ZL2w1_17_load_reg_2430">11, 0, 11, 0</column>
+<column name="p_ZL2w1_18_load_reg_2435">11, 0, 11, 0</column>
+<column name="p_ZL2w1_19_load_reg_2440">11, 0, 11, 0</column>
+<column name="p_ZL2w1_20_load_reg_2445">11, 0, 11, 0</column>
+<column name="p_ZL2w1_21_load_reg_2450">11, 0, 11, 0</column>
+<column name="p_ZL2w1_22_load_reg_2455">11, 0, 11, 0</column>
+<column name="p_ZL2w1_23_load_reg_2460">11, 0, 11, 0</column>
+<column name="p_ZL2w1_24_load_reg_2465">11, 0, 11, 0</column>
+<column name="zext_ln65_1_reg_2312">11, 0, 23, 12</column>
+<column name="zext_ln65_2_reg_2318">11, 0, 22, 11</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Interface" level="0">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
+<column name="ap_clk">in, 1, ap_ctrl_hs, Model_Pipeline_LAYER1_LOOP, return value</column>
+<column name="ap_rst">in, 1, ap_ctrl_hs, Model_Pipeline_LAYER1_LOOP, return value</column>
+<column name="ap_start">in, 1, ap_ctrl_hs, Model_Pipeline_LAYER1_LOOP, return value</column>
+<column name="ap_done">out, 1, ap_ctrl_hs, Model_Pipeline_LAYER1_LOOP, return value</column>
+<column name="ap_idle">out, 1, ap_ctrl_hs, Model_Pipeline_LAYER1_LOOP, return value</column>
+<column name="ap_ready">out, 1, ap_ctrl_hs, Model_Pipeline_LAYER1_LOOP, return value</column>
+<column name="input_r_address0">out, 10, ap_memory, input_r, array</column>
+<column name="input_r_ce0">out, 1, ap_memory, input_r, array</column>
+<column name="input_r_q0">in, 11, ap_memory, input_r, array</column>
+<column name="b1_out">out, 16, ap_vld, b1_out, pointer</column>
+<column name="b1_out_ap_vld">out, 1, ap_vld, b1_out, pointer</column>
+<column name="b1_1_out">out, 16, ap_vld, b1_1_out, pointer</column>
+<column name="b1_1_out_ap_vld">out, 1, ap_vld, b1_1_out, pointer</column>
+<column name="b1_2_out">out, 16, ap_vld, b1_2_out, pointer</column>
+<column name="b1_2_out_ap_vld">out, 1, ap_vld, b1_2_out, pointer</column>
+<column name="b1_3_out">out, 16, ap_vld, b1_3_out, pointer</column>
+<column name="b1_3_out_ap_vld">out, 1, ap_vld, b1_3_out, pointer</column>
+<column name="b1_4_out">out, 16, ap_vld, b1_4_out, pointer</column>
+<column name="b1_4_out_ap_vld">out, 1, ap_vld, b1_4_out, pointer</column>
+<column name="b1_5_out">out, 16, ap_vld, b1_5_out, pointer</column>
+<column name="b1_5_out_ap_vld">out, 1, ap_vld, b1_5_out, pointer</column>
+<column name="b1_6_out">out, 16, ap_vld, b1_6_out, pointer</column>
+<column name="b1_6_out_ap_vld">out, 1, ap_vld, b1_6_out, pointer</column>
+<column name="b1_7_out">out, 16, ap_vld, b1_7_out, pointer</column>
+<column name="b1_7_out_ap_vld">out, 1, ap_vld, b1_7_out, pointer</column>
+<column name="b1_8_out">out, 16, ap_vld, b1_8_out, pointer</column>
+<column name="b1_8_out_ap_vld">out, 1, ap_vld, b1_8_out, pointer</column>
+<column name="b1_9_out">out, 16, ap_vld, b1_9_out, pointer</column>
+<column name="b1_9_out_ap_vld">out, 1, ap_vld, b1_9_out, pointer</column>
+<column name="b1_10_out">out, 16, ap_vld, b1_10_out, pointer</column>
+<column name="b1_10_out_ap_vld">out, 1, ap_vld, b1_10_out, pointer</column>
+<column name="b1_11_out">out, 16, ap_vld, b1_11_out, pointer</column>
+<column name="b1_11_out_ap_vld">out, 1, ap_vld, b1_11_out, pointer</column>
+<column name="b1_12_out">out, 16, ap_vld, b1_12_out, pointer</column>
+<column name="b1_12_out_ap_vld">out, 1, ap_vld, b1_12_out, pointer</column>
+<column name="b1_13_out">out, 16, ap_vld, b1_13_out, pointer</column>
+<column name="b1_13_out_ap_vld">out, 1, ap_vld, b1_13_out, pointer</column>
+<column name="b1_14_out">out, 16, ap_vld, b1_14_out, pointer</column>
+<column name="b1_14_out_ap_vld">out, 1, ap_vld, b1_14_out, pointer</column>
+<column name="b1_15_out">out, 16, ap_vld, b1_15_out, pointer</column>
+<column name="b1_15_out_ap_vld">out, 1, ap_vld, b1_15_out, pointer</column>
+<column name="b1_16_out">out, 16, ap_vld, b1_16_out, pointer</column>
+<column name="b1_16_out_ap_vld">out, 1, ap_vld, b1_16_out, pointer</column>
+<column name="b1_17_out">out, 16, ap_vld, b1_17_out, pointer</column>
+<column name="b1_17_out_ap_vld">out, 1, ap_vld, b1_17_out, pointer</column>
+<column name="b1_18_out">out, 16, ap_vld, b1_18_out, pointer</column>
+<column name="b1_18_out_ap_vld">out, 1, ap_vld, b1_18_out, pointer</column>
+<column name="b1_19_out">out, 16, ap_vld, b1_19_out, pointer</column>
+<column name="b1_19_out_ap_vld">out, 1, ap_vld, b1_19_out, pointer</column>
+<column name="b1_20_out">out, 16, ap_vld, b1_20_out, pointer</column>
+<column name="b1_20_out_ap_vld">out, 1, ap_vld, b1_20_out, pointer</column>
+<column name="b1_21_out">out, 16, ap_vld, b1_21_out, pointer</column>
+<column name="b1_21_out_ap_vld">out, 1, ap_vld, b1_21_out, pointer</column>
+<column name="b1_22_out">out, 16, ap_vld, b1_22_out, pointer</column>
+<column name="b1_22_out_ap_vld">out, 1, ap_vld, b1_22_out, pointer</column>
+<column name="b1_23_out">out, 16, ap_vld, b1_23_out, pointer</column>
+<column name="b1_23_out_ap_vld">out, 1, ap_vld, b1_23_out, pointer</column>
+<column name="b1_24_out">out, 16, ap_vld, b1_24_out, pointer</column>
+<column name="b1_24_out_ap_vld">out, 1, ap_vld, b1_24_out, pointer</column>
+</table>
+</item>
+</section>
+</profile>

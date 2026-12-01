@@ -1,0 +1,122 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "1",
+    "control_depth": 0,
+    "def_use_depth": 0,
+    "file": "model_sol4.cpp",
+    "fileloc": 109,
+    "instructions": 5,
+    "memory_accesses": 0,
+    "name": "mlp_top",
+    "total_instructions": 7948
+  },
+  "1": {
+    "basicblocks": 51,
+    "calls": "3 3",
+    "control_depth": 2,
+    "def_use_depth": 4,
+    "file": "model_sol4.cpp",
+    "fileloc": 44,
+    "instructions": 216,
+    "loads": {
+      "L": 4
+    },
+    "memory_accesses": 18,
+    "name": "Model_Fused",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 7943
+  },
+  "2": {
+    "basicblocks": 1,
+    "calls": "6 4 5 7 8",
+    "control_depth": 0,
+    "def_use_depth": 0,
+    "file": "model_sol4.pp.0.cpp",
+    "fileloc": 0,
+    "instructions": 6,
+    "memory_accesses": 0,
+    "name": "",
+    "total_instructions": 7697828
+  },
+  "3": {
+    "basicblocks": 28,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 2,
+    "file": "model_sol4.cpp",
+    "fileloc": 8,
+    "instructions": 220,
+    "loads": {
+      "L": 11
+    },
+    "memory_accesses": 0,
+    "name": "Activation",
+    "stores": {
+      "L": 11
+    },
+    "total_instructions": 2781
+  },
+  "4": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 0,
+    "file": "weights.dat",
+    "fileloc": 787,
+    "instructions": 26,
+    "memory_accesses": 0,
+    "name": "__cxx_global_var_init.2",
+    "total_instructions": 9676
+  },
+  "5": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 0,
+    "file": "weights.dat",
+    "fileloc": 790,
+    "instructions": 251,
+    "memory_accesses": 0,
+    "name": "__cxx_global_var_init.3",
+    "total_instructions": 96751
+  },
+  "6": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 0,
+    "file": "weights.dat",
+    "fileloc": 1,
+    "instructions": 19601,
+    "memory_accesses": 0,
+    "name": "__cxx_global_var_init.1",
+    "total_instructions": 7585201
+  },
+  "7": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 0,
+    "file": "weights.dat",
+    "fileloc": 817,
+    "instructions": 11,
+    "memory_accesses": 0,
+    "name": "__cxx_global_var_init.4",
+    "total_instructions": 3871
+  },
+  "8": {
+    "basicblocks": 1,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 0,
+    "file": "model_sol4.cpp",
+    "fileloc": 4,
+    "instructions": 7,
+    "memory_accesses": 0,
+    "name": "__cxx_global_var_init.5",
+    "total_instructions": 2323
+  }
+}

@@ -1,0 +1,190 @@
+<ENTRY>
+{
+ "thisFile": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\component_interface_stream\\component_interface_stream.hlsrun_cosim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "12/01/26 07:50:32",
+ "timestampMillis": "1796140232739",
+ "buildStep": {
+  "cmdId": "e3a349b6-3d2b-4e3c-8d8b-2621cb1cc5e3",
+  "name": "vitis-run",
+  "logFile": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\logs\\hls_run_csim.log",
+  "commandLine": "vitis-run --mode hls --tcl c:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/./run_hls.tcl",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/01/26 07:50:32",
+ "timestampMillis": "1796140232744",
+ "status": {
+  "cmdId": "e3a349b6-3d2b-4e3c-8d8b-2621cb1cc5e3",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "12/01/26 07:50:32",
+ "timestampMillis": "1796140232745",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_RTL_COSIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "mlp_top",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\model.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "12/01/26 07:50:32",
+ "timestampMillis": "1796140232746",
+ "buildStep": {
+  "cmdId": "6f38304b-1075-441d-a60b-28515ce61185",
+  "name": "cosim_design",
+  "logFile": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\component_interface_stream\\hls\\hls.log",
+  "commandLine": "cosim_design",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/01/26 07:50:32",
+ "timestampMillis": "1796140232748",
+ "status": {
+  "cmdId": "6f38304b-1075-441d-a60b-28515ce61185",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "12/01/26 07:50:32",
+ "timestampMillis": "1796140232748",
+ "report": {
+  "path": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\component_interface_stream\\hls\\sim\\report\\mlp_top_cosim.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_COSIMULATION",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "12/01/26 07:50:32",
+ "timestampMillis": "1796140232750",
+ "report": {
+  "path": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\component_interface_stream\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_DATAFLOW",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "12/01/26 07:50:32",
+ "timestampMillis": "1796140232751",
+ "report": {
+  "path": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\component_interface_stream\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_FUNCTION_CALL_GRAPH_COSIM",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "12/01/26 07:50:32",
+ "timestampMillis": "1796140232752",
+ "report": {
+  "path": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\component_interface_stream\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_TIMELINE_TRACE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "12/01/26 07:50:32",
+ "timestampMillis": "1796140232753",
+ "report": {
+  "path": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\component_interface_stream\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_WAVE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/01/26 07:53:40",
+ "timestampMillis": "1796140420658",
+ "status": {
+  "cmdId": "6f38304b-1075-441d-a60b-28515ce61185",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/01/26 07:53:40",
+ "timestampMillis": "1796140420773",
+ "status": {
+  "cmdId": "e3a349b6-3d2b-4e3c-8d8b-2621cb1cc5e3",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>

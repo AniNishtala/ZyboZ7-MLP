@@ -1,0 +1,125 @@
+
+
+================================================================
+== Vitis HLS Report for 'mlp_top'
+================================================================
+* Date:           Tue Dec  1 12:15:37 2026
+
+* Version:        2025.1 (Build 6135595 on May 21 2025)
+* Project:        component_sol4
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z010-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.267 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |      891|      891|  8.910 us|  8.910 us|  892|  892|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 1
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 0
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 2
+* Pipeline : 0
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 0.00>
+ST_1 : Operation 3 [2/2] (0.00ns)   --->   "%call_ret = call i32 @Model_Fused, i32 %img_bits, i11 %p_ZL2w1_0, i11 %p_ZL2w1_1, i11 %p_ZL2w1_2, i11 %p_ZL2w1_3, i12 %p_ZL2w1_4, i11 %p_ZL2w1_5, i11 %p_ZL2w1_6, i11 %p_ZL2w1_7, i11 %p_ZL2w1_8, i11 %p_ZL2w1_9, i11 %p_ZL2w1_10, i11 %p_ZL2w1_11, i11 %p_ZL2w1_12, i11 %p_ZL2w1_13, i11 %p_ZL2w1_14, i12 %p_ZL2w1_15, i11 %p_ZL2w1_16, i11 %p_ZL2w1_17, i11 %p_ZL2w1_18, i11 %p_ZL2w1_19, i11 %p_ZL2w1_20, i11 %p_ZL2w1_21, i11 %p_ZL2w1_22, i11 %p_ZL2w1_23, i11 %p_ZL2w1_24, i11 %w1_b, i13 %p_ZL2w2_0, i12 %p_ZL2w2_1, i12 %p_ZL2w2_2, i12 %p_ZL2w2_3, i13 %p_ZL2w2_4, i12 %p_ZL2w2_5, i12 %p_ZL2w2_6, i12 %p_ZL2w2_7, i12 %p_ZL2w2_8, i13 %p_ZL2w2_9, i10 %w2_b" [model_sol4.cpp:115]   --->   Operation 3 'call' 'call_ret' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+
+State 2 <SV = 1> <Delay = 1.00>
+ST_2 : Operation 4 [1/1] (0.00ns)   --->   "%spectopmodule_ln109 = spectopmodule void @_ssdm_op_SpecTopModule, void @empty_9" [model_sol4.cpp:109]   --->   Operation 4 'spectopmodule' 'spectopmodule_ln109' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 5 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %img_bits, void @empty_1, i32 0, i32 0, void @empty_2, i32 0, i32 0, void @empty_3, void @empty_4, void @empty_2, i32 0, i32 0, i32 0, i32 0, void @empty_2, void @empty_2, i32 4294967295, i32 0, i32 0"   --->   Operation 5 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 6 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %img_bits, void @empty_5, i32 0, i32 0, void @empty_2, i32 1, i32 0, void @empty_2, void @empty_2, void @empty_2, i32 0, i32 0, i32 0, i32 0, void @empty_2, void @empty_2, i32 4294967295, i32 0, i32 0"   --->   Operation 6 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 7 [1/1] (0.00ns)   --->   "%specmemcore_ln0 = specmemcore void @_ssdm_op_SpecMemCore, i32 %img_bits, i64 666, i64 207, i64 1"   --->   Operation 7 'specmemcore' 'specmemcore_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 8 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i32 %img_bits"   --->   Operation 8 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 9 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i32 %output_r"   --->   Operation 9 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 10 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %output_r, void @empty_1, i32 4294967295, i32 4294967295, void @empty_6, i32 0, i32 0, void @empty_3, void @empty_7, void @empty_2, i32 0, i32 0, i32 0, i32 0, void @empty_2, void @empty_2, i32 4294967295, i32 0, i32 0"   --->   Operation 10 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 11 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %output_r, void @empty_8, i32 4294967295, i32 4294967295, void @empty_2, i32 0, i32 0, void @empty_2, void @empty_2, void @empty_2, i32 0, i32 0, i32 0, i32 0, void @empty_2, void @empty_2, i32 4294967295, i32 0, i32 0"   --->   Operation 11 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 12 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 0, void @empty_1, i32 0, i32 0, void @empty_2, i32 0, i32 0, void @empty_3, void @empty_2, void @empty_2, i32 0, i32 0, i32 0, i32 0, void @empty_2, void @empty_2, i32 4294967295, i32 0, i32 0"   --->   Operation 12 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 13 [1/2] (0.00ns)   --->   "%call_ret = call i32 @Model_Fused, i32 %img_bits, i11 %p_ZL2w1_0, i11 %p_ZL2w1_1, i11 %p_ZL2w1_2, i11 %p_ZL2w1_3, i12 %p_ZL2w1_4, i11 %p_ZL2w1_5, i11 %p_ZL2w1_6, i11 %p_ZL2w1_7, i11 %p_ZL2w1_8, i11 %p_ZL2w1_9, i11 %p_ZL2w1_10, i11 %p_ZL2w1_11, i11 %p_ZL2w1_12, i11 %p_ZL2w1_13, i11 %p_ZL2w1_14, i12 %p_ZL2w1_15, i11 %p_ZL2w1_16, i11 %p_ZL2w1_17, i11 %p_ZL2w1_18, i11 %p_ZL2w1_19, i11 %p_ZL2w1_20, i11 %p_ZL2w1_21, i11 %p_ZL2w1_22, i11 %p_ZL2w1_23, i11 %p_ZL2w1_24, i11 %w1_b, i13 %p_ZL2w2_0, i12 %p_ZL2w2_1, i12 %p_ZL2w2_2, i12 %p_ZL2w2_3, i13 %p_ZL2w2_4, i12 %p_ZL2w2_5, i12 %p_ZL2w2_6, i12 %p_ZL2w2_7, i12 %p_ZL2w2_8, i13 %p_ZL2w2_9, i10 %w2_b" [model_sol4.cpp:115]   --->   Operation 13 'call' 'call_ret' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Generic Core
+ST_2 : Operation 14 [1/1] (1.00ns)   --->   "%write_ln115 = write void @_ssdm_op_Write.s_axilite.i32P0A, i32 %output_r, i32 %call_ret" [model_sol4.cpp:115]   --->   Operation 14 'write' 'write_ln115' <Predicate = true> <Delay = 1.00> <CoreInst = "s_axilite">   --->   Core 112 's_axilite' <Latency = 0> <II = 1> <Delay = 1.00> <Adapter> <Opcode : 'read' 'write'>
+ST_2 : Operation 15 [1/1] (0.00ns)   --->   "%ret_ln116 = ret" [model_sol4.cpp:116]   --->   Operation 15 'ret' 'ret_ln116' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 10.000ns, clock uncertainty: 2.700ns.
+
+ <State 1>: 0.000ns
+The critical path consists of the following:
+
+ <State 2>: 1.000ns
+The critical path consists of the following:
+	'call' operation 32 bit ('call_ret', model_sol4.cpp:115) to 'Model_Fused' [49]  (0.000 ns)
+	s_axi write operation ('write_ln115', model_sol4.cpp:115) on port 'output_r' (model_sol4.cpp:115) [50]  (1.000 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

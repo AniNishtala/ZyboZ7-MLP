@@ -1,0 +1,556 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
+| Date         : Tue Dec  1 11:11:09 2026
+| Host         : Anirudh-Laptop running 64-bit major release  (build 9200)
+| Command      : report_timing -max_paths 10 -file ./report/mlp_top_timing_paths_routed.rpt
+| Design       : bd_0_wrapper
+| Device       : 7z010-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             1.851ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+                            (rising edge-triggered cell FDSE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/A[12]
+                            (rising edge-triggered cell DSP48E1 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        7.703ns  (logic 1.419ns (18.420%)  route 6.284ns (81.580%))
+  Logic Levels:           4  (LUT2=1 LUT3=2 LUT6=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.973     0.973    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_clk
+    SLICE_X14Y36         FDSE                                         r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X14Y36         FDSE (Prop_fdse_C_Q)         0.456     1.429 f  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/Q
+                         net (fo=36, routed)          1.003     2.432    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_done_cache_reg_0[0]
+    SLICE_X12Y36         LUT3 (Prop_lut3_I0_O)        0.124     2.556 f  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_3__3/O
+                         net (fo=180, routed)         0.616     3.173    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_CS_fsm_reg[0]
+    SLICE_X11Y35         LUT2 (Prop_lut2_I1_O)        0.149     3.322 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_35/O
+                         net (fo=144, routed)         0.674     3.996    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/j_fu_222_reg[3]
+    SLICE_X11Y34         LUT3 (Prop_lut3_I0_O)        0.358     4.354 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_36/O
+                         net (fo=147, routed)         2.200     6.554    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/tmp_1_reg_1277_reg[15]_rep
+    SLICE_X26Y14         LUT6 (Prop_lut6_I2_O)        0.332     6.886 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/p_reg_reg_i_21/O
+                         net (fo=6, routed)           1.790     8.676    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/A[12]
+    DSP48_X0Y13          DSP48E1                                      r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/A[12]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.924    10.924    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/ap_clk
+    DSP48_X0Y13          DSP48E1                                      r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/CLK
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    DSP48_X0Y13          DSP48E1 (Setup_dsp48e1_CLK_A[12])
+                                                     -0.362    10.527    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg
+  -------------------------------------------------------------------
+                         required time                         10.527    
+                         arrival time                          -8.676    
+  -------------------------------------------------------------------
+                         slack                                  1.851    
+
+Slack (MET) :             1.860ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+                            (rising edge-triggered cell FDSE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/A[13]
+                            (rising edge-triggered cell DSP48E1 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        7.694ns  (logic 1.419ns (18.442%)  route 6.275ns (81.558%))
+  Logic Levels:           4  (LUT2=1 LUT3=2 LUT6=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.973     0.973    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_clk
+    SLICE_X14Y36         FDSE                                         r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X14Y36         FDSE (Prop_fdse_C_Q)         0.456     1.429 f  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/Q
+                         net (fo=36, routed)          1.003     2.432    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_done_cache_reg_0[0]
+    SLICE_X12Y36         LUT3 (Prop_lut3_I0_O)        0.124     2.556 f  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_3__3/O
+                         net (fo=180, routed)         0.616     3.173    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_CS_fsm_reg[0]
+    SLICE_X11Y35         LUT2 (Prop_lut2_I1_O)        0.149     3.322 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_35/O
+                         net (fo=144, routed)         0.674     3.996    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/j_fu_222_reg[3]
+    SLICE_X11Y34         LUT3 (Prop_lut3_I0_O)        0.358     4.354 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_36/O
+                         net (fo=147, routed)         2.039     6.393    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/tmp_1_reg_1277_reg[15]_rep
+    SLICE_X28Y14         LUT6 (Prop_lut6_I2_O)        0.332     6.725 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/p_reg_reg_i_20/O
+                         net (fo=6, routed)           1.942     8.667    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/A[13]
+    DSP48_X0Y13          DSP48E1                                      r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/A[13]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.924    10.924    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/ap_clk
+    DSP48_X0Y13          DSP48E1                                      r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/CLK
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    DSP48_X0Y13          DSP48E1 (Setup_dsp48e1_CLK_A[13])
+                                                     -0.362    10.527    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg
+  -------------------------------------------------------------------
+                         required time                         10.527    
+                         arrival time                          -8.667    
+  -------------------------------------------------------------------
+                         slack                                  1.860    
+
+Slack (MET) :             1.920ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+                            (rising edge-triggered cell FDSE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/A[0]
+                            (rising edge-triggered cell DSP48E1 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        7.634ns  (logic 1.419ns (18.587%)  route 6.215ns (81.413%))
+  Logic Levels:           4  (LUT2=1 LUT3=2 LUT6=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.973     0.973    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_clk
+    SLICE_X14Y36         FDSE                                         r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X14Y36         FDSE (Prop_fdse_C_Q)         0.456     1.429 f  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/Q
+                         net (fo=36, routed)          1.003     2.432    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_done_cache_reg_0[0]
+    SLICE_X12Y36         LUT3 (Prop_lut3_I0_O)        0.124     2.556 f  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_3__3/O
+                         net (fo=180, routed)         0.616     3.173    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_CS_fsm_reg[0]
+    SLICE_X11Y35         LUT2 (Prop_lut2_I1_O)        0.149     3.322 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_35/O
+                         net (fo=144, routed)         0.674     3.996    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/j_fu_222_reg[3]
+    SLICE_X11Y34         LUT3 (Prop_lut3_I0_O)        0.358     4.354 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_36/O
+                         net (fo=147, routed)         2.193     6.547    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/tmp_1_reg_1277_reg[15]_rep
+    SLICE_X31Y14         LUT6 (Prop_lut6_I2_O)        0.332     6.879 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/p_reg_reg_i_33/O
+                         net (fo=6, routed)           1.729     8.607    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/A[0]
+    DSP48_X0Y13          DSP48E1                                      r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/A[0]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.924    10.924    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/ap_clk
+    DSP48_X0Y13          DSP48E1                                      r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/CLK
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    DSP48_X0Y13          DSP48E1 (Setup_dsp48e1_CLK_A[0])
+                                                     -0.362    10.527    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg
+  -------------------------------------------------------------------
+                         required time                         10.527    
+                         arrival time                          -8.607    
+  -------------------------------------------------------------------
+                         slack                                  1.920    
+
+Slack (MET) :             1.990ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+                            (rising edge-triggered cell FDSE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/A[10]
+                            (rising edge-triggered cell DSP48E1 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        7.564ns  (logic 1.419ns (18.759%)  route 6.145ns (81.241%))
+  Logic Levels:           4  (LUT2=1 LUT3=2 LUT6=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.973     0.973    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_clk
+    SLICE_X14Y36         FDSE                                         r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X14Y36         FDSE (Prop_fdse_C_Q)         0.456     1.429 f  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/Q
+                         net (fo=36, routed)          1.003     2.432    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_done_cache_reg_0[0]
+    SLICE_X12Y36         LUT3 (Prop_lut3_I0_O)        0.124     2.556 f  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_3__3/O
+                         net (fo=180, routed)         0.616     3.173    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_CS_fsm_reg[0]
+    SLICE_X11Y35         LUT2 (Prop_lut2_I1_O)        0.149     3.322 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_35/O
+                         net (fo=144, routed)         0.674     3.996    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/j_fu_222_reg[3]
+    SLICE_X11Y34         LUT3 (Prop_lut3_I0_O)        0.358     4.354 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_36/O
+                         net (fo=147, routed)         2.195     6.549    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/tmp_1_reg_1277_reg[15]_rep
+    SLICE_X27Y14         LUT6 (Prop_lut6_I2_O)        0.332     6.881 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/p_reg_reg_i_23/O
+                         net (fo=6, routed)           1.657     8.537    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/A[10]
+    DSP48_X0Y13          DSP48E1                                      r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/A[10]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.924    10.924    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/ap_clk
+    DSP48_X0Y13          DSP48E1                                      r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/CLK
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    DSP48_X0Y13          DSP48E1 (Setup_dsp48e1_CLK_A[10])
+                                                     -0.362    10.527    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg
+  -------------------------------------------------------------------
+                         required time                         10.527    
+                         arrival time                          -8.537    
+  -------------------------------------------------------------------
+                         slack                                  1.990    
+
+Slack (MET) :             2.022ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+                            (rising edge-triggered cell FDSE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/tmp_1_reg_1277_reg[12]/D
+                            (rising edge-triggered cell FDRE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        7.801ns  (logic 1.419ns (18.189%)  route 6.382ns (81.811%))
+  Logic Levels:           4  (LUT2=1 LUT3=2 LUT6=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.973     0.973    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_clk
+    SLICE_X14Y36         FDSE                                         r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X14Y36         FDSE (Prop_fdse_C_Q)         0.456     1.429 f  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/Q
+                         net (fo=36, routed)          1.003     2.432    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_done_cache_reg_0[0]
+    SLICE_X12Y36         LUT3 (Prop_lut3_I0_O)        0.124     2.556 f  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_3__3/O
+                         net (fo=180, routed)         0.616     3.173    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_CS_fsm_reg[0]
+    SLICE_X11Y35         LUT2 (Prop_lut2_I1_O)        0.149     3.322 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_35/O
+                         net (fo=144, routed)         0.674     3.996    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/j_fu_222_reg[3]
+    SLICE_X11Y34         LUT3 (Prop_lut3_I0_O)        0.358     4.354 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_36/O
+                         net (fo=147, routed)         2.200     6.554    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/tmp_1_reg_1277_reg[15]_rep
+    SLICE_X26Y14         LUT6 (Prop_lut6_I2_O)        0.332     6.886 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/p_reg_reg_i_21/O
+                         net (fo=6, routed)           1.888     8.774    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/A[12]
+    SLICE_X11Y38         FDRE                                         r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/tmp_1_reg_1277_reg[12]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.924    10.924    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_clk
+    SLICE_X11Y38         FDRE                                         r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/tmp_1_reg_1277_reg[12]/C
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    SLICE_X11Y38         FDRE (Setup_fdre_C_D)       -0.093    10.796    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/tmp_1_reg_1277_reg[12]
+  -------------------------------------------------------------------
+                         required time                         10.796    
+                         arrival time                          -8.774    
+  -------------------------------------------------------------------
+                         slack                                  2.022    
+
+Slack (MET) :             2.044ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+                            (rising edge-triggered cell FDSE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/A[1]
+                            (rising edge-triggered cell DSP48E1 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        7.510ns  (logic 1.419ns (18.895%)  route 6.091ns (81.105%))
+  Logic Levels:           4  (LUT2=1 LUT3=2 LUT6=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.973     0.973    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_clk
+    SLICE_X14Y36         FDSE                                         r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X14Y36         FDSE (Prop_fdse_C_Q)         0.456     1.429 f  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/Q
+                         net (fo=36, routed)          1.003     2.432    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_done_cache_reg_0[0]
+    SLICE_X12Y36         LUT3 (Prop_lut3_I0_O)        0.124     2.556 f  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_3__3/O
+                         net (fo=180, routed)         0.616     3.173    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_CS_fsm_reg[0]
+    SLICE_X11Y35         LUT2 (Prop_lut2_I1_O)        0.149     3.322 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_35/O
+                         net (fo=144, routed)         0.674     3.996    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/j_fu_222_reg[3]
+    SLICE_X11Y34         LUT3 (Prop_lut3_I0_O)        0.358     4.354 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_36/O
+                         net (fo=147, routed)         2.046     6.399    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/tmp_1_reg_1277_reg[15]_rep
+    SLICE_X29Y15         LUT6 (Prop_lut6_I2_O)        0.332     6.731 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/p_reg_reg_i_32/O
+                         net (fo=6, routed)           1.751     8.483    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/A[1]
+    DSP48_X0Y13          DSP48E1                                      r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/A[1]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.924    10.924    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/ap_clk
+    DSP48_X0Y13          DSP48E1                                      r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/CLK
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    DSP48_X0Y13          DSP48E1 (Setup_dsp48e1_CLK_A[1])
+                                                     -0.362    10.527    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg
+  -------------------------------------------------------------------
+                         required time                         10.527    
+                         arrival time                          -8.483    
+  -------------------------------------------------------------------
+                         slack                                  2.044    
+
+Slack (MET) :             2.069ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+                            (rising edge-triggered cell FDSE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/A[4]
+                            (rising edge-triggered cell DSP48E1 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        7.485ns  (logic 1.419ns (18.958%)  route 6.066ns (81.042%))
+  Logic Levels:           4  (LUT2=1 LUT3=2 LUT6=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.973     0.973    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_clk
+    SLICE_X14Y36         FDSE                                         r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X14Y36         FDSE (Prop_fdse_C_Q)         0.456     1.429 f  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/Q
+                         net (fo=36, routed)          1.003     2.432    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_done_cache_reg_0[0]
+    SLICE_X12Y36         LUT3 (Prop_lut3_I0_O)        0.124     2.556 f  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_3__3/O
+                         net (fo=180, routed)         0.616     3.173    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_CS_fsm_reg[0]
+    SLICE_X11Y35         LUT2 (Prop_lut2_I1_O)        0.149     3.322 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_35/O
+                         net (fo=144, routed)         0.674     3.996    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/j_fu_222_reg[3]
+    SLICE_X11Y34         LUT3 (Prop_lut3_I0_O)        0.358     4.354 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_36/O
+                         net (fo=147, routed)         2.026     6.380    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/tmp_1_reg_1277_reg[15]_rep
+    SLICE_X29Y17         LUT6 (Prop_lut6_I2_O)        0.332     6.712 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/p_reg_reg_i_29/O
+                         net (fo=6, routed)           1.746     8.458    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/A[4]
+    DSP48_X0Y13          DSP48E1                                      r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/A[4]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.924    10.924    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/ap_clk
+    DSP48_X0Y13          DSP48E1                                      r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/CLK
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    DSP48_X0Y13          DSP48E1 (Setup_dsp48e1_CLK_A[4])
+                                                     -0.362    10.527    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg
+  -------------------------------------------------------------------
+                         required time                         10.527    
+                         arrival time                          -8.458    
+  -------------------------------------------------------------------
+                         slack                                  2.069    
+
+Slack (MET) :             2.070ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+                            (rising edge-triggered cell FDSE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/A[9]
+                            (rising edge-triggered cell DSP48E1 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        7.484ns  (logic 1.185ns (15.834%)  route 6.299ns (84.166%))
+  Logic Levels:           4  (LUT2=1 LUT3=1 LUT4=1 LUT6=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.973     0.973    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_clk
+    SLICE_X14Y36         FDSE                                         r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X14Y36         FDSE (Prop_fdse_C_Q)         0.456     1.429 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/Q
+                         net (fo=36, routed)          1.003     2.432    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_done_cache_reg_0[0]
+    SLICE_X12Y36         LUT3 (Prop_lut3_I0_O)        0.124     2.556 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_3__3/O
+                         net (fo=180, routed)         0.616     3.173    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_CS_fsm_reg[0]
+    SLICE_X11Y35         LUT2 (Prop_lut2_I1_O)        0.149     3.322 f  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_35/O
+                         net (fo=144, routed)         0.674     3.996    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/j_fu_222_reg[3]
+    SLICE_X11Y34         LUT4 (Prop_lut4_I3_O)        0.332     4.328 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_37/O
+                         net (fo=147, routed)         2.294     6.622    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/tmp_1_reg_1277_reg[15]_rep_0
+    SLICE_X30Y19         LUT6 (Prop_lut6_I4_O)        0.124     6.746 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/p_reg_reg_i_24/O
+                         net (fo=6, routed)           1.711     8.457    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/A[9]
+    DSP48_X0Y13          DSP48E1                                      r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/A[9]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.924    10.924    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/ap_clk
+    DSP48_X0Y13          DSP48E1                                      r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/CLK
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    DSP48_X0Y13          DSP48E1 (Setup_dsp48e1_CLK_A[9])
+                                                     -0.362    10.527    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg
+  -------------------------------------------------------------------
+                         required time                         10.527    
+                         arrival time                          -8.457    
+  -------------------------------------------------------------------
+                         slack                                  2.070    
+
+Slack (MET) :             2.074ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+                            (rising edge-triggered cell FDSE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/A[6]
+                            (rising edge-triggered cell DSP48E1 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        7.480ns  (logic 1.419ns (18.970%)  route 6.061ns (81.030%))
+  Logic Levels:           4  (LUT2=1 LUT3=2 LUT6=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.973     0.973    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_clk
+    SLICE_X14Y36         FDSE                                         r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X14Y36         FDSE (Prop_fdse_C_Q)         0.456     1.429 f  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/Q
+                         net (fo=36, routed)          1.003     2.432    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_done_cache_reg_0[0]
+    SLICE_X12Y36         LUT3 (Prop_lut3_I0_O)        0.124     2.556 f  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_3__3/O
+                         net (fo=180, routed)         0.616     3.173    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_CS_fsm_reg[0]
+    SLICE_X11Y35         LUT2 (Prop_lut2_I1_O)        0.149     3.322 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_35/O
+                         net (fo=144, routed)         0.674     3.996    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/j_fu_222_reg[3]
+    SLICE_X11Y34         LUT3 (Prop_lut3_I0_O)        0.358     4.354 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_36/O
+                         net (fo=147, routed)         2.023     6.377    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/tmp_1_reg_1277_reg[15]_rep
+    SLICE_X31Y18         LUT6 (Prop_lut6_I2_O)        0.332     6.709 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/p_reg_reg_i_27/O
+                         net (fo=6, routed)           1.744     8.453    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/A[6]
+    DSP48_X0Y13          DSP48E1                                      r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/A[6]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.924    10.924    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/ap_clk
+    DSP48_X0Y13          DSP48E1                                      r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/CLK
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    DSP48_X0Y13          DSP48E1 (Setup_dsp48e1_CLK_A[6])
+                                                     -0.362    10.527    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg
+  -------------------------------------------------------------------
+                         required time                         10.527    
+                         arrival time                          -8.453    
+  -------------------------------------------------------------------
+                         slack                                  2.074    
+
+Slack (MET) :             2.084ns  (required time - arrival time)
+  Source:                 bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+                            (rising edge-triggered cell FDSE clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/A[2]
+                            (rising edge-triggered cell DSP48E1 clocked by ap_clk  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             ap_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (ap_clk rise@10.000ns - ap_clk rise@0.000ns)
+  Data Path Delay:        7.470ns  (logic 1.419ns (18.995%)  route 6.051ns (81.005%))
+  Logic Levels:           4  (LUT2=1 LUT3=2 LUT6=1)
+  Clock Path Skew:        -0.049ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    0.924ns = ( 10.924 - 10.000 ) 
+    Source Clock Delay      (SCD):    0.973ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock ap_clk rise edge)     0.000     0.000 r  
+                                                      0.000     0.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.973     0.973    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_clk
+    SLICE_X14Y36         FDSE                                         r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X14Y36         FDSE (Prop_fdse_C_Q)         0.456     1.429 f  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/ap_CS_fsm_reg[0]/Q
+                         net (fo=36, routed)          1.003     2.432    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_done_cache_reg_0[0]
+    SLICE_X12Y36         LUT3 (Prop_lut3_I0_O)        0.124     2.556 f  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_3__3/O
+                         net (fo=180, routed)         0.616     3.173    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/ap_CS_fsm_reg[0]
+    SLICE_X11Y35         LUT2 (Prop_lut2_I1_O)        0.149     3.322 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_35/O
+                         net (fo=144, routed)         0.674     3.996    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/j_fu_222_reg[3]
+    SLICE_X11Y34         LUT3 (Prop_lut3_I0_O)        0.358     4.354 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/flow_control_loop_pipe_sequential_init_U/p_reg_reg_i_36/O
+                         net (fo=147, routed)         2.178     6.532    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/tmp_1_reg_1277_reg[15]_rep
+    SLICE_X31Y16         LUT6 (Prop_lut6_I2_O)        0.332     6.864 r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER1_ACT_fu_453/p_reg_reg_i_31/O
+                         net (fo=6, routed)           1.580     8.443    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/A[2]
+    DSP48_X0Y13          DSP48E1                                      r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/A[2]
+  -------------------------------------------------------------------    -------------------
+
+                         (clock ap_clk rise edge)    10.000    10.000 r  
+                                                      0.000    10.000 r  ap_clk (IN)
+                         net (fo=1758, unset)         0.924    10.924    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/ap_clk
+    DSP48_X0Y13          DSP48E1                                      r  bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg/CLK
+                         clock pessimism              0.000    10.924    
+                         clock uncertainty           -0.035    10.889    
+    DSP48_X0Y13          DSP48E1 (Setup_dsp48e1_CLK_A[2])
+                                                     -0.362    10.527    bd_0_i/hls_inst/inst/grp_Model_fu_190/grp_Model_Pipeline_LAYER2_LOOP_fu_509/mac_muladd_16s_13s_26ns_26_4_1_U148/mlp_top_mac_muladd_16s_13s_26ns_26_4_1_DSP48_0_U/p_reg_reg
+  -------------------------------------------------------------------
+                         required time                         10.527    
+                         arrival time                          -8.443    
+  -------------------------------------------------------------------
+                         slack                                  2.084    
+
+
+
+

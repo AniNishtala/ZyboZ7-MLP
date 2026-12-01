@@ -1,0 +1,45 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
+| Date         : Tue Dec  1 12:22:37 2026
+| Host         : Anirudh-Laptop running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -hierarchical_depth 7 -file ./report/mlp_top_utilization_hierarchical_routed.rpt
+| Design       : bd_0_wrapper
+| Device       : xc7z010clg400-1
+| Speed File   : -1
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++-----------------------------------------------------------+----------------------------------------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+|                          Instance                         |                             Module                             | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++-----------------------------------------------------------+----------------------------------------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+| bd_0_wrapper                                              |                                                          (top) |       1438 |       1370 |      48 |   20 | 1058 |      1 |     25 |         16 |
+|   bd_0_i                                                  |                                                           bd_0 |       1438 |       1370 |      48 |   20 | 1058 |      1 |     25 |         16 |
+|     hls_inst                                              |                                                bd_0_hls_inst_0 |       1438 |       1370 |      48 |   20 | 1058 |      1 |     25 |         16 |
+|       inst                                                |                                        bd_0_hls_inst_0_mlp_top |       1438 |       1370 |      48 |   20 | 1058 |      1 |     25 |         16 |
+|         grp_Model_Fused_fu_127                            |                            bd_0_hls_inst_0_mlp_top_Model_Fused |       1368 |       1300 |      48 |   20 |  992 |      0 |     25 |         16 |
+|           h1_U                                            |           bd_0_hls_inst_0_mlp_top_Model_Fused_h1_RAM_AUTO_1R1W |         60 |         28 |      32 |    0 |    0 |      0 |      0 |          0 |
+|           grp_Model_Fused_Pipeline_LAYER1_ACT_fu_339      |        bd_0_hls_inst_0_mlp_top_Model_Fused_Pipeline_LAYER1_ACT |        195 |        186 |       0 |    9 |  140 |      0 |      0 |          3 |
+|             (grp_Model_Fused_Pipeline_LAYER1_ACT_fu_339)  |        bd_0_hls_inst_0_mlp_top_Model_Fused_Pipeline_LAYER1_ACT |        147 |        138 |       0 |    9 |  127 |      0 |      0 |          0 |
+|           grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258     |       bd_0_hls_inst_0_mlp_top_Model_Fused_Pipeline_LAYER1_LOOP |        559 |        559 |       0 |    0 |  457 |      0 |     25 |          0 |
+|             (grp_Model_Fused_Pipeline_LAYER1_LOOP_fu_258) |       bd_0_hls_inst_0_mlp_top_Model_Fused_Pipeline_LAYER1_LOOP |        139 |        139 |       0 |    0 |  455 |      0 |      0 |          0 |
+|           grp_Model_Fused_Pipeline_LAYER2_ACT_fu_406      |        bd_0_hls_inst_0_mlp_top_Model_Fused_Pipeline_LAYER2_ACT |        202 |        193 |       0 |    9 |  132 |      0 |      0 |          3 |
+|             (grp_Model_Fused_Pipeline_LAYER2_ACT_fu_406)  |        bd_0_hls_inst_0_mlp_top_Model_Fused_Pipeline_LAYER2_ACT |        161 |        152 |       0 |    9 |  120 |      0 |      0 |          0 |
+|           grp_Model_Fused_Pipeline_LAYER2_LOOP_fu_371     |       bd_0_hls_inst_0_mlp_top_Model_Fused_Pipeline_LAYER2_LOOP |        269 |        267 |       0 |    2 |  170 |      0 |      0 |         10 |
+|             (grp_Model_Fused_Pipeline_LAYER2_LOOP_fu_371) |       bd_0_hls_inst_0_mlp_top_Model_Fused_Pipeline_LAYER2_LOOP |         51 |         49 |       0 |    2 |  168 |      0 |      0 |          0 |
+|             flow_control_loop_pipe_sequential_init_U      | bd_0_hls_inst_0_mlp_top_flow_control_loop_pipe_sequential_init |        138 |        138 |       0 |    0 |    2 |      0 |      0 |          0 |
+|         control_s_axi_U                                   |                          bd_0_hls_inst_0_mlp_top_control_s_axi |         70 |         70 |       0 |    0 |   63 |      1 |      0 |          0 |
+|           (control_s_axi_U)                               |                          bd_0_hls_inst_0_mlp_top_control_s_axi |         34 |         34 |       0 |    0 |   63 |      0 |      0 |          0 |
++-----------------------------------------------------------+----------------------------------------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

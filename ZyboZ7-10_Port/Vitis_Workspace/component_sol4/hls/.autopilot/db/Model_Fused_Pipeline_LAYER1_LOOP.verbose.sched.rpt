@@ -1,0 +1,462 @@
+
+
+================================================================
+== Vitis HLS Report for 'Model_Fused_Pipeline_LAYER1_LOOP'
+================================================================
+* Date:           Tue Dec  1 12:15:34 2026
+
+* Version:        2025.1 (Build 6135595 on May 21 2025)
+* Project:        component_sol4
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z010-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  7.267 ns|     2.70 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval |                    Pipeline                    |
+    |   min   |   max   |    min   |    max   | min | max |                      Type                      |
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+    |      787|      787|  7.870 us|  7.870 us|  785|  785|  loop auto-rewind stp (delay=0 clock cycles(s))|
+    +---------+---------+----------+----------+-----+-----+------------------------------------------------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        +---------------+---------+---------+----------+-----------+-----------+------+----------+
+        |               |  Latency (cycles) | Iteration|  Initiation Interval  | Trip |          |
+        |   Loop Name   |   min   |   max   |  Latency |  achieved |   target  | Count| Pipelined|
+        +---------------+---------+---------+----------+-----------+-----------+------+----------+
+        |- LAYER1_LOOP  |      785|      785|         3|          1|          1|   784|       yes|
+        +---------------+---------+---------+----------+-----------+-----------+------+----------+
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 0
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 2
+HasVarLatency: 1
+IsPipeline: 0
+IsRtlPipelined: 0
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
++ Individual pipeline summary: 
+  * Pipeline-0: initiation interval (II) = 1, depth = 3
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 3
+* Pipeline : 1
+  Pipeline-0 : II = 1, D = 3, States = { 1 2 3 }
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 4.90>
+ST_1 : Operation 6 [1/1] (0.00ns)   --->   "%j = alloca i32 1" [model_sol4.cpp:53]   --->   Operation 6 'alloca' 'j' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 7 [1/1] (0.00ns)   --->   "%b1 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 7 'alloca' 'b1' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 8 [1/1] (0.00ns)   --->   "%b1_1 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 8 'alloca' 'b1_1' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 9 [1/1] (0.00ns)   --->   "%b1_2 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 9 'alloca' 'b1_2' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 10 [1/1] (0.00ns)   --->   "%b1_3 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 10 'alloca' 'b1_3' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 11 [1/1] (0.00ns)   --->   "%b1_4 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 11 'alloca' 'b1_4' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 12 [1/1] (0.00ns)   --->   "%b1_5 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 12 'alloca' 'b1_5' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 13 [1/1] (0.00ns)   --->   "%b1_6 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 13 'alloca' 'b1_6' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 14 [1/1] (0.00ns)   --->   "%b1_7 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 14 'alloca' 'b1_7' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 15 [1/1] (0.00ns)   --->   "%b1_8 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 15 'alloca' 'b1_8' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 16 [1/1] (0.00ns)   --->   "%b1_9 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 16 'alloca' 'b1_9' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%b1_10 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 17 'alloca' 'b1_10' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%b1_11 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 18 'alloca' 'b1_11' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%b1_12 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 19 'alloca' 'b1_12' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 20 [1/1] (0.00ns)   --->   "%b1_13 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 20 'alloca' 'b1_13' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 21 [1/1] (0.00ns)   --->   "%b1_14 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 21 'alloca' 'b1_14' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 22 [1/1] (0.00ns)   --->   "%b1_15 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 22 'alloca' 'b1_15' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 23 [1/1] (0.00ns)   --->   "%b1_16 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 23 'alloca' 'b1_16' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 24 [1/1] (0.00ns)   --->   "%b1_17 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 24 'alloca' 'b1_17' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 25 [1/1] (0.00ns)   --->   "%b1_18 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 25 'alloca' 'b1_18' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 26 [1/1] (0.00ns)   --->   "%b1_19 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 26 'alloca' 'b1_19' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 27 [1/1] (0.00ns)   --->   "%b1_20 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 27 'alloca' 'b1_20' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 28 [1/1] (0.00ns)   --->   "%b1_21 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 28 'alloca' 'b1_21' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 29 [1/1] (0.00ns)   --->   "%b1_22 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 29 'alloca' 'b1_22' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 30 [1/1] (0.00ns)   --->   "%b1_23 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 30 'alloca' 'b1_23' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 31 [1/1] (0.00ns)   --->   "%b1_24 = alloca i32 1" [model_sol4.cpp:47]   --->   Operation 31 'alloca' 'b1_24' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 32 [1/1] (0.00ns)   --->   "%specmemcore_ln0 = specmemcore void @_ssdm_op_SpecMemCore, i32 %img_bits, i64 666, i64 207, i64 1"   --->   Operation 32 'specmemcore' 'specmemcore_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 33 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i32 %img_bits, void @empty_5, i32 0, i32 0, void @empty_2, i32 1, i32 0, void @empty_2, void @empty_2, void @empty_2, i32 0, i32 0, i32 0, i32 0, void @empty_2, void @empty_2, i32 4294967295, i32 0, i32 0"   --->   Operation 33 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 34 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_24" [model_sol4.cpp:47]   --->   Operation 34 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 35 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_23" [model_sol4.cpp:47]   --->   Operation 35 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 36 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_22" [model_sol4.cpp:47]   --->   Operation 36 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 37 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_21" [model_sol4.cpp:47]   --->   Operation 37 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 38 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_20" [model_sol4.cpp:47]   --->   Operation 38 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 39 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_19" [model_sol4.cpp:47]   --->   Operation 39 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 40 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_18" [model_sol4.cpp:47]   --->   Operation 40 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 41 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_17" [model_sol4.cpp:47]   --->   Operation 41 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 42 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_16" [model_sol4.cpp:47]   --->   Operation 42 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 43 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_15" [model_sol4.cpp:47]   --->   Operation 43 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 44 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_14" [model_sol4.cpp:47]   --->   Operation 44 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 45 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_13" [model_sol4.cpp:47]   --->   Operation 45 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 46 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_12" [model_sol4.cpp:47]   --->   Operation 46 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 47 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_11" [model_sol4.cpp:47]   --->   Operation 47 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 48 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_10" [model_sol4.cpp:47]   --->   Operation 48 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 49 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_9" [model_sol4.cpp:47]   --->   Operation 49 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 50 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_8" [model_sol4.cpp:47]   --->   Operation 50 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 51 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_7" [model_sol4.cpp:47]   --->   Operation 51 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 52 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_6" [model_sol4.cpp:47]   --->   Operation 52 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 53 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_5" [model_sol4.cpp:47]   --->   Operation 53 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 54 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_4" [model_sol4.cpp:47]   --->   Operation 54 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 55 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_3" [model_sol4.cpp:47]   --->   Operation 55 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 56 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_2" [model_sol4.cpp:47]   --->   Operation 56 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 57 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1_1" [model_sol4.cpp:47]   --->   Operation 57 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 58 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 0, i16 %b1" [model_sol4.cpp:47]   --->   Operation 58 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 59 [1/1] (1.58ns)   --->   "%store_ln53 = store i10 0, i10 %j" [model_sol4.cpp:53]   --->   Operation 59 'store' 'store_ln53' <Predicate = true> <Delay = 1.58>
+ST_1 : Operation 60 [1/1] (0.00ns)   --->   "%br_ln0 = br void %NODES1"   --->   Operation 60 'br' 'br_ln0' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 61 [1/1] (0.00ns)   --->   "%j_2 = load i10 %j" [model_sol4.cpp:53]   --->   Operation 61 'load' 'j_2' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 62 [1/1] (1.73ns)   --->   "%icmp_ln53 = icmp_eq  i10 %j_2, i10 784" [model_sol4.cpp:53]   --->   Operation 62 'icmp' 'icmp_ln53' <Predicate = true> <Delay = 1.73> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 63 [1/1] (1.73ns)   --->   "%add_ln53 = add i10 %j_2, i10 1" [model_sol4.cpp:53]   --->   Operation 63 'add' 'add_ln53' <Predicate = true> <Delay = 1.73> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 1.73> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_1 : Operation 64 [1/1] (0.00ns)   --->   "%br_ln53 = br i1 %icmp_ln53, void %NODES1.split_ifconv, void %for.body27.preheader.exitStub" [model_sol4.cpp:53]   --->   Operation 64 'br' 'br_ln53' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 65 [1/1] (0.00ns)   --->   "%zext_ln53 = zext i10 %j_2" [model_sol4.cpp:53]   --->   Operation 65 'zext' 'zext_ln53' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 66 [1/1] (0.00ns)   --->   "%p_ZL2w1_0_addr = getelementptr i11 %p_ZL2w1_0, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 66 'getelementptr' 'p_ZL2w1_0_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 67 [2/2] (3.25ns)   --->   "%p_ZL2w1_0_load = load i10 %p_ZL2w1_0_addr" [model_sol4.cpp:62]   --->   Operation 67 'load' 'p_ZL2w1_0_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 68 [1/1] (0.00ns)   --->   "%p_ZL2w1_1_addr = getelementptr i11 %p_ZL2w1_1, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 68 'getelementptr' 'p_ZL2w1_1_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 69 [2/2] (3.25ns)   --->   "%p_ZL2w1_1_load = load i10 %p_ZL2w1_1_addr" [model_sol4.cpp:62]   --->   Operation 69 'load' 'p_ZL2w1_1_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 70 [1/1] (0.00ns)   --->   "%p_ZL2w1_2_addr = getelementptr i11 %p_ZL2w1_2, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 70 'getelementptr' 'p_ZL2w1_2_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 71 [2/2] (3.25ns)   --->   "%p_ZL2w1_2_load = load i10 %p_ZL2w1_2_addr" [model_sol4.cpp:62]   --->   Operation 71 'load' 'p_ZL2w1_2_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 72 [1/1] (0.00ns)   --->   "%p_ZL2w1_3_addr = getelementptr i11 %p_ZL2w1_3, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 72 'getelementptr' 'p_ZL2w1_3_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 73 [2/2] (3.25ns)   --->   "%p_ZL2w1_3_load = load i10 %p_ZL2w1_3_addr" [model_sol4.cpp:62]   --->   Operation 73 'load' 'p_ZL2w1_3_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 74 [1/1] (0.00ns)   --->   "%p_ZL2w1_4_addr = getelementptr i12 %p_ZL2w1_4, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 74 'getelementptr' 'p_ZL2w1_4_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 75 [2/2] (3.25ns)   --->   "%p_ZL2w1_4_load = load i10 %p_ZL2w1_4_addr" [model_sol4.cpp:62]   --->   Operation 75 'load' 'p_ZL2w1_4_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 12> <Depth = 784> <ROM>
+ST_1 : Operation 76 [1/1] (0.00ns)   --->   "%p_ZL2w1_5_addr = getelementptr i11 %p_ZL2w1_5, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 76 'getelementptr' 'p_ZL2w1_5_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 77 [2/2] (3.25ns)   --->   "%p_ZL2w1_5_load = load i10 %p_ZL2w1_5_addr" [model_sol4.cpp:62]   --->   Operation 77 'load' 'p_ZL2w1_5_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 78 [1/1] (0.00ns)   --->   "%p_ZL2w1_6_addr = getelementptr i11 %p_ZL2w1_6, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 78 'getelementptr' 'p_ZL2w1_6_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 79 [2/2] (3.25ns)   --->   "%p_ZL2w1_6_load = load i10 %p_ZL2w1_6_addr" [model_sol4.cpp:62]   --->   Operation 79 'load' 'p_ZL2w1_6_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 80 [1/1] (0.00ns)   --->   "%p_ZL2w1_7_addr = getelementptr i11 %p_ZL2w1_7, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 80 'getelementptr' 'p_ZL2w1_7_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 81 [2/2] (3.25ns)   --->   "%p_ZL2w1_7_load = load i10 %p_ZL2w1_7_addr" [model_sol4.cpp:62]   --->   Operation 81 'load' 'p_ZL2w1_7_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 82 [1/1] (0.00ns)   --->   "%p_ZL2w1_8_addr = getelementptr i11 %p_ZL2w1_8, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 82 'getelementptr' 'p_ZL2w1_8_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 83 [2/2] (3.25ns)   --->   "%p_ZL2w1_8_load = load i10 %p_ZL2w1_8_addr" [model_sol4.cpp:62]   --->   Operation 83 'load' 'p_ZL2w1_8_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 84 [1/1] (0.00ns)   --->   "%p_ZL2w1_9_addr = getelementptr i11 %p_ZL2w1_9, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 84 'getelementptr' 'p_ZL2w1_9_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 85 [2/2] (3.25ns)   --->   "%p_ZL2w1_9_load = load i10 %p_ZL2w1_9_addr" [model_sol4.cpp:62]   --->   Operation 85 'load' 'p_ZL2w1_9_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 86 [1/1] (0.00ns)   --->   "%p_ZL2w1_10_addr = getelementptr i11 %p_ZL2w1_10, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 86 'getelementptr' 'p_ZL2w1_10_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 87 [2/2] (3.25ns)   --->   "%p_ZL2w1_10_load = load i10 %p_ZL2w1_10_addr" [model_sol4.cpp:62]   --->   Operation 87 'load' 'p_ZL2w1_10_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 88 [1/1] (0.00ns)   --->   "%p_ZL2w1_11_addr = getelementptr i11 %p_ZL2w1_11, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 88 'getelementptr' 'p_ZL2w1_11_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 89 [2/2] (3.25ns)   --->   "%p_ZL2w1_11_load = load i10 %p_ZL2w1_11_addr" [model_sol4.cpp:62]   --->   Operation 89 'load' 'p_ZL2w1_11_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 90 [1/1] (0.00ns)   --->   "%p_ZL2w1_12_addr = getelementptr i11 %p_ZL2w1_12, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 90 'getelementptr' 'p_ZL2w1_12_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 91 [2/2] (3.25ns)   --->   "%p_ZL2w1_12_load = load i10 %p_ZL2w1_12_addr" [model_sol4.cpp:62]   --->   Operation 91 'load' 'p_ZL2w1_12_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 92 [1/1] (0.00ns)   --->   "%p_ZL2w1_13_addr = getelementptr i11 %p_ZL2w1_13, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 92 'getelementptr' 'p_ZL2w1_13_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 93 [2/2] (3.25ns)   --->   "%p_ZL2w1_13_load = load i10 %p_ZL2w1_13_addr" [model_sol4.cpp:62]   --->   Operation 93 'load' 'p_ZL2w1_13_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 94 [1/1] (0.00ns)   --->   "%p_ZL2w1_14_addr = getelementptr i11 %p_ZL2w1_14, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 94 'getelementptr' 'p_ZL2w1_14_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 95 [2/2] (3.25ns)   --->   "%p_ZL2w1_14_load = load i10 %p_ZL2w1_14_addr" [model_sol4.cpp:62]   --->   Operation 95 'load' 'p_ZL2w1_14_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 96 [1/1] (0.00ns)   --->   "%p_ZL2w1_15_addr = getelementptr i12 %p_ZL2w1_15, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 96 'getelementptr' 'p_ZL2w1_15_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 97 [2/2] (3.25ns)   --->   "%p_ZL2w1_15_load = load i10 %p_ZL2w1_15_addr" [model_sol4.cpp:62]   --->   Operation 97 'load' 'p_ZL2w1_15_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 12> <Depth = 784> <ROM>
+ST_1 : Operation 98 [1/1] (0.00ns)   --->   "%p_ZL2w1_16_addr = getelementptr i11 %p_ZL2w1_16, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 98 'getelementptr' 'p_ZL2w1_16_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 99 [2/2] (3.25ns)   --->   "%p_ZL2w1_16_load = load i10 %p_ZL2w1_16_addr" [model_sol4.cpp:62]   --->   Operation 99 'load' 'p_ZL2w1_16_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 100 [1/1] (0.00ns)   --->   "%p_ZL2w1_17_addr = getelementptr i11 %p_ZL2w1_17, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 100 'getelementptr' 'p_ZL2w1_17_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 101 [2/2] (3.25ns)   --->   "%p_ZL2w1_17_load = load i10 %p_ZL2w1_17_addr" [model_sol4.cpp:62]   --->   Operation 101 'load' 'p_ZL2w1_17_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 102 [1/1] (0.00ns)   --->   "%p_ZL2w1_18_addr = getelementptr i11 %p_ZL2w1_18, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 102 'getelementptr' 'p_ZL2w1_18_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 103 [2/2] (3.25ns)   --->   "%p_ZL2w1_18_load = load i10 %p_ZL2w1_18_addr" [model_sol4.cpp:62]   --->   Operation 103 'load' 'p_ZL2w1_18_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 104 [1/1] (0.00ns)   --->   "%p_ZL2w1_19_addr = getelementptr i11 %p_ZL2w1_19, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 104 'getelementptr' 'p_ZL2w1_19_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 105 [2/2] (3.25ns)   --->   "%p_ZL2w1_19_load = load i10 %p_ZL2w1_19_addr" [model_sol4.cpp:62]   --->   Operation 105 'load' 'p_ZL2w1_19_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 106 [1/1] (0.00ns)   --->   "%p_ZL2w1_20_addr = getelementptr i11 %p_ZL2w1_20, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 106 'getelementptr' 'p_ZL2w1_20_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 107 [2/2] (3.25ns)   --->   "%p_ZL2w1_20_load = load i10 %p_ZL2w1_20_addr" [model_sol4.cpp:62]   --->   Operation 107 'load' 'p_ZL2w1_20_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 108 [1/1] (0.00ns)   --->   "%p_ZL2w1_21_addr = getelementptr i11 %p_ZL2w1_21, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 108 'getelementptr' 'p_ZL2w1_21_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 109 [2/2] (3.25ns)   --->   "%p_ZL2w1_21_load = load i10 %p_ZL2w1_21_addr" [model_sol4.cpp:62]   --->   Operation 109 'load' 'p_ZL2w1_21_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 110 [1/1] (0.00ns)   --->   "%p_ZL2w1_22_addr = getelementptr i11 %p_ZL2w1_22, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 110 'getelementptr' 'p_ZL2w1_22_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 111 [2/2] (3.25ns)   --->   "%p_ZL2w1_22_load = load i10 %p_ZL2w1_22_addr" [model_sol4.cpp:62]   --->   Operation 111 'load' 'p_ZL2w1_22_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 112 [1/1] (0.00ns)   --->   "%p_ZL2w1_23_addr = getelementptr i11 %p_ZL2w1_23, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 112 'getelementptr' 'p_ZL2w1_23_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 113 [2/2] (3.25ns)   --->   "%p_ZL2w1_23_load = load i10 %p_ZL2w1_23_addr" [model_sol4.cpp:62]   --->   Operation 113 'load' 'p_ZL2w1_23_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 114 [1/1] (0.00ns)   --->   "%p_ZL2w1_24_addr = getelementptr i11 %p_ZL2w1_24, i64 0, i64 %zext_ln53" [model_sol4.cpp:62]   --->   Operation 114 'getelementptr' 'p_ZL2w1_24_addr' <Predicate = (!icmp_ln53)> <Delay = 0.00>
+ST_1 : Operation 115 [2/2] (3.25ns)   --->   "%p_ZL2w1_24_load = load i10 %p_ZL2w1_24_addr" [model_sol4.cpp:62]   --->   Operation 115 'load' 'p_ZL2w1_24_load' <Predicate = (!icmp_ln53)> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_1 : Operation 116 [1/1] (1.58ns)   --->   "%store_ln53 = store i10 %add_ln53, i10 %j" [model_sol4.cpp:53]   --->   Operation 116 'store' 'store_ln53' <Predicate = (!icmp_ln53)> <Delay = 1.58>
+
+State 2 <SV = 1> <Delay = 3.25>
+ST_2 : Operation 117 [1/1] (0.00ns)   --->   "%trunc_ln55 = trunc i10 %j_2" [model_sol4.cpp:55]   --->   Operation 117 'trunc' 'trunc_ln55' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 118 [1/1] (0.00ns)   --->   "%lshr_ln = partselect i5 @_ssdm_op_PartSelect.i5.i10.i32.i32, i10 %j_2, i32 5, i32 9" [model_sol4.cpp:55]   --->   Operation 118 'partselect' 'lshr_ln' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 119 [1/1] (0.00ns)   --->   "%zext_ln55 = zext i5 %lshr_ln" [model_sol4.cpp:55]   --->   Operation 119 'zext' 'zext_ln55' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 120 [1/1] (0.00ns)   --->   "%img_bits_addr = getelementptr i32 %img_bits, i64 0, i64 %zext_ln55" [model_sol4.cpp:55]   --->   Operation 120 'getelementptr' 'img_bits_addr' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 121 [2/2] (2.32ns)   --->   "%word = load i5 %img_bits_addr" [model_sol4.cpp:55]   --->   Operation 121 'load' 'word' <Predicate = true> <Delay = 2.32> <CoreInst = "RAM_1P">   --->   Core 85 'RAM_1P' <Latency = 1> <II = 1> <Delay = 2.32> <Storage> <Opcode : 'load' 'store'> <Ports = 1> <Width = 32> <Depth = 25> <RAM>
+ST_2 : Operation 122 [1/1] (0.00ns)   --->   "%zext_ln56 = zext i5 %trunc_ln55" [model_sol4.cpp:56]   --->   Operation 122 'zext' 'zext_ln56' <Predicate = true> <Delay = 0.00>
+ST_2 : Operation 123 [1/1] (2.66ns)   --->   "%shl_ln56 = shl i32 1, i32 %zext_ln56" [model_sol4.cpp:56]   --->   Operation 123 'shl' 'shl_ln56' <Predicate = true> <Delay = 2.66> <CoreInst = "Shifter">   --->   Core 75 'Shifter' <Latency = 0> <II = 1> <Delay = 2.66> <FuncUnit> <Opcode : 'shl' 'lshr' 'ashr'> <InPorts = 2> <OutPorts = 1>
+ST_2 : Operation 124 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_0_load = load i10 %p_ZL2w1_0_addr" [model_sol4.cpp:62]   --->   Operation 124 'load' 'p_ZL2w1_0_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 125 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_1_load = load i10 %p_ZL2w1_1_addr" [model_sol4.cpp:62]   --->   Operation 125 'load' 'p_ZL2w1_1_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 126 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_2_load = load i10 %p_ZL2w1_2_addr" [model_sol4.cpp:62]   --->   Operation 126 'load' 'p_ZL2w1_2_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 127 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_3_load = load i10 %p_ZL2w1_3_addr" [model_sol4.cpp:62]   --->   Operation 127 'load' 'p_ZL2w1_3_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 128 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_4_load = load i10 %p_ZL2w1_4_addr" [model_sol4.cpp:62]   --->   Operation 128 'load' 'p_ZL2w1_4_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 12> <Depth = 784> <ROM>
+ST_2 : Operation 129 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_5_load = load i10 %p_ZL2w1_5_addr" [model_sol4.cpp:62]   --->   Operation 129 'load' 'p_ZL2w1_5_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 130 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_6_load = load i10 %p_ZL2w1_6_addr" [model_sol4.cpp:62]   --->   Operation 130 'load' 'p_ZL2w1_6_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 131 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_7_load = load i10 %p_ZL2w1_7_addr" [model_sol4.cpp:62]   --->   Operation 131 'load' 'p_ZL2w1_7_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 132 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_8_load = load i10 %p_ZL2w1_8_addr" [model_sol4.cpp:62]   --->   Operation 132 'load' 'p_ZL2w1_8_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 133 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_9_load = load i10 %p_ZL2w1_9_addr" [model_sol4.cpp:62]   --->   Operation 133 'load' 'p_ZL2w1_9_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 134 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_10_load = load i10 %p_ZL2w1_10_addr" [model_sol4.cpp:62]   --->   Operation 134 'load' 'p_ZL2w1_10_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 135 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_11_load = load i10 %p_ZL2w1_11_addr" [model_sol4.cpp:62]   --->   Operation 135 'load' 'p_ZL2w1_11_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 136 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_12_load = load i10 %p_ZL2w1_12_addr" [model_sol4.cpp:62]   --->   Operation 136 'load' 'p_ZL2w1_12_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 137 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_13_load = load i10 %p_ZL2w1_13_addr" [model_sol4.cpp:62]   --->   Operation 137 'load' 'p_ZL2w1_13_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 138 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_14_load = load i10 %p_ZL2w1_14_addr" [model_sol4.cpp:62]   --->   Operation 138 'load' 'p_ZL2w1_14_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 139 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_15_load = load i10 %p_ZL2w1_15_addr" [model_sol4.cpp:62]   --->   Operation 139 'load' 'p_ZL2w1_15_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 12> <Depth = 784> <ROM>
+ST_2 : Operation 140 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_16_load = load i10 %p_ZL2w1_16_addr" [model_sol4.cpp:62]   --->   Operation 140 'load' 'p_ZL2w1_16_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 141 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_17_load = load i10 %p_ZL2w1_17_addr" [model_sol4.cpp:62]   --->   Operation 141 'load' 'p_ZL2w1_17_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 142 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_18_load = load i10 %p_ZL2w1_18_addr" [model_sol4.cpp:62]   --->   Operation 142 'load' 'p_ZL2w1_18_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 143 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_19_load = load i10 %p_ZL2w1_19_addr" [model_sol4.cpp:62]   --->   Operation 143 'load' 'p_ZL2w1_19_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 144 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_20_load = load i10 %p_ZL2w1_20_addr" [model_sol4.cpp:62]   --->   Operation 144 'load' 'p_ZL2w1_20_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 145 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_21_load = load i10 %p_ZL2w1_21_addr" [model_sol4.cpp:62]   --->   Operation 145 'load' 'p_ZL2w1_21_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 146 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_22_load = load i10 %p_ZL2w1_22_addr" [model_sol4.cpp:62]   --->   Operation 146 'load' 'p_ZL2w1_22_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 147 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_23_load = load i10 %p_ZL2w1_23_addr" [model_sol4.cpp:62]   --->   Operation 147 'load' 'p_ZL2w1_23_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 148 [1/2] ( I:3.25ns O:3.25ns )   --->   "%p_ZL2w1_24_load = load i10 %p_ZL2w1_24_addr" [model_sol4.cpp:62]   --->   Operation 148 'load' 'p_ZL2w1_24_load' <Predicate = true> <Delay = 3.25> <CoreInst = "ROM">   --->   Core 94 'ROM' <Latency = 1> <II = 1> <Delay = 3.25> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 784> <ROM>
+ST_2 : Operation 281 [1/1] (0.00ns)   --->   "%b1_load_1 = load i16 %b1"   --->   Operation 281 'load' 'b1_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 282 [1/1] (0.00ns)   --->   "%b1_1_load_1 = load i16 %b1_1"   --->   Operation 282 'load' 'b1_1_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 283 [1/1] (0.00ns)   --->   "%b1_2_load_1 = load i16 %b1_2"   --->   Operation 283 'load' 'b1_2_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 284 [1/1] (0.00ns)   --->   "%b1_3_load_1 = load i16 %b1_3"   --->   Operation 284 'load' 'b1_3_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 285 [1/1] (0.00ns)   --->   "%b1_4_load_1 = load i16 %b1_4"   --->   Operation 285 'load' 'b1_4_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 286 [1/1] (0.00ns)   --->   "%b1_5_load_1 = load i16 %b1_5"   --->   Operation 286 'load' 'b1_5_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 287 [1/1] (0.00ns)   --->   "%b1_6_load_1 = load i16 %b1_6"   --->   Operation 287 'load' 'b1_6_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 288 [1/1] (0.00ns)   --->   "%b1_7_load_1 = load i16 %b1_7"   --->   Operation 288 'load' 'b1_7_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 289 [1/1] (0.00ns)   --->   "%b1_8_load_1 = load i16 %b1_8"   --->   Operation 289 'load' 'b1_8_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 290 [1/1] (0.00ns)   --->   "%b1_9_load_1 = load i16 %b1_9"   --->   Operation 290 'load' 'b1_9_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 291 [1/1] (0.00ns)   --->   "%b1_10_load_1 = load i16 %b1_10"   --->   Operation 291 'load' 'b1_10_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 292 [1/1] (0.00ns)   --->   "%b1_11_load_1 = load i16 %b1_11"   --->   Operation 292 'load' 'b1_11_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 293 [1/1] (0.00ns)   --->   "%b1_12_load_1 = load i16 %b1_12"   --->   Operation 293 'load' 'b1_12_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 294 [1/1] (0.00ns)   --->   "%b1_13_load_1 = load i16 %b1_13"   --->   Operation 294 'load' 'b1_13_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 295 [1/1] (0.00ns)   --->   "%b1_14_load_1 = load i16 %b1_14"   --->   Operation 295 'load' 'b1_14_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 296 [1/1] (0.00ns)   --->   "%b1_15_load_1 = load i16 %b1_15"   --->   Operation 296 'load' 'b1_15_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 297 [1/1] (0.00ns)   --->   "%b1_16_load_1 = load i16 %b1_16"   --->   Operation 297 'load' 'b1_16_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 298 [1/1] (0.00ns)   --->   "%b1_17_load_1 = load i16 %b1_17"   --->   Operation 298 'load' 'b1_17_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 299 [1/1] (0.00ns)   --->   "%b1_18_load_1 = load i16 %b1_18"   --->   Operation 299 'load' 'b1_18_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 300 [1/1] (0.00ns)   --->   "%b1_19_load_1 = load i16 %b1_19"   --->   Operation 300 'load' 'b1_19_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 301 [1/1] (0.00ns)   --->   "%b1_20_load_1 = load i16 %b1_20"   --->   Operation 301 'load' 'b1_20_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 302 [1/1] (0.00ns)   --->   "%b1_21_load_1 = load i16 %b1_21"   --->   Operation 302 'load' 'b1_21_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 303 [1/1] (0.00ns)   --->   "%b1_22_load_1 = load i16 %b1_22"   --->   Operation 303 'load' 'b1_22_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 304 [1/1] (0.00ns)   --->   "%b1_23_load_1 = load i16 %b1_23"   --->   Operation 304 'load' 'b1_23_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 305 [1/1] (0.00ns)   --->   "%b1_24_load_1 = load i16 %b1_24"   --->   Operation 305 'load' 'b1_24_load_1' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 306 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_24_out, i16 %b1_24_load_1"   --->   Operation 306 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 307 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_23_out, i16 %b1_23_load_1"   --->   Operation 307 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 308 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_22_out, i16 %b1_22_load_1"   --->   Operation 308 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 309 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_21_out, i16 %b1_21_load_1"   --->   Operation 309 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 310 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_20_out, i16 %b1_20_load_1"   --->   Operation 310 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 311 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_19_out, i16 %b1_19_load_1"   --->   Operation 311 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 312 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_18_out, i16 %b1_18_load_1"   --->   Operation 312 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 313 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_17_out, i16 %b1_17_load_1"   --->   Operation 313 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 314 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_16_out, i16 %b1_16_load_1"   --->   Operation 314 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 315 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_15_out, i16 %b1_15_load_1"   --->   Operation 315 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 316 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_14_out, i16 %b1_14_load_1"   --->   Operation 316 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 317 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_13_out, i16 %b1_13_load_1"   --->   Operation 317 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 318 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_12_out, i16 %b1_12_load_1"   --->   Operation 318 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 319 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_11_out, i16 %b1_11_load_1"   --->   Operation 319 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 320 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_10_out, i16 %b1_10_load_1"   --->   Operation 320 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 321 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_9_out, i16 %b1_9_load_1"   --->   Operation 321 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 322 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_8_out, i16 %b1_8_load_1"   --->   Operation 322 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 323 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_7_out, i16 %b1_7_load_1"   --->   Operation 323 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 324 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_6_out, i16 %b1_6_load_1"   --->   Operation 324 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 325 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_5_out, i16 %b1_5_load_1"   --->   Operation 325 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 326 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_4_out, i16 %b1_4_load_1"   --->   Operation 326 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 327 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_3_out, i16 %b1_3_load_1"   --->   Operation 327 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 328 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_2_out, i16 %b1_2_load_1"   --->   Operation 328 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 329 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_1_out, i16 %b1_1_load_1"   --->   Operation 329 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 330 [1/1] (0.00ns)   --->   "%write_ln0 = write void @_ssdm_op_Write.ap_auto.i16P0A, i16 %b1_out, i16 %b1_load_1"   --->   Operation 330 'write' 'write_ln0' <Predicate = (icmp_ln53)> <Delay = 0.00>
+ST_2 : Operation 331 [1/1] (1.58ns)   --->   "%ret_ln0 = ret"   --->   Operation 331 'ret' 'ret_ln0' <Predicate = (icmp_ln53)> <Delay = 1.58>
+
+State 3 <SV = 2> <Delay = 7.26>
+ST_3 : Operation 149 [1/1] (0.00ns)   --->   "%b1_load = load i16 %b1" [model_sol4.cpp:62]   --->   Operation 149 'load' 'b1_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 150 [1/1] (0.00ns)   --->   "%b1_1_load = load i16 %b1_1" [model_sol4.cpp:62]   --->   Operation 150 'load' 'b1_1_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 151 [1/1] (0.00ns)   --->   "%b1_2_load = load i16 %b1_2" [model_sol4.cpp:62]   --->   Operation 151 'load' 'b1_2_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 152 [1/1] (0.00ns)   --->   "%b1_3_load = load i16 %b1_3" [model_sol4.cpp:62]   --->   Operation 152 'load' 'b1_3_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 153 [1/1] (0.00ns)   --->   "%b1_4_load = load i16 %b1_4" [model_sol4.cpp:62]   --->   Operation 153 'load' 'b1_4_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 154 [1/1] (0.00ns)   --->   "%b1_5_load = load i16 %b1_5" [model_sol4.cpp:62]   --->   Operation 154 'load' 'b1_5_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 155 [1/1] (0.00ns)   --->   "%b1_6_load = load i16 %b1_6" [model_sol4.cpp:62]   --->   Operation 155 'load' 'b1_6_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 156 [1/1] (0.00ns)   --->   "%b1_7_load = load i16 %b1_7" [model_sol4.cpp:62]   --->   Operation 156 'load' 'b1_7_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 157 [1/1] (0.00ns)   --->   "%b1_8_load = load i16 %b1_8" [model_sol4.cpp:62]   --->   Operation 157 'load' 'b1_8_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 158 [1/1] (0.00ns)   --->   "%b1_9_load = load i16 %b1_9" [model_sol4.cpp:62]   --->   Operation 158 'load' 'b1_9_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 159 [1/1] (0.00ns)   --->   "%b1_10_load = load i16 %b1_10" [model_sol4.cpp:62]   --->   Operation 159 'load' 'b1_10_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 160 [1/1] (0.00ns)   --->   "%b1_11_load = load i16 %b1_11" [model_sol4.cpp:62]   --->   Operation 160 'load' 'b1_11_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 161 [1/1] (0.00ns)   --->   "%b1_12_load = load i16 %b1_12" [model_sol4.cpp:62]   --->   Operation 161 'load' 'b1_12_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 162 [1/1] (0.00ns)   --->   "%b1_13_load = load i16 %b1_13" [model_sol4.cpp:62]   --->   Operation 162 'load' 'b1_13_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 163 [1/1] (0.00ns)   --->   "%b1_14_load = load i16 %b1_14" [model_sol4.cpp:62]   --->   Operation 163 'load' 'b1_14_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 164 [1/1] (0.00ns)   --->   "%b1_15_load = load i16 %b1_15" [model_sol4.cpp:62]   --->   Operation 164 'load' 'b1_15_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 165 [1/1] (0.00ns)   --->   "%b1_16_load = load i16 %b1_16" [model_sol4.cpp:62]   --->   Operation 165 'load' 'b1_16_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 166 [1/1] (0.00ns)   --->   "%b1_17_load = load i16 %b1_17" [model_sol4.cpp:62]   --->   Operation 166 'load' 'b1_17_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 167 [1/1] (0.00ns)   --->   "%b1_18_load = load i16 %b1_18" [model_sol4.cpp:62]   --->   Operation 167 'load' 'b1_18_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 168 [1/1] (0.00ns)   --->   "%b1_19_load = load i16 %b1_19" [model_sol4.cpp:62]   --->   Operation 168 'load' 'b1_19_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 169 [1/1] (0.00ns)   --->   "%b1_20_load = load i16 %b1_20" [model_sol4.cpp:62]   --->   Operation 169 'load' 'b1_20_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 170 [1/1] (0.00ns)   --->   "%b1_21_load = load i16 %b1_21" [model_sol4.cpp:62]   --->   Operation 170 'load' 'b1_21_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 171 [1/1] (0.00ns)   --->   "%b1_22_load = load i16 %b1_22" [model_sol4.cpp:62]   --->   Operation 171 'load' 'b1_22_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 172 [1/1] (0.00ns)   --->   "%b1_23_load = load i16 %b1_23" [model_sol4.cpp:62]   --->   Operation 172 'load' 'b1_23_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 173 [1/1] (0.00ns)   --->   "%b1_24_load = load i16 %b1_24" [model_sol4.cpp:62]   --->   Operation 173 'load' 'b1_24_load' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 174 [1/1] (0.00ns)   --->   "%specpipeline_ln13 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 0, void @empty_2" [C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/configs/solution4.tcl:13]   --->   Operation 174 'specpipeline' 'specpipeline_ln13' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 175 [1/1] (0.00ns)   --->   "%speclooptripcount_ln47 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 784, i64 784, i64 784" [model_sol4.cpp:47]   --->   Operation 175 'speclooptripcount' 'speclooptripcount_ln47' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 176 [1/1] (0.00ns)   --->   "%specloopname_ln53 = specloopname void @_ssdm_op_SpecLoopName, void @empty" [model_sol4.cpp:53]   --->   Operation 176 'specloopname' 'specloopname_ln53' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 177 [1/2] ( I:2.32ns O:2.32ns )   --->   "%word = load i5 %img_bits_addr" [model_sol4.cpp:55]   --->   Operation 177 'load' 'word' <Predicate = true> <Delay = 2.32> <CoreInst = "RAM_1P">   --->   Core 85 'RAM_1P' <Latency = 1> <II = 1> <Delay = 2.32> <Storage> <Opcode : 'load' 'store'> <Ports = 1> <Width = 32> <Depth = 25> <RAM>
+ST_3 : Operation 178 [1/1] (0.00ns) (grouped into LUT with out node bit)   --->   "%and_ln56 = and i32 %word, i32 %shl_ln56" [model_sol4.cpp:56]   --->   Operation 178 'and' 'and_ln56' <Predicate = true> <Delay = 0.00> <CoreInst = "LogicGate">   --->   Core 74 'LogicGate' <Latency = 0> <II = 1> <Delay = 0.99> <FuncUnit> <Opcode : 'and' 'or' 'xor'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 179 [1/1] (2.55ns) (out node of the LUT)   --->   "%bit = icmp_eq  i32 %and_ln56, i32 0" [model_sol4.cpp:56]   --->   Operation 179 'icmp' 'bit' <Predicate = true> <Delay = 2.55> <CoreInst = "Cmp">   --->   Core 9 'Cmp' <Latency = 0> <II = 1> <Delay = 2.55> <FuncUnit> <Opcode : 'seteq' 'setne' 'setle' 'setge' 'setlt' 'setgt'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 180 [1/1] (0.00ns)   --->   "%sext_ln62 = sext i11 %p_ZL2w1_0_load" [model_sol4.cpp:62]   --->   Operation 180 'sext' 'sext_ln62' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 181 [1/1] (2.07ns)   --->   "%b1_25 = add i16 %sext_ln62, i16 %b1_load" [model_sol4.cpp:62]   --->   Operation 181 'add' 'b1_25' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 182 [1/1] (0.00ns)   --->   "%sext_ln62_1 = sext i11 %p_ZL2w1_1_load" [model_sol4.cpp:62]   --->   Operation 182 'sext' 'sext_ln62_1' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 183 [1/1] (2.07ns)   --->   "%b1_26 = add i16 %sext_ln62_1, i16 %b1_1_load" [model_sol4.cpp:62]   --->   Operation 183 'add' 'b1_26' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 184 [1/1] (0.00ns)   --->   "%sext_ln62_2 = sext i11 %p_ZL2w1_2_load" [model_sol4.cpp:62]   --->   Operation 184 'sext' 'sext_ln62_2' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 185 [1/1] (2.07ns)   --->   "%b1_27 = add i16 %sext_ln62_2, i16 %b1_2_load" [model_sol4.cpp:62]   --->   Operation 185 'add' 'b1_27' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 186 [1/1] (0.00ns)   --->   "%sext_ln62_3 = sext i11 %p_ZL2w1_3_load" [model_sol4.cpp:62]   --->   Operation 186 'sext' 'sext_ln62_3' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 187 [1/1] (2.07ns)   --->   "%b1_28 = add i16 %sext_ln62_3, i16 %b1_3_load" [model_sol4.cpp:62]   --->   Operation 187 'add' 'b1_28' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 188 [1/1] (0.00ns)   --->   "%sext_ln62_4 = sext i12 %p_ZL2w1_4_load" [model_sol4.cpp:62]   --->   Operation 188 'sext' 'sext_ln62_4' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 189 [1/1] (2.07ns)   --->   "%b1_29 = add i16 %sext_ln62_4, i16 %b1_4_load" [model_sol4.cpp:62]   --->   Operation 189 'add' 'b1_29' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 190 [1/1] (0.00ns)   --->   "%sext_ln62_5 = sext i11 %p_ZL2w1_5_load" [model_sol4.cpp:62]   --->   Operation 190 'sext' 'sext_ln62_5' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 191 [1/1] (2.07ns)   --->   "%b1_30 = add i16 %sext_ln62_5, i16 %b1_5_load" [model_sol4.cpp:62]   --->   Operation 191 'add' 'b1_30' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 192 [1/1] (0.00ns)   --->   "%sext_ln62_6 = sext i11 %p_ZL2w1_6_load" [model_sol4.cpp:62]   --->   Operation 192 'sext' 'sext_ln62_6' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 193 [1/1] (2.07ns)   --->   "%b1_31 = add i16 %sext_ln62_6, i16 %b1_6_load" [model_sol4.cpp:62]   --->   Operation 193 'add' 'b1_31' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 194 [1/1] (0.00ns)   --->   "%sext_ln62_7 = sext i11 %p_ZL2w1_7_load" [model_sol4.cpp:62]   --->   Operation 194 'sext' 'sext_ln62_7' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 195 [1/1] (2.07ns)   --->   "%b1_32 = add i16 %sext_ln62_7, i16 %b1_7_load" [model_sol4.cpp:62]   --->   Operation 195 'add' 'b1_32' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 196 [1/1] (0.00ns)   --->   "%sext_ln62_8 = sext i11 %p_ZL2w1_8_load" [model_sol4.cpp:62]   --->   Operation 196 'sext' 'sext_ln62_8' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 197 [1/1] (2.07ns)   --->   "%b1_33 = add i16 %sext_ln62_8, i16 %b1_8_load" [model_sol4.cpp:62]   --->   Operation 197 'add' 'b1_33' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 198 [1/1] (0.00ns)   --->   "%sext_ln62_9 = sext i11 %p_ZL2w1_9_load" [model_sol4.cpp:62]   --->   Operation 198 'sext' 'sext_ln62_9' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 199 [1/1] (2.07ns)   --->   "%b1_34 = add i16 %sext_ln62_9, i16 %b1_9_load" [model_sol4.cpp:62]   --->   Operation 199 'add' 'b1_34' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 200 [1/1] (0.00ns)   --->   "%sext_ln62_10 = sext i11 %p_ZL2w1_10_load" [model_sol4.cpp:62]   --->   Operation 200 'sext' 'sext_ln62_10' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 201 [1/1] (2.07ns)   --->   "%b1_35 = add i16 %sext_ln62_10, i16 %b1_10_load" [model_sol4.cpp:62]   --->   Operation 201 'add' 'b1_35' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 202 [1/1] (0.00ns)   --->   "%sext_ln62_11 = sext i11 %p_ZL2w1_11_load" [model_sol4.cpp:62]   --->   Operation 202 'sext' 'sext_ln62_11' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 203 [1/1] (2.07ns)   --->   "%b1_36 = add i16 %sext_ln62_11, i16 %b1_11_load" [model_sol4.cpp:62]   --->   Operation 203 'add' 'b1_36' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 204 [1/1] (0.00ns)   --->   "%sext_ln62_12 = sext i11 %p_ZL2w1_12_load" [model_sol4.cpp:62]   --->   Operation 204 'sext' 'sext_ln62_12' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 205 [1/1] (2.07ns)   --->   "%b1_37 = add i16 %sext_ln62_12, i16 %b1_12_load" [model_sol4.cpp:62]   --->   Operation 205 'add' 'b1_37' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 206 [1/1] (0.00ns)   --->   "%sext_ln62_13 = sext i11 %p_ZL2w1_13_load" [model_sol4.cpp:62]   --->   Operation 206 'sext' 'sext_ln62_13' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 207 [1/1] (2.07ns)   --->   "%b1_38 = add i16 %sext_ln62_13, i16 %b1_13_load" [model_sol4.cpp:62]   --->   Operation 207 'add' 'b1_38' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 208 [1/1] (0.00ns)   --->   "%sext_ln62_14 = sext i11 %p_ZL2w1_14_load" [model_sol4.cpp:62]   --->   Operation 208 'sext' 'sext_ln62_14' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 209 [1/1] (2.07ns)   --->   "%b1_39 = add i16 %sext_ln62_14, i16 %b1_14_load" [model_sol4.cpp:62]   --->   Operation 209 'add' 'b1_39' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 210 [1/1] (0.00ns)   --->   "%sext_ln62_15 = sext i12 %p_ZL2w1_15_load" [model_sol4.cpp:62]   --->   Operation 210 'sext' 'sext_ln62_15' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 211 [1/1] (2.07ns)   --->   "%b1_40 = add i16 %sext_ln62_15, i16 %b1_15_load" [model_sol4.cpp:62]   --->   Operation 211 'add' 'b1_40' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 212 [1/1] (0.00ns)   --->   "%sext_ln62_16 = sext i11 %p_ZL2w1_16_load" [model_sol4.cpp:62]   --->   Operation 212 'sext' 'sext_ln62_16' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 213 [1/1] (2.07ns)   --->   "%b1_41 = add i16 %sext_ln62_16, i16 %b1_16_load" [model_sol4.cpp:62]   --->   Operation 213 'add' 'b1_41' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 214 [1/1] (0.00ns)   --->   "%sext_ln62_17 = sext i11 %p_ZL2w1_17_load" [model_sol4.cpp:62]   --->   Operation 214 'sext' 'sext_ln62_17' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 215 [1/1] (2.07ns)   --->   "%b1_42 = add i16 %sext_ln62_17, i16 %b1_17_load" [model_sol4.cpp:62]   --->   Operation 215 'add' 'b1_42' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 216 [1/1] (0.00ns)   --->   "%sext_ln62_18 = sext i11 %p_ZL2w1_18_load" [model_sol4.cpp:62]   --->   Operation 216 'sext' 'sext_ln62_18' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 217 [1/1] (2.07ns)   --->   "%b1_43 = add i16 %sext_ln62_18, i16 %b1_18_load" [model_sol4.cpp:62]   --->   Operation 217 'add' 'b1_43' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 218 [1/1] (0.00ns)   --->   "%sext_ln62_19 = sext i11 %p_ZL2w1_19_load" [model_sol4.cpp:62]   --->   Operation 218 'sext' 'sext_ln62_19' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 219 [1/1] (2.07ns)   --->   "%b1_44 = add i16 %sext_ln62_19, i16 %b1_19_load" [model_sol4.cpp:62]   --->   Operation 219 'add' 'b1_44' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 220 [1/1] (0.00ns)   --->   "%sext_ln62_20 = sext i11 %p_ZL2w1_20_load" [model_sol4.cpp:62]   --->   Operation 220 'sext' 'sext_ln62_20' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 221 [1/1] (2.07ns)   --->   "%b1_45 = add i16 %sext_ln62_20, i16 %b1_20_load" [model_sol4.cpp:62]   --->   Operation 221 'add' 'b1_45' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 222 [1/1] (0.00ns)   --->   "%sext_ln62_21 = sext i11 %p_ZL2w1_21_load" [model_sol4.cpp:62]   --->   Operation 222 'sext' 'sext_ln62_21' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 223 [1/1] (2.07ns)   --->   "%b1_46 = add i16 %sext_ln62_21, i16 %b1_21_load" [model_sol4.cpp:62]   --->   Operation 223 'add' 'b1_46' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 224 [1/1] (0.00ns)   --->   "%sext_ln62_22 = sext i11 %p_ZL2w1_22_load" [model_sol4.cpp:62]   --->   Operation 224 'sext' 'sext_ln62_22' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 225 [1/1] (2.07ns)   --->   "%b1_47 = add i16 %sext_ln62_22, i16 %b1_22_load" [model_sol4.cpp:62]   --->   Operation 225 'add' 'b1_47' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 226 [1/1] (0.00ns)   --->   "%sext_ln62_23 = sext i11 %p_ZL2w1_23_load" [model_sol4.cpp:62]   --->   Operation 226 'sext' 'sext_ln62_23' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 227 [1/1] (2.07ns)   --->   "%b1_48 = add i16 %sext_ln62_23, i16 %b1_23_load" [model_sol4.cpp:62]   --->   Operation 227 'add' 'b1_48' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 228 [1/1] (0.00ns)   --->   "%sext_ln62_24 = sext i11 %p_ZL2w1_24_load" [model_sol4.cpp:62]   --->   Operation 228 'sext' 'sext_ln62_24' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 229 [1/1] (2.07ns)   --->   "%b1_49 = add i16 %sext_ln62_24, i16 %b1_24_load" [model_sol4.cpp:62]   --->   Operation 229 'add' 'b1_49' <Predicate = true> <Delay = 2.07> <CoreInst = "Adder">   --->   Core 1 'Adder' <Latency = 0> <II = 1> <Delay = 2.07> <FuncUnit> <Opcode : 'add' 'sub'> <InPorts = 2> <OutPorts = 1>
+ST_3 : Operation 230 [1/1] (0.80ns)   --->   "%b1_74 = select i1 %bit, i16 %b1_24_load, i16 %b1_49" [model_sol4.cpp:56]   --->   Operation 230 'select' 'b1_74' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 231 [1/1] (0.80ns)   --->   "%b1_73 = select i1 %bit, i16 %b1_23_load, i16 %b1_48" [model_sol4.cpp:56]   --->   Operation 231 'select' 'b1_73' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 232 [1/1] (0.80ns)   --->   "%b1_72 = select i1 %bit, i16 %b1_22_load, i16 %b1_47" [model_sol4.cpp:56]   --->   Operation 232 'select' 'b1_72' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 233 [1/1] (0.80ns)   --->   "%b1_71 = select i1 %bit, i16 %b1_21_load, i16 %b1_46" [model_sol4.cpp:56]   --->   Operation 233 'select' 'b1_71' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 234 [1/1] (0.80ns)   --->   "%b1_70 = select i1 %bit, i16 %b1_20_load, i16 %b1_45" [model_sol4.cpp:56]   --->   Operation 234 'select' 'b1_70' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 235 [1/1] (0.80ns)   --->   "%b1_69 = select i1 %bit, i16 %b1_19_load, i16 %b1_44" [model_sol4.cpp:56]   --->   Operation 235 'select' 'b1_69' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 236 [1/1] (0.80ns)   --->   "%b1_68 = select i1 %bit, i16 %b1_18_load, i16 %b1_43" [model_sol4.cpp:56]   --->   Operation 236 'select' 'b1_68' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 237 [1/1] (0.80ns)   --->   "%b1_67 = select i1 %bit, i16 %b1_17_load, i16 %b1_42" [model_sol4.cpp:56]   --->   Operation 237 'select' 'b1_67' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 238 [1/1] (0.80ns)   --->   "%b1_66 = select i1 %bit, i16 %b1_16_load, i16 %b1_41" [model_sol4.cpp:56]   --->   Operation 238 'select' 'b1_66' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 239 [1/1] (0.80ns)   --->   "%b1_65 = select i1 %bit, i16 %b1_15_load, i16 %b1_40" [model_sol4.cpp:56]   --->   Operation 239 'select' 'b1_65' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 240 [1/1] (0.80ns)   --->   "%b1_64 = select i1 %bit, i16 %b1_14_load, i16 %b1_39" [model_sol4.cpp:56]   --->   Operation 240 'select' 'b1_64' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 241 [1/1] (0.80ns)   --->   "%b1_63 = select i1 %bit, i16 %b1_13_load, i16 %b1_38" [model_sol4.cpp:56]   --->   Operation 241 'select' 'b1_63' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 242 [1/1] (0.80ns)   --->   "%b1_62 = select i1 %bit, i16 %b1_12_load, i16 %b1_37" [model_sol4.cpp:56]   --->   Operation 242 'select' 'b1_62' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 243 [1/1] (0.80ns)   --->   "%b1_61 = select i1 %bit, i16 %b1_11_load, i16 %b1_36" [model_sol4.cpp:56]   --->   Operation 243 'select' 'b1_61' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 244 [1/1] (0.80ns)   --->   "%b1_60 = select i1 %bit, i16 %b1_10_load, i16 %b1_35" [model_sol4.cpp:56]   --->   Operation 244 'select' 'b1_60' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 245 [1/1] (0.80ns)   --->   "%b1_59 = select i1 %bit, i16 %b1_9_load, i16 %b1_34" [model_sol4.cpp:56]   --->   Operation 245 'select' 'b1_59' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 246 [1/1] (0.80ns)   --->   "%b1_58 = select i1 %bit, i16 %b1_8_load, i16 %b1_33" [model_sol4.cpp:56]   --->   Operation 246 'select' 'b1_58' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 247 [1/1] (0.80ns)   --->   "%b1_57 = select i1 %bit, i16 %b1_7_load, i16 %b1_32" [model_sol4.cpp:56]   --->   Operation 247 'select' 'b1_57' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 248 [1/1] (0.80ns)   --->   "%b1_56 = select i1 %bit, i16 %b1_6_load, i16 %b1_31" [model_sol4.cpp:56]   --->   Operation 248 'select' 'b1_56' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 249 [1/1] (0.80ns)   --->   "%b1_55 = select i1 %bit, i16 %b1_5_load, i16 %b1_30" [model_sol4.cpp:56]   --->   Operation 249 'select' 'b1_55' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 250 [1/1] (0.80ns)   --->   "%b1_54 = select i1 %bit, i16 %b1_4_load, i16 %b1_29" [model_sol4.cpp:56]   --->   Operation 250 'select' 'b1_54' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 251 [1/1] (0.80ns)   --->   "%b1_53 = select i1 %bit, i16 %b1_3_load, i16 %b1_28" [model_sol4.cpp:56]   --->   Operation 251 'select' 'b1_53' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 252 [1/1] (0.80ns)   --->   "%b1_52 = select i1 %bit, i16 %b1_2_load, i16 %b1_27" [model_sol4.cpp:56]   --->   Operation 252 'select' 'b1_52' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 253 [1/1] (0.80ns)   --->   "%b1_51 = select i1 %bit, i16 %b1_1_load, i16 %b1_26" [model_sol4.cpp:56]   --->   Operation 253 'select' 'b1_51' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 254 [1/1] (0.80ns)   --->   "%b1_50 = select i1 %bit, i16 %b1_load, i16 %b1_25" [model_sol4.cpp:56]   --->   Operation 254 'select' 'b1_50' <Predicate = true> <Delay = 0.80> <CoreInst = "Sel">   --->   Core 73 'Sel' <Latency = 0> <II = 1> <Delay = 0.80> <FuncUnit> <Opcode : 'select'> <InPorts = 3> <OutPorts = 1>
+ST_3 : Operation 255 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_74, i16 %b1_24" [model_sol4.cpp:47]   --->   Operation 255 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 256 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_73, i16 %b1_23" [model_sol4.cpp:47]   --->   Operation 256 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 257 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_72, i16 %b1_22" [model_sol4.cpp:47]   --->   Operation 257 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 258 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_71, i16 %b1_21" [model_sol4.cpp:47]   --->   Operation 258 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 259 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_70, i16 %b1_20" [model_sol4.cpp:47]   --->   Operation 259 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 260 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_69, i16 %b1_19" [model_sol4.cpp:47]   --->   Operation 260 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 261 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_68, i16 %b1_18" [model_sol4.cpp:47]   --->   Operation 261 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 262 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_67, i16 %b1_17" [model_sol4.cpp:47]   --->   Operation 262 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 263 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_66, i16 %b1_16" [model_sol4.cpp:47]   --->   Operation 263 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 264 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_65, i16 %b1_15" [model_sol4.cpp:47]   --->   Operation 264 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 265 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_64, i16 %b1_14" [model_sol4.cpp:47]   --->   Operation 265 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 266 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_63, i16 %b1_13" [model_sol4.cpp:47]   --->   Operation 266 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 267 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_62, i16 %b1_12" [model_sol4.cpp:47]   --->   Operation 267 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 268 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_61, i16 %b1_11" [model_sol4.cpp:47]   --->   Operation 268 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 269 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_60, i16 %b1_10" [model_sol4.cpp:47]   --->   Operation 269 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 270 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_59, i16 %b1_9" [model_sol4.cpp:47]   --->   Operation 270 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 271 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_58, i16 %b1_8" [model_sol4.cpp:47]   --->   Operation 271 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 272 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_57, i16 %b1_7" [model_sol4.cpp:47]   --->   Operation 272 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 273 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_56, i16 %b1_6" [model_sol4.cpp:47]   --->   Operation 273 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 274 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_55, i16 %b1_5" [model_sol4.cpp:47]   --->   Operation 274 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 275 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_54, i16 %b1_4" [model_sol4.cpp:47]   --->   Operation 275 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 276 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_53, i16 %b1_3" [model_sol4.cpp:47]   --->   Operation 276 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 277 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_52, i16 %b1_2" [model_sol4.cpp:47]   --->   Operation 277 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 278 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_51, i16 %b1_1" [model_sol4.cpp:47]   --->   Operation 278 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 279 [1/1] (1.58ns)   --->   "%store_ln47 = store i16 %b1_50, i16 %b1" [model_sol4.cpp:47]   --->   Operation 279 'store' 'store_ln47' <Predicate = true> <Delay = 1.58>
+ST_3 : Operation 280 [1/1] (0.00ns)   --->   "%br_ln53 = br void %NODES1" [model_sol4.cpp:53]   --->   Operation 280 'br' 'br_ln53' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 10.000ns, clock uncertainty: 2.700ns.
+
+ <State 1>: 4.907ns
+The critical path consists of the following:
+	'store' operation 0 bit ('store_ln53', model_sol4.cpp:53) of constant 0 on local variable 'j', model_sol4.cpp:53 [105]  (1.588 ns)
+	'load' operation 10 bit ('j', model_sol4.cpp:53) on local variable 'j', model_sol4.cpp:53 [108]  (0.000 ns)
+	'icmp' operation 1 bit ('icmp_ln53', model_sol4.cpp:53) [109]  (1.731 ns)
+	'store' operation 0 bit ('store_ln53', model_sol4.cpp:53) of variable 'add_ln53', model_sol4.cpp:53 on local variable 'j', model_sol4.cpp:53 [301]  (1.588 ns)
+
+ <State 2>: 3.254ns
+The critical path consists of the following:
+	'load' operation 11 bit ('p_ZL2w1_0_load', model_sol4.cpp:62) on array 'p_ZL2w1_0' [152]  (3.254 ns)
+
+ <State 3>: 7.267ns
+The critical path consists of the following:
+	'load' operation 32 bit ('word', model_sol4.cpp:55) on array 'img_bits' [146]  (2.322 ns)
+	'and' operation 32 bit ('and_ln56', model_sol4.cpp:56) [149]  (0.000 ns)
+	'icmp' operation 1 bit ('bit', model_sol4.cpp:56) [150]  (2.552 ns)
+	'select' operation 16 bit ('b1', model_sol4.cpp:56) [251]  (0.805 ns)
+	'store' operation 0 bit ('store_ln47', model_sol4.cpp:47) of variable 'b1', model_sol4.cpp:56 on local variable 'b1', model_sol4.cpp:47 [276]  (1.588 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

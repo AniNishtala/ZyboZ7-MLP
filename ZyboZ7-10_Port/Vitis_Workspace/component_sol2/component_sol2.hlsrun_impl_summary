@@ -1,0 +1,232 @@
+<ENTRY>
+{
+ "thisFile": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\component_sol2\\component_sol2.hlsrun_impl_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "12/01/26 11:06:12",
+ "timestampMillis": "1796151972684",
+ "buildStep": {
+  "cmdId": "90d6efa2-10bc-418c-a6a3-f13ae2bcb5b2",
+  "name": "vitis-run",
+  "logFile": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\logs\\hls_run_csim.log",
+  "commandLine": "vitis-run --mode hls --tcl C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/run_hls_sol2.tcl",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/01/26 11:06:12",
+ "timestampMillis": "1796151972685",
+ "status": {
+  "cmdId": "90d6efa2-10bc-418c-a6a3-f13ae2bcb5b2",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "12/01/26 11:06:12",
+ "timestampMillis": "1796151972685",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_IMPL",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "mlp_top",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\model.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "12/01/26 11:06:12",
+ "timestampMillis": "1796151972686",
+ "buildStep": {
+  "cmdId": "af87c511-144e-46af-b854-4b1aecab114a",
+  "name": "export_design",
+  "logFile": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\component_sol2\\hls\\hls.log",
+  "commandLine": "export_design",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/01/26 11:06:12",
+ "timestampMillis": "1796151972687",
+ "status": {
+  "cmdId": "af87c511-144e-46af-b854-4b1aecab114a",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "12/01/26 11:06:12",
+ "timestampMillis": "1796151972691",
+ "report": {
+  "path": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\component_sol2\\hls\\impl\\verilog",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_RTL_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "12/01/26 11:06:12",
+ "timestampMillis": "1796151972692",
+ "report": {
+  "path": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\component_sol2\\hls\\impl\\report\\verilog\\export_syn.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_RTL_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "12/01/26 11:06:12",
+ "timestampMillis": "1796151972693",
+ "report": {
+  "path": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\component_sol2\\hls\\impl\\report\\verilog\\export_syn.xml",
+  "name": "",
+  "fileType": "XML",
+  "reportType": "HLS_RTL_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "12/01/26 11:06:12",
+ "timestampMillis": "1796151972694",
+ "report": {
+  "path": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\component_sol2\\hls\\impl\\verilog",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_PLACE_AND_ROUTE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "12/01/26 11:06:12",
+ "timestampMillis": "1796151972695",
+ "report": {
+  "path": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\component_sol2\\hls\\impl\\report\\verilog\\export_impl.rpt",
+  "name": "",
+  "fileType": "TEXT",
+  "reportType": "HLS_PLACE_AND_ROUTE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "12/01/26 11:06:12",
+ "timestampMillis": "1796151972697",
+ "report": {
+  "path": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\component_sol2\\hls\\impl\\report\\verilog\\export_impl.xml",
+  "name": "",
+  "fileType": "XML",
+  "reportType": "HLS_PLACE_AND_ROUTE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "12/01/26 11:11:16",
+ "timestampMillis": "1796152276142",
+ "report": {
+  "path": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\component_sol2\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_RTL_SYNTHESIS",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "12/01/26 11:11:16",
+ "timestampMillis": "1796152276144",
+ "report": {
+  "path": "C:/Xilinx\\CMPE240\\MLP\\ZyboZ7-MLP\\component_sol2\\hls",
+  "name": "",
+  "fileType": "DIR",
+  "reportType": "HLS_PLACE_AND_ROUTE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/01/26 11:11:16",
+ "timestampMillis": "1796152276144",
+ "status": {
+  "cmdId": "af87c511-144e-46af-b854-4b1aecab114a",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/01/26 11:11:16",
+ "timestampMillis": "1796152276178",
+ "status": {
+  "cmdId": "90d6efa2-10bc-418c-a6a3-f13ae2bcb5b2",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>

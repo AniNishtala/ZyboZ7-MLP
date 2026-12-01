@@ -1,0 +1,240 @@
+[
+  {
+    "functionLabel": "",
+    "functionName": "Activation",
+    "id": 0,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "ARRAY_PARTITION",
+      "option": [
+        {
+          "name": "complete",
+          "value": ""
+        },
+        {
+          "name": "dim",
+          "value": "0"
+        },
+        {
+          "name": "variable",
+          "value": "coeff"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/configs/solution4.tcl",
+    "sourceLine": 6,
+    "success": true
+  },
+  {
+    "functionLabel": "",
+    "functionName": "Model_Fused",
+    "id": 1,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "ARRAY_PARTITION",
+      "option": [
+        {
+          "name": "complete",
+          "value": ""
+        },
+        {
+          "name": "dim",
+          "value": "1"
+        },
+        {
+          "name": "variable",
+          "value": "b1"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/configs/solution4.tcl",
+    "sourceLine": 7,
+    "success": true
+  },
+  {
+    "functionLabel": "",
+    "functionName": "Model_Fused",
+    "id": 2,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "ARRAY_PARTITION",
+      "option": [
+        {
+          "name": "complete",
+          "value": ""
+        },
+        {
+          "name": "dim",
+          "value": "1"
+        },
+        {
+          "name": "variable",
+          "value": "b2"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/configs/solution4.tcl",
+    "sourceLine": 8,
+    "success": true
+  },
+  {
+    "functionLabel": "",
+    "functionName": "Model_Fused",
+    "id": 3,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "ARRAY_PARTITION",
+      "option": [
+        {
+          "name": "complete",
+          "value": ""
+        },
+        {
+          "name": "dim",
+          "value": "2"
+        },
+        {
+          "name": "variable",
+          "value": "w1"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/configs/solution4.tcl",
+    "sourceLine": 10,
+    "success": true
+  },
+  {
+    "functionLabel": "",
+    "functionName": "Model_Fused",
+    "id": 4,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "ARRAY_PARTITION",
+      "option": [
+        {
+          "name": "complete",
+          "value": ""
+        },
+        {
+          "name": "dim",
+          "value": "2"
+        },
+        {
+          "name": "variable",
+          "value": "w2"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/configs/solution4.tcl",
+    "sourceLine": 11,
+    "success": true
+  },
+  {
+    "functionLabel": "",
+    "functionName": "Model_Fused",
+    "id": 5,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "LAYER1_LOOP",
+    "pragma": {
+      "name": "PIPELINE",
+      "option": [
+        {
+          "name": "II",
+          "value": "1"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/configs/solution4.tcl",
+    "sourceLine": 13,
+    "success": true
+  },
+  {
+    "functionLabel": "",
+    "functionName": "Model_Fused",
+    "id": 6,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "NODES1",
+    "pragma": {
+      "name": "UNROLL"
+    },
+    "slx": false,
+    "sourceFile": "C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/configs/solution4.tcl",
+    "sourceLine": 14,
+    "success": true
+  },
+  {
+    "functionLabel": "",
+    "functionName": "Model_Fused",
+    "id": 7,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "LAYER2_LOOP",
+    "pragma": {
+      "name": "PIPELINE",
+      "option": [
+        {
+          "name": "II",
+          "value": "1"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/configs/solution4.tcl",
+    "sourceLine": 16,
+    "success": true
+  },
+  {
+    "functionLabel": "",
+    "functionName": "Model_Fused",
+    "id": 8,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "NODES2",
+    "pragma": {
+      "name": "UNROLL"
+    },
+    "slx": false,
+    "sourceFile": "C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/configs/solution4.tcl",
+    "sourceLine": 17,
+    "success": true
+  },
+  {
+    "functionLabel": "",
+    "functionName": "mlp_top",
+    "id": 9,
+    "ifcond": "",
+    "insert_position": "",
+    "label": "",
+    "pragma": {
+      "name": "TOP",
+      "option": [
+        {
+          "name": "name",
+          "value": "mlp_top"
+        }
+      ]
+    },
+    "slx": false,
+    "sourceFile": "C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/run_hls_sol4.tcl",
+    "sourceLine": 49,
+    "success": true
+  }
+]
