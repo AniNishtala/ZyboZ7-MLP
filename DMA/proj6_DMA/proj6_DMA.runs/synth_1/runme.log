@@ -1,0 +1,269 @@
+
+*** Running vivado
+    with args -log DDR_DMA_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source DDR_DMA_wrapper.tcl
+
+
+
+****** Vivado v2025.1 (64-bit)
+  **** SW Build 6140274 on Thu May 22 00:12:29 MDT 2025
+  **** IP Build 6138677 on Thu May 22 03:10:11 MDT 2025
+  **** SharedData Build 6139179 on Tue May 20 17:58:58 MDT 2025
+  **** Start of session at: Tue Dec  1 14:10:55 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source DDR_DMA_wrapper.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/240-cmpe/ZyboZ7-MLP/DMA/IP'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/2025.1/Vivado/data/ip'.
+Command: synth_design -top DDR_DMA_wrapper -part xc7z010clg400-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z010'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z010'
+INFO: [Device 21-403] Loading part xc7z010clg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 14004
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 1279.086 ; gain = 492.242
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'DDR_DMA_wrapper' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/hdl/DDR_DMA_wrapper.v:13]
+INFO: [Synth 8-6157] synthesizing module 'DDR_DMA' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:13]
+INFO: [Synth 8-6157] synthesizing module 'DDR_DMA_axi_dma_0_0' [C:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.runs/synth_1/.Xil/Vivado-4472-Dono_Compact/realtime/DDR_DMA_axi_dma_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'DDR_DMA_axi_dma_0_0' (0#1) [C:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.runs/synth_1/.Xil/Vivado-4472-Dono_Compact/realtime/DDR_DMA_axi_dma_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'mm2s_prmry_reset_out_n' of module 'DDR_DMA_axi_dma_0_0' is unconnected for instance 'axi_dma_0' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:226]
+WARNING: [Synth 8-7071] port 's2mm_prmry_reset_out_n' of module 'DDR_DMA_axi_dma_0_0' is unconnected for instance 'axi_dma_0' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:226]
+WARNING: [Synth 8-7071] port 'mm2s_introut' of module 'DDR_DMA_axi_dma_0_0' is unconnected for instance 'axi_dma_0' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:226]
+WARNING: [Synth 8-7071] port 's2mm_introut' of module 'DDR_DMA_axi_dma_0_0' is unconnected for instance 'axi_dma_0' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:226]
+WARNING: [Synth 8-7071] port 'axi_dma_tstvec' of module 'DDR_DMA_axi_dma_0_0' is unconnected for instance 'axi_dma_0' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:226]
+WARNING: [Synth 8-7023] instance 'axi_dma_0' of module 'DDR_DMA_axi_dma_0_0' has 64 connections declared, but only 59 given [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:226]
+INFO: [Synth 8-6157] synthesizing module 'DDR_DMA_axi_smc_0' [C:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.runs/synth_1/.Xil/Vivado-4472-Dono_Compact/realtime/DDR_DMA_axi_smc_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'DDR_DMA_axi_smc_0' (0#1) [C:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.runs/synth_1/.Xil/Vivado-4472-Dono_Compact/realtime/DDR_DMA_axi_smc_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'M00_AXI_awprot' of module 'DDR_DMA_axi_smc_0' is unconnected for instance 'axi_smc' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:286]
+WARNING: [Synth 8-7071] port 'M00_AXI_wstrb' of module 'DDR_DMA_axi_smc_0' is unconnected for instance 'axi_smc' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:286]
+WARNING: [Synth 8-7071] port 'M00_AXI_arprot' of module 'DDR_DMA_axi_smc_0' is unconnected for instance 'axi_smc' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:286]
+WARNING: [Synth 8-7071] port 'M01_AXI_awprot' of module 'DDR_DMA_axi_smc_0' is unconnected for instance 'axi_smc' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:286]
+WARNING: [Synth 8-7071] port 'M01_AXI_arprot' of module 'DDR_DMA_axi_smc_0' is unconnected for instance 'axi_smc' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:286]
+WARNING: [Synth 8-7023] instance 'axi_smc' of module 'DDR_DMA_axi_smc_0' has 78 connections declared, but only 73 given [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:286]
+INFO: [Synth 8-6157] synthesizing module 'DDR_DMA_mlp_top_0_0' [C:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.runs/synth_1/.Xil/Vivado-4472-Dono_Compact/realtime/DDR_DMA_mlp_top_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'DDR_DMA_mlp_top_0_0' (0#1) [C:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.runs/synth_1/.Xil/Vivado-4472-Dono_Compact/realtime/DDR_DMA_mlp_top_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'interrupt' of module 'DDR_DMA_mlp_top_0_0' is unconnected for instance 'mlp_top_0' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:360]
+WARNING: [Synth 8-7071] port 'class_out_TSTRB' of module 'DDR_DMA_mlp_top_0_0' is unconnected for instance 'mlp_top_0' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:360]
+WARNING: [Synth 8-7023] instance 'mlp_top_0' of module 'DDR_DMA_mlp_top_0_0' has 32 connections declared, but only 30 given [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:360]
+INFO: [Synth 8-6157] synthesizing module 'DDR_DMA_processing_system7_0_0' [C:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.runs/synth_1/.Xil/Vivado-4472-Dono_Compact/realtime/DDR_DMA_processing_system7_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'DDR_DMA_processing_system7_0_0' (0#1) [C:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.runs/synth_1/.Xil/Vivado-4472-Dono_Compact/realtime/DDR_DMA_processing_system7_0_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'USB0_PORT_INDCTL' of module 'DDR_DMA_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:391]
+WARNING: [Synth 8-7071] port 'USB0_VBUS_PWRSELECT' of module 'DDR_DMA_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:391]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_BID' of module 'DDR_DMA_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:391]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RID' of module 'DDR_DMA_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:391]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RCOUNT' of module 'DDR_DMA_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:391]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WCOUNT' of module 'DDR_DMA_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:391]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_RACOUNT' of module 'DDR_DMA_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:391]
+WARNING: [Synth 8-7071] port 'S_AXI_HP0_WACOUNT' of module 'DDR_DMA_processing_system7_0_0' is unconnected for instance 'processing_system7_0' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:391]
+WARNING: [Synth 8-7023] instance 'processing_system7_0' of module 'DDR_DMA_processing_system7_0_0' has 110 connections declared, but only 102 given [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:391]
+INFO: [Synth 8-6157] synthesizing module 'DDR_DMA_rst_ps7_0_50M_0' [C:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.runs/synth_1/.Xil/Vivado-4472-Dono_Compact/realtime/DDR_DMA_rst_ps7_0_50M_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'DDR_DMA_rst_ps7_0_50M_0' (0#1) [C:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.runs/synth_1/.Xil/Vivado-4472-Dono_Compact/realtime/DDR_DMA_rst_ps7_0_50M_0_stub.v:6]
+WARNING: [Synth 8-7071] port 'mb_reset' of module 'DDR_DMA_rst_ps7_0_50M_0' is unconnected for instance 'rst_ps7_0_50M' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:494]
+WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'DDR_DMA_rst_ps7_0_50M_0' is unconnected for instance 'rst_ps7_0_50M' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:494]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'DDR_DMA_rst_ps7_0_50M_0' is unconnected for instance 'rst_ps7_0_50M' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:494]
+WARNING: [Synth 8-7071] port 'interconnect_aresetn' of module 'DDR_DMA_rst_ps7_0_50M_0' is unconnected for instance 'rst_ps7_0_50M' [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:494]
+WARNING: [Synth 8-7023] instance 'rst_ps7_0_50M' of module 'DDR_DMA_rst_ps7_0_50M_0' has 10 connections declared, but only 6 given [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:494]
+INFO: [Synth 8-6157] synthesizing module 'DDR_DMA_smartconnect_0_0' [C:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.runs/synth_1/.Xil/Vivado-4472-Dono_Compact/realtime/DDR_DMA_smartconnect_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'DDR_DMA_smartconnect_0_0' (0#1) [C:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.runs/synth_1/.Xil/Vivado-4472-Dono_Compact/realtime/DDR_DMA_smartconnect_0_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'DDR_DMA' (0#1) [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/synth/DDR_DMA.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'DDR_DMA_wrapper' (0#1) [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/hdl/DDR_DMA_wrapper.v:13]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 1393.445 ; gain = 606.602
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1393.445 ; gain = 606.602
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1393.445 ; gain = 606.602
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.007 . Memory (MB): peak = 1393.445 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/ip/DDR_DMA_processing_system7_0_0/DDR_DMA_processing_system7_0_0/DDR_DMA_processing_system7_0_0_in_context.xdc] for cell 'DDR_DMA_i/processing_system7_0'
+Finished Parsing XDC File [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/ip/DDR_DMA_processing_system7_0_0/DDR_DMA_processing_system7_0_0/DDR_DMA_processing_system7_0_0_in_context.xdc] for cell 'DDR_DMA_i/processing_system7_0'
+Parsing XDC File [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/ip/DDR_DMA_mlp_top_0_0/DDR_DMA_mlp_top_0_0/DDR_DMA_mlp_top_0_0_in_context.xdc] for cell 'DDR_DMA_i/mlp_top_0'
+Finished Parsing XDC File [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/ip/DDR_DMA_mlp_top_0_0/DDR_DMA_mlp_top_0_0/DDR_DMA_mlp_top_0_0_in_context.xdc] for cell 'DDR_DMA_i/mlp_top_0'
+Parsing XDC File [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/ip/DDR_DMA_axi_dma_0_0/DDR_DMA_axi_dma_0_0/DDR_DMA_axi_dma_0_0_in_context.xdc] for cell 'DDR_DMA_i/axi_dma_0'
+Finished Parsing XDC File [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/ip/DDR_DMA_axi_dma_0_0/DDR_DMA_axi_dma_0_0/DDR_DMA_axi_dma_0_0_in_context.xdc] for cell 'DDR_DMA_i/axi_dma_0'
+Parsing XDC File [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/ip/DDR_DMA_axi_smc_0/DDR_DMA_axi_smc_0/DDR_DMA_axi_smc_0_in_context.xdc] for cell 'DDR_DMA_i/axi_smc'
+Finished Parsing XDC File [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/ip/DDR_DMA_axi_smc_0/DDR_DMA_axi_smc_0/DDR_DMA_axi_smc_0_in_context.xdc] for cell 'DDR_DMA_i/axi_smc'
+Parsing XDC File [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/ip/DDR_DMA_rst_ps7_0_50M_0/DDR_DMA_rst_ps7_0_50M_0/DDR_DMA_rst_ps7_0_50M_0_in_context.xdc] for cell 'DDR_DMA_i/rst_ps7_0_50M'
+Finished Parsing XDC File [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/ip/DDR_DMA_rst_ps7_0_50M_0/DDR_DMA_rst_ps7_0_50M_0/DDR_DMA_rst_ps7_0_50M_0_in_context.xdc] for cell 'DDR_DMA_i/rst_ps7_0_50M'
+Parsing XDC File [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/ip/DDR_DMA_smartconnect_0_0/DDR_DMA_smartconnect_0_0/DDR_DMA_smartconnect_0_0_in_context.xdc] for cell 'DDR_DMA_i/smartconnect_0'
+Finished Parsing XDC File [c:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.gen/sources_1/bd/DDR_DMA/ip/DDR_DMA_smartconnect_0_0/DDR_DMA_smartconnect_0_0/DDR_DMA_smartconnect_0_0_in_context.xdc] for cell 'DDR_DMA_i/smartconnect_0'
+Parsing XDC File [C:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1394.266 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.009 . Memory (MB): peak = 1394.266 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1394.266 ; gain = 607.422
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z010clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1394.266 ; gain = 607.422
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1394.266 ; gain = 607.422
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 1394.266 ; gain = 607.422
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 80 (col length:40)
+BRAMs: 120 (col length: RAMB18 40 RAMB36 20)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1414.199 ; gain = 627.355
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:18 . Memory (MB): peak = 1585.664 ; gain = 798.820
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1586.016 ; gain = 799.172
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 1596.164 ; gain = 809.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1830.625 ; gain = 1043.781
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1830.625 ; gain = 1043.781
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1830.625 ; gain = 1043.781
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1830.625 ; gain = 1043.781
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1830.625 ; gain = 1043.781
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1830.625 ; gain = 1043.781
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+-------------------------------+----------+
+|      |BlackBox name                  |Instances |
++------+-------------------------------+----------+
+|1     |DDR_DMA_axi_dma_0_0            |         1|
+|2     |DDR_DMA_axi_smc_0              |         1|
+|3     |DDR_DMA_mlp_top_0_0            |         1|
+|4     |DDR_DMA_processing_system7_0_0 |         1|
+|5     |DDR_DMA_rst_ps7_0_50M_0        |         1|
+|6     |DDR_DMA_smartconnect_0_0       |         1|
++------+-------------------------------+----------+
+
+Report Cell Usage: 
++------+-----------------------------+------+
+|      |Cell                         |Count |
++------+-----------------------------+------+
+|1     |DDR_DMA_axi_dma_0            |     1|
+|2     |DDR_DMA_axi_smc              |     1|
+|3     |DDR_DMA_mlp_top_0            |     1|
+|4     |DDR_DMA_processing_system7_0 |     1|
+|5     |DDR_DMA_rst_ps7_0_50M        |     1|
+|6     |DDR_DMA_smartconnect_0       |     1|
++------+-----------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:19 ; elapsed = 00:00:21 . Memory (MB): peak = 1830.625 ; gain = 1043.781
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:14 ; elapsed = 00:00:19 . Memory (MB): peak = 1830.625 ; gain = 1042.961
+Synthesis Optimization Complete : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 1830.625 ; gain = 1043.781
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.006 . Memory (MB): peak = 1830.625 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1843.410 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: afe65a2d
+INFO: [Common 17-83] Releasing license: Synthesis
+31 Infos, 30 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:23 ; elapsed = 00:00:27 . Memory (MB): peak = 1847.391 ; gain = 1298.691
+INFO: [Common 17-1381] The checkpoint 'C:/240-cmpe/ZyboZ7-MLP/DMA/proj6_DMA/proj6_DMA.runs/synth_1/DDR_DMA_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file DDR_DMA_wrapper_utilization_synth.rpt -pb DDR_DMA_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  1 14:11:34 2026...

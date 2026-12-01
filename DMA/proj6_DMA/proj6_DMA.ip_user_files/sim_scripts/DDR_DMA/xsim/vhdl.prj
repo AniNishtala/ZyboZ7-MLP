@@ -1,0 +1,9 @@
+vhdl xil_defaultlib  \
+"../../../bd/DDR_DMA/ip/DDR_DMA_mlp_top_0_0/hdl/ip/mlp_top_dcmp_64ns_64ns_1_2_no_dsp_1_ip/sim/mlp_top_dcmp_64ns_64ns_1_2_no_dsp_1_ip.vhd" \
+"../../../bd/DDR_DMA/ip/DDR_DMA_axi_dma_0_0/sim/DDR_DMA_axi_dma_0_0.vhd" \
+"../../../bd/DDR_DMA/ip/DDR_DMA_axi_smc_0/bd_0/ip/ip_1/sim/bd_8435_psr_aclk_0.vhd" \
+"../../../bd/DDR_DMA/ip/DDR_DMA_rst_ps7_0_50M_0/sim/DDR_DMA_rst_ps7_0_50M_0.vhd" \
+"../../../bd/DDR_DMA/ip/DDR_DMA_smartconnect_0_0/bd_0/ip/ip_1/sim/bd_5c3c_psr_aclk_0.vhd" \
+
+# Do not sort compile order
+nosort
