@@ -1,4 +1,0 @@
-  **** HLS Build v2025.1 6135595
-ERROR: HLS Tcl script does not exist: C:/Xilinx/CMPE240/MLP/ZyboZ7-MLP/run_hls_sol2.tcl
-INFO: [HLS 200-112] Total CPU user time: 0 seconds. Total CPU system time: 1 seconds. Total elapsed time: 1.872 seconds; peak allocated memory: 30.848 MB.
-INFO: [vitis-run 60-1662] Stopping dispatch session having empty uuid.

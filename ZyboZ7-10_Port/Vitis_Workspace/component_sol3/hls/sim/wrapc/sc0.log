@@ -1,6 +1,0 @@
-   Build using "C:/Xilinx/2025.1/Vitis/win64/tools/vcxx/libexec/clang++"
-   Compiling tb_model.cpp_pre.cpp.tb.cpp
-   Compiling apatb_mlp_top.cpp
-   Compiling model.cpp_pre.cpp.tb.cpp
-   Compiling apatb_mlp_top_ir.ll
-   Generating cosim.tv.exe

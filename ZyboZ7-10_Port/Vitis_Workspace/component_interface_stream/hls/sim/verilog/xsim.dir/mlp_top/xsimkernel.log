@@ -1,7 +1,0 @@
-Running: xsim.dir/mlp_top/xsimk.exe -simmode gui -testplusarg UVM_VERBOSITY=UVM_NONE -testplusarg UVM_TESTNAME=mlp_top_test_lib -testplusarg UVM_TIMEOUT=20000000000000 -wdb mlp_top.wdb -simrunnum 0 -socket 64578
-Design successfully loaded
-Design Loading Memory Usage: 23868 KB (Peak: 23868 KB)
-Design Loading CPU Usage: 140 ms
-Simulation completed
-Simulation Memory Usage: 4578284 KB (Peak: 4578284 KB)
-Simulation CPU Usage: 54921 ms
