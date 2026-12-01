@@ -1,0 +1,2 @@
+Project: C:/Users/anini/Zynq_Sol3/Zynq_Sol3.xpr
+No user XDC files are registered in this saved project. Generated IP/OOC constraints were not substituted.
