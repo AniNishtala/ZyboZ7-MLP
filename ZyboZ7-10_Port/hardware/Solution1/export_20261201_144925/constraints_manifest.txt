@@ -1,2 +1,0 @@
-Project: C:/Users/anini/Zynq_MLP/Zynq_MLP.xpr
-No user XDC files are registered in this saved project. Generated IP/OOC constraints were not substituted.
